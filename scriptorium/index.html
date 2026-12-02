@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scriptorium — latim e grego pelos textos sagrados</title>
+<meta name="description" content="Aprenda latim e grego pelo método natural, lendo a Vulgata, a Septuaginta, o Novo Testamento grego e narrativas sobre santos: clique em cada palavra, ouça a pronúncia, faça os exercícios e os jogos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Uncial+Antiqua&display=swap">
+<link rel="stylesheet" href="css/scriptorium.css">
+</head>
+<body>
+<header class="cabeca">
+  <button class="bt-menu" id="btMenu" aria-label="Abrir o índice" aria-expanded="false">☰</button>
+  <a class="marca" href="#inicio"><span class="selo">S</span><span class="nome">Scriptorium</span></a>
+  <div class="linguas" role="group" aria-label="Língua">
+    <button data-lingua="la" class="lingua">Latīna</button>
+    <button data-lingua="gr" class="lingua">Ἑλληνική</button>
+  </div>
+  <div class="placar" id="placar" title="Pontos e dias seguidos de estudo"></div>
+</header>
+<div class="corpo">
+  <nav class="indice" id="indice" aria-label="Índice"></nav>
+  <main class="mesa" id="mesa" tabindex="-1"></main>
+</div>
+<div class="glossa" id="glossa" role="dialog" aria-modal="false" hidden></div>
+<div class="aviso" id="aviso" role="status" hidden></div>
+
+<script src="js/latim.js"></script>
+<script src="js/dados/lexico_la.js"></script>
+<script src="js/dados/lexico_gr.js"></script>
+<script src="js/dados/textos.js"></script>
+<script src="js/dados/curso.js"></script>
+<script src="js/grego.js"></script>
+<script src="js/fala.js"></script>
+<script src="js/pronuncia.js"></script>
+<script src="js/progresso.js"></script>
+<script src="js/corpus.js"></script>
+<script src="js/jogos.js"></script>
+<script src="js/casus.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

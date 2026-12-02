@@ -1,0 +1,108 @@
+# Narrativas gregas escritas para o Scriptorium, com anotação morfológica no padrão do MorphGNT.
+# "=trecho n: texto" e "@trecho n: análises" (uma por palavra). Análise = lema[:abreviações][#classe][!]
+# Abreviações: 1s..3p · pr impf fut aor pf plpf · act mid pass mp · ind subj opt imp inf ptc ·
+# nom gen dat acc voc · s p · m f n · comp superl.
+# "!" = forma que não ocorre no NT nem no Gênesis grego; a análise foi conferida à mão.
+# Conferência: python3 -I ferramentas/conferir_gr.py <pasta MorphGNT> <genesis.json do lxx-morph>
+
+# Σίμων ὁ ἁλιεύς — Mc 1,29–30; Jo 1,42; Lc 5,1
+=sim1 1: Ἔστιν ἐν τῇ Γαλιλαίᾳ θάλασσα μεγάλη.
+@sim1 1: εἰμί:3s.pr.ind.act ἐν ὁ:dat.s.f Γαλιλαία:dat.s.f θάλασσα:nom.s.f μέγας:nom.s.f
+=sim1 2: Ἡ θάλασσα καλεῖται καὶ λίμνη Γεννησαρέτ.
+@sim1 2: ὁ:nom.s.f θάλασσα:nom.s.f καλέω:3s.pr.ind.pass καί λίμνη:nom.s.f Γεννησαρέτ:gen.s.f
+=sim1 3: Ἐν τῇ θαλάσσῃ εἰσὶν ἰχθύες πολλοί.
+@sim1 3: ἐν ὁ:dat.s.f θάλασσα:dat.s.f εἰμί:3p.pr.ind.act ἰχθύς:nom.p.m πολύς:nom.p.m
+=sim1 4: Καφαρναοὺμ πόλις ἐστὶν παρὰ τὴν θάλασσαν.
+@sim1 4: Καφαρναούμ:nom.s.f! πόλις:nom.s.f εἰμί:3s.pr.ind.act παρά ὁ:acc.s.f θάλασσα:acc.s.f
+=sim1 5: Σίμων καὶ Ἀνδρέας ἀδελφοί εἰσιν· ἡ οἰκία αὐτῶν ἐν Καφαρναούμ ἐστιν.
+@sim1 5: Σίμων:nom.s.m καί Ἀνδρέας:nom.s.m ἀδελφός:nom.p.m εἰμί:3p.pr.ind.act ὁ:nom.s.f οἰκία:nom.s.f αὐτός:gen.p.m ἐν Καφαρναούμ:dat.s.f εἰμί:3s.pr.ind.act
+=sim1 6: Ὁ πατὴρ αὐτῶν Ἰωάννης ἐστίν.
+@sim1 6: ὁ:nom.s.m πατήρ:nom.s.m αὐτός:gen.p.m Ἰωάννης:nom.s.m εἰμί:3s.pr.ind.act
+=sim1 7: Σίμων καὶ Ἀνδρέας ἁλιεῖς εἰσιν.
+@sim1 7: Σίμων:nom.s.m καί Ἀνδρέας:nom.s.m ἁλιεύς:nom.p.m εἰμί:3p.pr.ind.act
+=sim1 8: Ἔχουσιν πλοῖον καὶ δίκτυα.
+@sim1 8: ἔχω:3p.pr.ind.act πλοῖον:acc.s.n καί δίκτυον:acc.p.n
+=sim1 9: Τὸ πλοῖον οὐ μέγα ἐστὶν ἀλλὰ μικρόν.
+@sim1 9: ὁ:nom.s.n πλοῖον:nom.s.n οὐ μέγας:nom.s.n εἰμί:3s.pr.ind.act ἀλλά μικρός:nom.s.n
+=sim1 10: Ἐν τῇ οἰκίᾳ μένει καὶ ἡ πενθερὰ Σίμωνος.
+@sim1 10: ἐν ὁ:dat.s.f οἰκία:dat.s.f μένω:3s.pr.ind.act καί ὁ:nom.s.f πενθερά:nom.s.f Σίμων:gen.s.m
+=sim1 11: Τίς ἐστιν ἡ πενθερά; Ἡ πενθερὰ ἡ μήτηρ τῆς γυναικὸς Σίμωνός ἐστιν.
+@sim1 11: τίς:nom.s.f εἰμί:3s.pr.ind.act ὁ:nom.s.f πενθερά:nom.s.f ὁ:nom.s.f πενθερά:nom.s.f ὁ:nom.s.f μήτηρ:nom.s.f ὁ:gen.s.f γυνή:gen.s.f Σίμων:gen.s.m εἰμί:3s.pr.ind.act
+=sim1 12: Σίμων λέγει· Ἀγαπῶ τὴν θάλασσαν.
+@sim1 12: Σίμων:nom.s.m λέγω:3s.pr.ind.act ἀγαπάω:1s.pr.ind.act ὁ:acc.s.f θάλασσα:acc.s.f
+
+# Ὅλην τὴν νύκτα — Lc 5,2.5; Jo 21,3
+=sim2 1: Νύξ ἐστιν, καὶ οἱ ἀδελφοὶ ἐν τῷ πλοίῳ εἰσίν.
+@sim2 1: νύξ:nom.s.f εἰμί:3s.pr.ind.act καί ὁ:nom.p.m ἀδελφός:nom.p.m ἐν ὁ:dat.s.n πλοῖον:dat.s.n εἰμί:3p.pr.ind.act
+=sim2 2: Βάλλουσιν τὰ δίκτυα εἰς τὴν θάλασσαν.
+@sim2 2: βάλλω:3p.pr.ind.act ὁ:acc.p.n δίκτυον:acc.p.n εἰς ὁ:acc.s.f θάλασσα:acc.s.f
+=sim2 3: Ἀλλὰ ἰχθύας οὐ λαμβάνουσιν.
+@sim2 3: ἀλλά ἰχθύς:acc.p.m οὐ λαμβάνω:3p.pr.ind.act
+=sim2 4: Πάλιν βάλλουσιν, καὶ πάλιν οὐδὲν λαμβάνουσιν.
+@sim2 4: πάλιν βάλλω:3p.pr.ind.act καί πάλιν οὐδείς:acc.s.n λαμβάνω:3p.pr.ind.act
+=sim2 5: Λέγει Ἀνδρέας· Ὅλην τὴν νύκτα κοπιῶμεν καὶ οὐδὲν ἔχομεν.
+@sim2 5: λέγω:3s.pr.ind.act Ἀνδρέας:nom.s.m ὅλος:acc.s.f ὁ:acc.s.f νύξ:acc.s.f κοπιάω:1p.pr.ind.act καί οὐδείς:acc.s.n ἔχω:1p.pr.ind.act
+=sim2 6: Σίμων δὲ λέγει· Πάλιν βάλωμεν τὰ δίκτυα.
+@sim2 6: Σίμων:nom.s.m δέ λέγω:3s.pr.ind.act πάλιν βάλλω:1p.aor.subj.act! ὁ:acc.p.n δίκτυον:acc.p.n
+=sim2 7: Βάλλουσιν, ἀλλὰ τὰ δίκτυα κενά ἐστιν.
+@sim2 7: βάλλω:3p.pr.ind.act ἀλλά ὁ:nom.p.n δίκτυον:nom.p.n κενός:nom.p.n! εἰμί:3s.pr.ind.act
+=sim2 8: Πρωῒ ἔρχεται ἡ ἡμέρα, καὶ ὁ ἥλιος ἀνατέλλει.
+@sim2 8: πρωΐ ἔρχομαι:3s.pr.ind.mid ὁ:nom.s.f ἡμέρα:nom.s.f καί ὁ:nom.s.m ἥλιος:nom.s.m ἀνατέλλω:3s.pr.ind.act
+=sim2 9: Οἱ ἁλιεῖς ἐξέρχονται ἐκ τοῦ πλοίου καὶ πλύνουσιν τὰ δίκτυα.
+@sim2 9: ὁ:nom.p.m ἁλιεύς:nom.p.m ἐξέρχομαι:3p.pr.ind.mid ἐκ ὁ:gen.s.n πλοῖον:gen.s.n καί πλύνω:3p.pr.ind.act! ὁ:acc.p.n δίκτυον:acc.p.n
+=sim2 10: Σίμων δὲ λέγει· Αὔριον πάλιν ὑπάγω ἁλιεύειν.
+@sim2 10: Σίμων:nom.s.m δέ λέγω:3s.pr.ind.act αὔριον πάλιν ὑπάγω:1s.pr.ind.act ἁλιεύω:pr.act.inf
+
+# Δεῦτε ὀπίσω μου — Mt 4,18–20; Mc 1,29–31
+=sim3 1: Πρωῒ Σίμων καὶ Ἀνδρέας πάλιν ἦσαν ἐν τῷ πλοίῳ.
+@sim3 1: πρωΐ Σίμων:nom.s.m καί Ἀνδρέας:nom.s.m πάλιν εἰμί:3p.impf.ind.act ἐν ὁ:dat.s.n πλοῖον:dat.s.n
+=sim3 2: Περιπατῶν δὲ παρὰ τὴν θάλασσαν τῆς Γαλιλαίας ὁ Ἰησοῦς εἶδεν τοὺς δύο ἀδελφούς.
+@sim3 2: περιπατέω:pr.act.ptc.nom.s.m δέ παρά ὁ:acc.s.f θάλασσα:acc.s.f ὁ:gen.s.f Γαλιλαία:gen.s.f ὁ:nom.s.m Ἰησοῦς:nom.s.m ὁράω:3s.aor.ind.act ὁ:acc.p.m δύο:acc.p.m ἀδελφός:acc.p.m
+=sim3 3: Ἔβαλλον γὰρ τὰ δίκτυα εἰς τὴν θάλασσαν.
+@sim3 3: βάλλω:3p.impf.ind.act γάρ ὁ:acc.p.n δίκτυον:acc.p.n εἰς ὁ:acc.s.f θάλασσα:acc.s.f
+=sim3 4: Καὶ λέγει αὐτοῖς· Δεῦτε ὀπίσω μου, καὶ ποιήσω ὑμᾶς ἁλιεῖς ἀνθρώπων.
+@sim3 4: καί λέγω:3s.pr.ind.act αὐτός:dat.p.m δεῦτε ὀπίσω ἐγώ:gen.s καί ποιέω:1s.fut.ind.act σύ:acc.p ἁλιεύς:acc.p.m ἄνθρωπος:gen.p.m
+=sim3 5: Οἱ δὲ εὐθέως ἀφέντες τὰ δίκτυα ἠκολούθησαν αὐτῷ.
+@sim3 5: ὁ:nom.p.m δέ εὐθέως ἀφίημι:aor.act.ptc.nom.p.m ὁ:acc.p.n δίκτυον:acc.p.n ἀκολουθέω:3p.aor.ind.act αὐτός:dat.s.m
+=sim3 6: Καὶ ἦλθον εἰς τὴν οἰκίαν Σίμωνος καὶ Ἀνδρέου.
+@sim3 6: καί ἔρχομαι:3p.aor.ind.act εἰς ὁ:acc.s.f οἰκία:acc.s.f Σίμων:gen.s.m καί Ἀνδρέας:gen.s.m
+=sim3 7: Ἡ δὲ πενθερὰ Σίμωνος κατέκειτο πυρέσσουσα.
+@sim3 7: ὁ:nom.s.f δέ πενθερά:nom.s.f Σίμων:gen.s.m κατάκειμαι:3s.impf.ind.mid πυρέσσω:pr.act.ptc.nom.s.f
+=sim3 8: Καὶ ὁ Ἰησοῦς ἤγειρεν αὐτὴν κρατήσας τῆς χειρός.
+@sim3 8: καί ὁ:nom.s.m Ἰησοῦς:nom.s.m ἐγείρω:3s.aor.ind.act αὐτός:acc.s.f κρατέω:aor.act.ptc.nom.s.m ὁ:gen.s.f χείρ:gen.s.f
+=sim3 9: Καὶ ἀφῆκεν αὐτὴν ὁ πυρετός, καὶ διηκόνει αὐτοῖς.
+@sim3 9: καί ἀφίημι:3s.aor.ind.act αὐτός:acc.s.f ὁ:nom.s.m πυρετός:nom.s.m καί διακονέω:3s.impf.ind.act αὐτός:dat.p.m
+=sim3 10: Σίμων δὲ ἐθαύμασεν καὶ εἶπεν· Τίς ἐστιν οὗτος;
+@sim3 10: Σίμων:nom.s.m δέ θαυμάζω:3s.aor.ind.act καί λέγω:3s.aor.ind.act τίς:nom.s.m εἰμί:3s.pr.ind.act οὗτος:nom.s.m
+
+# Ὁ ἅγιος Νικόλαος — Vida de S. Nicolau por Miguel Arquimandrita (BHG 1348), episódio do dote
+=nic 1: Ἦν ἐν Πατάροις, πόλει τῆς Λυκίας, νεανίας ὀνόματι Νικόλαος.
+@nic 1: εἰμί:3s.impf.ind.act ἐν Πάταρα:dat.p.n! πόλις:dat.s.f ὁ:gen.s.f Λυκία:gen.s.f νεανίας:nom.s.m ὄνομα:dat.s.n Νικόλαος:nom.s.m!
+=nic 2: Οἱ γονεῖς αὐτοῦ ἀπέθανον, καὶ ἦν πλούσιος.
+@nic 2: ὁ:nom.p.m γονεύς:nom.p.m αὐτός:gen.s.m ἀποθνῄσκω:3p.aor.ind.act καί εἰμί:3s.impf.ind.act πλούσιος:nom.s.m
+=nic 3: Τὰ δὲ χρήματα αὐτοῦ ἐδίδου τοῖς πτωχοῖς.
+@nic 3: ὁ:acc.p.n δέ χρῆμα:acc.p.n αὐτός:gen.s.m δίδωμι:3s.impf.ind.act ὁ:dat.p.m πτωχός:dat.p.m
+=nic 4: Ἐν τῇ πόλει ἦν ἀνὴρ πτωχός, καὶ ἦσαν αὐτῷ τρεῖς θυγατέρες.
+@nic 4: ἐν ὁ:dat.s.f πόλις:dat.s.f εἰμί:3s.impf.ind.act ἀνήρ:nom.s.m πτωχός:nom.s.m καί εἰμί:3p.impf.ind.act αὐτός:dat.s.m τρεῖς:nom.p.f θυγάτηρ:nom.p.f
+=nic 5: Ὁ δὲ πατὴρ οὐκ εἶχεν χρήματα, καὶ αἱ θυγατέρες οὐκ ἠδύναντο γαμηθῆναι.
+@nic 5: ὁ:nom.s.m δέ πατήρ:nom.s.m οὐ ἔχω:3s.impf.ind.act χρῆμα:acc.p.n καί ὁ:nom.p.f θυγάτηρ:nom.p.f οὐ δύναμαι:3p.impf.ind.mid γαμέω:aor.pass.inf
+=nic 6: Ἤκουσεν δὲ ταῦτα ὁ Νικόλαος.
+@nic 6: ἀκούω:3s.aor.ind.act δέ οὗτος:acc.p.n ὁ:nom.s.m Νικόλαος:nom.s.m!
+=nic 7: Καὶ ἐλθὼν νυκτὸς καὶ ῥίψας χρυσίον διὰ τῆς θυρίδος ἀνεχώρησεν.
+@nic 7: καί ἔρχομαι:aor.act.ptc.nom.s.m νύξ:gen.s.f καί ῥίπτω:aor.act.ptc.nom.s.m χρυσίον:acc.s.n διά ὁ:gen.s.f θυρίς:gen.s.f ἀναχωρέω:3s.aor.ind.act
+=nic 8: Πρωῒ δὲ ὁ πατὴρ εὗρεν τὸ χρυσίον καὶ ἐχάρη.
+@nic 8: πρωΐ δέ ὁ:nom.s.m πατήρ:nom.s.m εὑρίσκω:3s.aor.ind.act ὁ:acc.s.n χρυσίον:acc.s.n καί χαίρω:3s.aor.ind.pass
+=nic 9: Καὶ ἡ πρώτη θυγάτηρ ἐγένετο ἀνδρί.
+@nic 9: καί ὁ:nom.s.f πρῶτος:nom.s.f θυγάτηρ:nom.s.f γίνομαι:3s.aor.ind.mid ἀνήρ:dat.s.m
+=nic 10: Πάλιν δὲ ἐλθὼν νυκτὸς τὸ αὐτὸ ἐποίησεν, καὶ ἡ δευτέρα ἐγένετο ἀνδρί.
+@nic 10: πάλιν δέ ἔρχομαι:aor.act.ptc.nom.s.m νύξ:gen.s.f ὁ:acc.s.n αὐτός:acc.s.n ποιέω:3s.aor.ind.act καί ὁ:nom.s.f δεύτερος:nom.s.f γίνομαι:3s.aor.ind.mid ἀνήρ:dat.s.m
+=nic 11: Τὸ δὲ τρίτον ὁ πατὴρ ἐγρηγόρησεν, καὶ δραμὼν ἐκράτησεν αὐτόν.
+@nic 11: ὁ:acc.s.n δέ τρίτος:acc.s.n ὁ:nom.s.m πατήρ:nom.s.m γρηγορέω:3s.aor.ind.act καί τρέχω:aor.act.ptc.nom.s.m κρατέω:3s.aor.ind.act αὐτός:acc.s.m
+=nic 12: Καὶ ἔπεσεν παρὰ τοὺς πόδας αὐτοῦ εὐχαριστῶν αὐτῷ.
+@nic 12: καί πίπτω:3s.aor.ind.act παρά ὁ:acc.p.m πούς:acc.p.m αὐτός:gen.s.m εὐχαριστέω:pr.act.ptc.nom.s.m αὐτός:dat.s.m
+=nic 13: Ὁ δὲ Νικόλαος εἶπεν αὐτῷ· Ὅρα μηδενὶ εἴπῃς.
+@nic 13: ὁ:nom.s.m δέ Νικόλαος:nom.s.m! λέγω:3s.aor.ind.act αὐτός:dat.s.m ὁράω:2s.pr.imp.act μηδείς:dat.s.m λέγω:2s.aor.subj.act
+=nic 14: Οὕτως ἐποίησεν ὁ Νικόλαος ὃ λέγει ὁ κύριος· Σοῦ ποιοῦντος ἐλεημοσύνην μὴ γνώτω ἡ ἀριστερά σου τί ποιεῖ ἡ δεξιά σου.
+@nic 14: οὕτω(ς) ποιέω:3s.aor.ind.act ὁ:nom.s.m Νικόλαος:nom.s.m! ὅς:acc.s.n λέγω:3s.pr.ind.act ὁ:nom.s.m κύριος:nom.s.m σύ:gen.s ποιέω:pr.act.ptc.gen.s.m ἐλεημοσύνη:acc.s.f μή γινώσκω:3s.aor.imp.act ὁ:nom.s.f ἀριστερός:nom.s.f σύ:gen.s τίς:acc.s.n ποιέω:3s.pr.ind.act ὁ:nom.s.f δεξιός:nom.s.f σύ:gen.s
+=nic 15: Ὕστερον δὲ ἐγένετο ἐπίσκοπος ἐν Μύροις τῆς Λυκίας.
+@nic 15: ὕστερος:acc.s.n.comp δέ γίνομαι:3s.aor.ind.mid ἐπίσκοπος:nom.s.m! ἐν Μύρα:dat.p.n! ὁ:gen.s.f Λυκία:gen.s.f
