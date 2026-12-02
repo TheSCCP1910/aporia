@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pauta Viva — aprenda música compondo</title>
+<meta name="description" content="Escreva música na pauta, ouça na hora e aprenda a ler partitura criando: melodias, piano, ária de ópera, coral e canto gregoriano.">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="topo">
+  <div class="marca" title="Pauta Viva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v12.3A3.5 3.5 0 1 0 11 18V7h6V3z"/></svg><span>Pauta Viva</span></div>
+  <input id="titulo" class="titulo" aria-label="Título da composição" value="Minha composição" spellcheck="false">
+  <nav class="acoes">
+    <button id="btNovo" class="bt" title="Começar uma composição nova">＋ Nova</button>
+    <button id="btAbrir" class="bt" title="Exemplos e composições salvas">📂 Abrir</button>
+    <button id="btSalvar" class="bt" title="Salvar no navegador (Ctrl+S)">💾 Salvar</button>
+    <button id="btCompartilhar" class="bt" title="Copiar um link com a sua música">🔗 Compartilhar</button>
+    <button id="btExportar" class="bt" title="Baixar áudio, MIDI, arquivo ou imprimir">⬇ Exportar</button>
+    <button id="btAjuda" class="bt bt-icone" title="Como usar">?</button>
+  </nav>
+</header>
+
+<div class="ferramentas" id="ferramentas">
+  <div class="grupo">
+    <button id="btTocar" class="bt bt-tocar" title="Tocar / parar (barra de espaço)"><span class="ico">▶</span> <span class="rot">Tocar</span></button>
+    <label class="andamento" title="Andamento: quantas batidas por minuto">
+      <span id="rotAndamento">♩ =</span> <input id="andamento" type="range" min="30" max="220" value="96"> <output id="valAndamento">96</output>
+    </label>
+    <button id="btMetronomo" class="bt alternar" aria-pressed="false" title="Metrônomo: um clique a cada tempo">⏱</button>
+  </div>
+  <div class="grupo" id="grupoFiguras" aria-label="Duração das notas"></div>
+  <div class="grupo" id="grupoAlteracoes">
+    <button class="bt alt" data-alt="1" title="Sustenido: sobe meio tom">♯</button>
+    <button class="bt alt" data-alt="-1" title="Bemol: desce meio tom">♭</button>
+    <button class="bt alt" data-alt="0" title="Bequadro: volta à nota natural">♮</button>
+    <button id="btAcorde" class="bt alternar" aria-pressed="false" title="Modo acorde: clicar numa nota existente acrescenta outra nota no mesmo instante (ou use Shift + clique)">＋ Acorde</button>
+  </div>
+  <div class="grupo" id="grupoCanto" hidden>
+    <button id="btMora" class="bt alternar" aria-pressed="false" title="Mora vocis: alonga a nota (o dobro)">• Mora</button>
+    <button id="btNeuma" class="bt alternar" aria-pressed="false" title="Novas notas continuam a mesma sílaba (melisma)">⁀ Mesma sílaba</button>
+    <button class="bt div" data-div="minima" title="Divisio minima: respiração muito breve">ˈ</button>
+    <button class="bt div" data-div="minor" title="Divisio minor: fim de um membro da frase">╎</button>
+    <button class="bt div" data-div="maior" title="Divisio maior: fim de frase, respiração">│</button>
+    <button class="bt div" data-div="finalis" title="Divisio finalis: fim da peça ou de uma seção">‖</button>
+  </div>
+  <div class="grupo">
+    <button id="btDesfazer" class="bt bt-icone" title="Desfazer (Ctrl+Z)">↶</button>
+    <button id="btRefazer" class="bt bt-icone" title="Refazer (Ctrl+Y)">↷</button>
+    <button id="btApagar" class="bt bt-icone" title="Apagar a nota selecionada (Delete)">🗑</button>
+  </div>
+  <div class="grupo ajudas">
+    <button id="btNomes" class="bt alternar" aria-pressed="true" title="Mostrar o nome de cada nota">Nomes</button>
+    <button id="btCores" class="bt alternar" aria-pressed="true" title="Uma cor para cada nota">Cores</button>
+    <select id="selSistema" title="Dó Ré Mi ou C D E">
+      <option value="solfejo">Dó Ré Mi</option><option value="letras">C D E</option>
+    </select>
+    <button id="btZoomMenos" class="bt bt-icone" title="Diminuir">−</button>
+    <button id="btZoomMais" class="bt bt-icone" title="Aumentar">＋</button>
+  </div>
+</div>
+
+<main class="principal">
+  <section class="area" id="area">
+    <div class="folha" id="folha">
+      <div class="cabecalho-folha"><h1 id="tituloFolha"></h1><p id="autorFolha"></p></div>
+      <svg id="partitura" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Partitura"></svg>
+    </div>
+    <div id="dica" class="dica" hidden><button class="fechar" title="Fechar">×</button><div class="conteudo"></div></div>
+    <div id="estadoInsercao" class="estado"></div>
+  </section>
+  <aside class="painel" id="painel">
+    <div class="abas" role="tablist">
+      <button role="tab" data-aba="nota" class="ativa">Nota</button>
+      <button role="tab" data-aba="peca">Peça</button>
+      <button role="tab" data-aba="letra">Letra</button>
+      <button role="tab" data-aba="harmonia" id="abaHarmonia">Harmonia</button>
+      <button role="tab" data-aba="aprender">Aprender</button>
+    </div>
+    <div class="conteudo-aba" id="aba-nota"></div>
+    <div class="conteudo-aba" id="aba-peca" hidden></div>
+    <div class="conteudo-aba" id="aba-letra" hidden></div>
+    <div class="conteudo-aba" id="aba-harmonia" hidden></div>
+    <div class="conteudo-aba" id="aba-aprender" hidden></div>
+  </aside>
+</main>
+
+<footer class="teclado-wrap" id="tecladoWrap">
+  <div class="teclado-barra">
+    <span class="rot-teclado">Teclado: clique para escrever a nota na pauta <b id="rotPautaAtiva"></b></span>
+    <button id="btTecladoEscreve" class="bt alternar pequeno" aria-pressed="true" title="Quando desligado, o teclado só toca, sem escrever">✎ escreve</button>
+    <button id="btOcultarTeclado" class="bt pequeno" title="Mostrar/ocultar teclado">▾</button>
+  </div>
+  <div class="teclado" id="teclado"></div>
+</footer>
+
+<div id="modal" class="modal" hidden><div class="caixa" role="dialog" aria-modal="true"><button class="fechar" title="Fechar">×</button><div class="corpo"></div></div></div>
+<div id="confirma" class="modal confirma" hidden><div class="caixa" role="alertdialog" aria-modal="true"><p class="msg"></p><div class="linha-bts"><button class="bt primario sim">Sim</button><button class="bt nao">Cancelar</button></div></div></div>
+<div id="aviso" class="aviso" hidden></div>
+
+<script src="js/glyphs.js"></script>
+<script src="js/theory.js"></script>
+<script src="js/model.js"></script>
+<script src="js/render.js"></script>
+<script src="js/chant.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/player.js"></script>
+<script src="js/harmony.js"></script>
+<script src="js/learn.js"></script>
+<script src="js/examples.js"></script>
+<script src="js/io.js"></script>
+<script src="js/keyboard.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
