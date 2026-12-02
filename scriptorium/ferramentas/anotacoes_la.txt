@@ -1,0 +1,108 @@
+# Anotação morfológica da Vulgata Clementina (passagens do currículo).
+# Uma linha por versículo: "@trecho versículo: análises", alinhadas uma a uma com as palavras do texto.
+# Análise = lema[:abreviação][+enclítico]. Abreviações: nom gen dat acc abl voc · s p · m f n ·
+# 1s..3p · pr impf fut pf plpf fpf · ind subj imp inf ptc ger · act pass · comp superl.
+# Gênero omitido em pronomes/adjetivos = a forma é igual nos três gêneros e o contexto não decide.
+
+@gn1a 1: in principium:abl.s creo:3s.pf.ind.act deus:nom.s caelum:acc.s et terra:acc.s
+@gn1a 2: terra:nom.s autem sum:3s.impf.ind.act inanis:nom.s.f et vacuus:nom.s.f et tenebrae:nom.p sum:3p.impf.ind.act super facies:acc.s abyssus:gen.s et spiritus:nom.s deus:gen.s fero:3s.impf.ind.pass super aqua:acc.p
+@gn1a 3: dico:3s.pf.ind.act+que deus:nom.s fio:3s.pr.subj.act lux:nom.s et fio:ptc.pf.pass.nom.s.f sum:3s.pr.ind.act lux:nom.s
+@gn1a 4: et video:3s.pf.ind.act deus:nom.s lux:acc.s quod sum:3s.impf.subj.act bonus:nom.s.f et divido:3s.pf.ind.act lux:acc.s a tenebrae:abl.p
+@gn1a 5: appello:3s.pf.ind.act+que lux:acc.s dies:acc.s et tenebrae:acc.p nox:acc.s fio:ptc.pf.pass.nom.s.n+que sum:3s.pr.ind.act vesper:abl.s et mane dies:nom.s unus:nom.s.m
+@gn1a 6: dico:3s.pf.ind.act quoque deus:nom.s fio:3s.pr.subj.act firmamentum:nom.s in medium:abl.s aqua:gen.p et divido:3s.pr.subj.act aqua:acc.p a aqua:abl.p
+@gn1a 7: et facio:3s.pf.ind.act deus:nom.s firmamentum:acc.s divido:3s.pf.ind.act+que aqua:acc.p qui:nom.p.f sum:3p.impf.ind.act sub firmamentum:abl.s a hic:abl.p.f qui:nom.p.f sum:3p.impf.ind.act super firmamentum:acc.s et fio:ptc.pf.pass.nom.s.n sum:3s.pr.ind.act ita
+@gn1a 8: voco:3s.pf.ind.act+que deus:nom.s firmamentum:acc.s caelum:acc.s et fio:ptc.pf.pass.nom.s.n sum:3s.pr.ind.act vesper:abl.s et mane dies:nom.s secundus:nom.s.m
+
+@gn1b 9: dico:3s.pf.ind.act vero deus:nom.s congrego:3p.pr.subj.pass aqua:nom.p qui:nom.p.f sub caelum:abl.s sum:3p.pr.ind.act in locus:acc.s unus:acc.s.m et appareo:3s.pr.subj.act aridus:nom.s.f et fio:ptc.pf.pass.nom.s.n sum:3s.pr.ind.act ita
+@gn1b 10: et voco:3s.pf.ind.act deus:nom.s aridus:acc.s.f terra:acc.s congregatio:acc.p+que aqua:gen.p appello:3s.pf.ind.act mare:acc.p et video:3s.pf.ind.act deus:nom.s quod sum:3s.impf.subj.act bonus:nom.s.n
+@gn1b 11: et aio:3s.pr.ind.act germino:3s.pr.subj.act terra:nom.s herba:acc.s vireo:ptc.pr.act.acc.s.f et facio:ptc.pr.act.acc.s.f semen:acc.s et lignum:acc.s pomifer:acc.s.n facio:ptc.pr.act.acc.s.n fructus:acc.s iuxta genus:acc.s suus:acc.s.n qui:gen.s.n semen:nom.s in semetipse:abl.s.n sum:3s.pr.subj.act super terra:acc.s et fio:ptc.pf.pass.nom.s.n sum:3s.pr.ind.act ita
+@gn1b 12: et profero:3s.pf.ind.act terra:nom.s herba:acc.s vireo:ptc.pr.act.acc.s.f et facio:ptc.pr.act.acc.s.f semen:acc.s iuxta genus:acc.s suus:acc.s.n lignum:acc.s+que facio:ptc.pr.act.acc.s.n fructus:acc.s et habeo:ptc.pr.act.acc.s.n unusquisque:acc.s.n sementis:acc.s secundum species:acc.s suus:acc.s.f et video:3s.pf.ind.act deus:nom.s quod sum:3s.impf.subj.act bonus:nom.s.n
+@gn1b 13: et fio:ptc.pf.pass.nom.s.n sum:3s.pr.ind.act vesper:abl.s et mane dies:nom.s tertius:nom.s.m
+@gn1b 14: dico:3s.pf.ind.act autem deus:nom.s fio:3p.pr.subj.act luminare:nom.p in firmamentum:abl.s caelum:gen.s et divido:3p.pr.subj.act dies:acc.s ac nox:acc.s et sum:3p.pr.subj.act in signum:acc.p et tempus:acc.p et dies:acc.p et annus:acc.p
+@gn1b 15: ut luceo:3p.pr.subj.act in firmamentum:abl.s caelum:gen.s et illumino:3p.pr.subj.act terra:acc.s et fio:ptc.pf.pass.nom.s.n sum:3s.pr.ind.act ita
+@gn1b 16: facio:3s.pf.ind.act+que deus:nom.s duo:acc.p.n luminare:acc.p magnus:acc.p.n luminare:acc.s magnus:acc.s.n.comp ut praesum:3s.impf.subj.act dies:dat.s et luminare:acc.s parvus:acc.s.n.comp ut praesum:3s.impf.subj.act nox:dat.s et stella:acc.p
+@gn1b 17: et pono:3s.pf.ind.act is:acc.p.f in firmamentum:abl.s caelum:gen.s ut luceo:3p.impf.subj.act super terra:acc.s
+@gn1b 18: et praesum:3p.impf.subj.act dies:dat.s ac nox:dat.s et divido:3p.impf.subj.act lux:acc.s ac tenebrae:acc.p et video:3s.pf.ind.act deus:nom.s quod sum:3s.impf.subj.act bonus:nom.s.n
+@gn1b 19: et fio:ptc.pf.pass.nom.s.n sum:3s.pr.ind.act vesper:abl.s et mane dies:nom.s quartus:nom.s.m
+
+@gn1c 20: dico:3s.pf.ind.act etiam deus:nom.s produco:3p.pr.subj.act aqua:nom.p reptile:acc.s anima:gen.s vivo:ptc.pr.act.gen.s.f et volatile:acc.s super terra:acc.s sub firmamentum:abl.s caelum:gen.s
+@gn1c 21: creo:3s.pf.ind.act+que deus:nom.s cetus:acc.p grandis:acc.p.n et omnis:acc.s.f anima:acc.s vivo:ptc.pr.act.acc.s.f atque motabilis:acc.s.f qui:acc.s.f produco:3p.plpf.ind.act aqua:nom.p in species:acc.p suus:acc.p.f et omnis:acc.s.n volatile:acc.s secundum genus:acc.s suus:acc.s.n et video:3s.pf.ind.act deus:nom.s quod sum:3s.impf.subj.act bonus:nom.s.n
+@gn1c 22: benedico:3s.pf.ind.act+que is:dat.p dico:ptc.pr.act.nom.s.m cresco:2p.pr.imp.act et multiplico:2p.pr.imp.pass et repleo:2p.pr.imp.act aqua:acc.p mare:gen.s avis:nom.p+que multiplico:3p.pr.subj.pass super terra:acc.s
+@gn1c 23: et fio:ptc.pf.pass.nom.s.n sum:3s.pr.ind.act vesper:abl.s et mane dies:nom.s quintus:nom.s.m
+@gn1c 24: dico:3s.pf.ind.act quoque deus:nom.s produco:3s.pr.subj.act terra:nom.s anima:acc.s vivo:ptc.pr.act.acc.s.f in genus:abl.s suus:abl.s.n iumentum:acc.p et reptile:acc.p et bestia:acc.p terra:gen.s secundum species:acc.p suus:acc.p.f fio:ptc.pf.pass.nom.s.n+que sum:3s.pr.ind.act ita
+@gn1c 25: et facio:3s.pf.ind.act deus:nom.s bestia:acc.p terra:gen.s iuxta species:acc.p suus:acc.p.f et iumentum:acc.p et omnis:acc.s.n reptile:acc.s terra:gen.s in genus:abl.s suus:abl.s.n et video:3s.pf.ind.act deus:nom.s quod sum:3s.impf.subj.act bonus:nom.s.n
+@gn1c 26: et aio:3s.pr.ind.act facio:1p.pr.subj.act homo:acc.s ad imago:acc.s et similitudo:acc.s noster:acc.s.f et praesum:3s.pr.subj.act piscis:dat.p mare:gen.s et volatile:dat.p caelum:gen.s et bestia:dat.p universus:dat.s.f+que terra:dat.s omnis:dat.s.n+que reptile:dat.s qui:nom.s.n moveo:3s.pr.ind.pass in terra:abl.s
+@gn1c 27: et creo:3s.pf.ind.act deus:nom.s homo:acc.s ad imago:acc.s suus:acc.s.f ad imago:acc.s deus:gen.s creo:3s.pf.ind.act ille:acc.s.m masculus:acc.s.m et femina:acc.s creo:3s.pf.ind.act is:acc.p.m
+@gn1c 28: benedico:3s.pf.ind.act+que ille:dat.p deus:nom.s et aio:3s.pr.ind.act cresco:2p.pr.imp.act et multiplico:2p.pr.imp.pass et repleo:2p.pr.imp.act terra:acc.s et subicio:2p.pr.imp.act is:acc.s.f et dominor:2p.pr.imp.pass piscis:dat.p mare:gen.s et volatile:dat.p caelum:gen.s et universus:dat.p.n animans:dat.p qui:nom.p.n moveo:3p.pr.ind.pass super terra:acc.s
+@gn1c 29: dico:3s.pf.ind.act+que deus:nom.s ecce do:1s.pf.ind.act tu:dat.p omnis:acc.s.f herba:acc.s affero:ptc.pr.act.acc.s.f semen:acc.s super terra:acc.s et universus:acc.p.n lignum:acc.p qui:nom.p.n habeo:3p.pr.ind.act in semetipse:abl.p.n sementis:acc.s genus:gen.s suus:gen.s.n ut sum:3p.pr.subj.act tu:dat.p in esca:acc.s
+@gn1c 30: et cunctus:dat.p.n animans:dat.p terra:gen.s omnis:dat.s.f+que volucris:dat.s caelum:gen.s et universus:dat.p.n qui:nom.p.n moveo:3p.pr.ind.pass in terra:abl.s et in qui:abl.p.n sum:3s.pr.ind.act anima:nom.s vivo:ptc.pr.act.nom.s.f ut habeo:3p.pr.subj.act ad vescor:ger.acc et fio:ptc.pf.pass.nom.s.n sum:3s.pr.ind.act ita
+@gn1c 31: video:3s.pf.ind.act+que deus:nom.s cunctus:acc.p.n qui:acc.p.n facio:3s.plpf.ind.act et sum:3p.impf.ind.act valde bonus:nom.p.n et fio:ptc.pf.pass.nom.s.n sum:3s.pr.ind.act vesper:abl.s et mane dies:nom.s sextus:nom.s.m
+
+@ps22 1: psalmus:nom.s david:gen.s dominus:nom.s rego:3s.pr.ind.act ego:acc.s et nihil:nom.s ego:dat.s desum:3s.fut.ind.act
+@ps22 2: in locus:abl.s pascua:gen.s ibi ego:acc.s colloco:3s.pf.ind.act super aqua:acc.s refectio:gen.s educo:3s.pf.ind.act ego:acc.s
+@ps22 3: anima:acc.s meus:acc.s.f converto:3s.pf.ind.act deduco:3s.pf.ind.act ego:acc.s super semita:acc.p iustitia:gen.s propter nomen:acc.s suus:acc.s.n
+@ps22 4: nam etsi ambulo:1s.fpf.ind.act in medium:abl.s umbra:gen.s mors:gen.s non timeo:1s.fut.ind.act malus:acc.p.n quoniam tu:nom.s ego:abl.s+cum sum:2s.pr.ind.act virga:nom.s tuus:nom.s.f et baculus:nom.s tuus:nom.s.m ipse:nom.p.n ego:acc.s consolor:ptc.pf.pass.nom.p.n sum:3p.pr.ind.act
+@ps22 5: paro:2s.pf.ind.act in conspectus:abl.s meus:abl.s.m mensa:acc.s adversus is:acc.p.m qui:nom.p.m tribulo:3p.pr.ind.act ego:acc.s impinguo:2s.pf.ind.act in oleum:abl.s caput:acc.s meus:acc.s.n et calix:nom.s meus:nom.s.m inebrio:ptc.pr.act.nom.s.m quam praeclarus:nom.s.m sum:3s.pr.ind.act
+@ps22 6: et misericordia:nom.s tuus:nom.s.f subsequor:3s.fut.ind.pass ego:acc.s omnis:abl.p.m dies:abl.p vita:gen.s meus:gen.s.f et ut inhabito:1s.pr.subj.act in domus:abl.s dominus:gen.s in longitudo:acc.s dies:gen.p
+
+@mt6 9: sic ergo tu:nom.p oro:2p.fut.ind.act pater:voc.s noster:voc.s.m qui:nom.s.m sum:2s.pr.ind.act in caelum:abl.p sanctifico:3s.pr.subj.pass nomen:nom.s tuus:nom.s.n
+@mt6 10: advenio:3s.pr.subj.act regnum:nom.s tuus:nom.s.n fio:3s.pr.subj.act voluntas:nom.s tuus:nom.s.f sicut in caelum:abl.s et in terra:abl.s
+@mt6 11: panis:acc.s noster:acc.s.m supersubstantialis:acc.s.m do:2s.pr.imp.act ego:dat.p hodie
+@mt6 12: et dimitto:2s.pr.imp.act ego:dat.p debitum:acc.p noster:acc.p.n sicut et ego:nom.p dimitto:1p.pr.ind.act debitor:dat.p noster:dat.p.m
+@mt6 13: et ne ego:acc.p induco:2s.pr.subj.act in tentatio:acc.s sed libero:2s.pr.imp.act ego:acc.p a malus:abl.s.n amen
+
+@mt5 3: beatus:nom.p.m pauper:nom.p.m spiritus:abl.s quoniam ipse:gen.p.m sum:3s.pr.ind.act regnum:nom.s caelum:gen.p
+@mt5 4: beatus:nom.p.m mitis:nom.p.m quoniam ipse:nom.p.m possideo:3p.fut.ind.act terra:acc.s
+@mt5 5: beatus:nom.p.m qui:nom.p.m lugeo:3p.pr.ind.act quoniam ipse:nom.p.m consolor:3p.fut.ind.pass
+@mt5 6: beatus:nom.p.m qui:nom.p.m esurio:3p.pr.ind.act et sitio:3p.pr.ind.act iustitia:acc.s quoniam ipse:nom.p.m saturo:3p.fut.ind.pass
+@mt5 7: beatus:nom.p.m misericors:nom.p.m quoniam ipse:nom.p.m misericordia:acc.s consequor:3p.fut.ind.pass
+@mt5 8: beatus:nom.p.m mundus2:abl.s.n cor:abl.s quoniam ipse:nom.p.m deus:acc.s video:3p.fut.ind.act
+@mt5 9: beatus:nom.p.m pacificus:nom.p.m quoniam filius:nom.p deus:gen.s voco:3p.fut.ind.pass
+@mt5 10: beatus:nom.p.m qui:nom.p.m persecutio:acc.s patior:3p.pr.ind.pass propter iustitia:acc.s quoniam ipse:gen.p.m sum:3s.pr.ind.act regnum:nom.s caelum:gen.p
+@mt5 11: beatus:nom.p.m sum:2p.pr.ind.act cum2 maledico:3p.fpf.ind.act tu:dat.p et persequor:ptc.pf.pass.nom.p.m tu:acc.p sum:3p.fpf.ind.act et dico:3p.fpf.ind.act omnis:acc.s.n malus:acc.s.n adversus tu:acc.p mentior:ptc.pr.act.nom.p.m propter ego:acc.s
+@mt5 12: gaudeo:2p.pr.imp.act et exsulto:2p.pr.imp.act quoniam merces:nom.s vester:nom.s.f copiosus:nom.s.f sum:3s.pr.ind.act in caelum:abl.p sic enim persequor:ptc.pf.pass.nom.p.m sum:3p.pr.ind.act propheta:acc.p qui:nom.p.m sum:3p.pf.ind.act ante tu:acc.p
+
+@io1 1: in principium:abl.s sum:3s.impf.ind.act verbum:nom.s et verbum:nom.s sum:3s.impf.ind.act apud deus:acc.s et deus:nom.s sum:3s.impf.ind.act verbum:nom.s
+@io1 2: hic:nom.s.n sum:3s.impf.ind.act in principium:abl.s apud deus:acc.s
+@io1 3: omnis:nom.p.n per ipse:acc.s.m fio:ptc.pf.pass.nom.p.n sum:3p.pr.ind.act et sine ipse:abl.s.m fio:ptc.pf.pass.nom.s.n sum:3s.pr.ind.act nihil:nom.s qui:nom.s.n fio:ptc.pf.pass.nom.s.n sum:3s.pr.ind.act
+@io1 4: in ipse:abl.s.m vita:nom.s sum:3s.impf.ind.act et vita:nom.s sum:3s.impf.ind.act lux:nom.s homo:gen.p
+@io1 5: et lux:nom.s in tenebrae:abl.p luceo:3s.pr.ind.act et tenebrae:nom.p is:acc.s.f non comprehendo:3p.pf.ind.act
+@io1 6: sum:3s.pf.ind.act homo:nom.s mitto:ptc.pf.pass.nom.s.m a deus:abl.s qui:dat.s.m nomen:nom.s sum:3s.impf.ind.act ioannes:nom.s
+@io1 7: hic:nom.s.m venio:3s.pf.ind.act in testimonium:acc.s ut testimonium:acc.s perhibeo:3s.impf.subj.act de lumen:abl.s ut omnis:nom.p.m credo:3p.impf.subj.act per ille:acc.s.m
+@io1 8: non sum:3s.impf.ind.act ille:nom.s.m lux:nom.s sed ut testimonium:acc.s perhibeo:3s.impf.subj.act de lumen:abl.s
+@io1 9: sum:3s.impf.ind.act lux:nom.s verus:nom.s.f qui:nom.s.f illumino:3s.pr.ind.act omnis:acc.s.m homo:acc.s venio:ptc.pr.act.acc.s.m in hic:acc.s.m mundus:acc.s
+@io1 10: in mundus:abl.s sum:3s.impf.ind.act et mundus:nom.s per ipse:acc.s.m fio:ptc.pf.pass.nom.s.m sum:3s.pr.ind.act et mundus:nom.s is:acc.s.m non cognosco:3s.pf.ind.act
+@io1 11: in proprius:acc.p.n venio:3s.pf.ind.act et suus:nom.p.m is:acc.s.m non recipio:3p.pf.ind.act
+@io1 12: quotquot autem recipio:3p.pf.ind.act is:acc.s.m do:3s.pf.ind.act is:dat.p.m potestas:acc.s filius:acc.p deus:gen.s fio:pr.inf.act hic:dat.p.m qui:nom.p.m credo:3p.pr.ind.act in nomen:abl.s is:gen.s.m
+@io1 13: qui:nom.p.m non ex sanguis:abl.p neque ex voluntas:abl.s caro:gen.s neque ex voluntas:abl.s vir:gen.s sed ex deus:abl.s nascor:ptc.pf.pass.nom.p.m sum:3p.pr.ind.act
+@io1 14: et verbum:nom.s caro:nom.s fio:ptc.pf.pass.nom.s.n sum:3s.pr.ind.act et habito:3s.pf.ind.act in ego:abl.p et video:1p.pf.ind.act gloria:acc.s is:gen.s.m gloria:acc.s quasi unigenitus:gen.s.m a pater:abl.s plenus:nom.s.n gratia:gen.s et veritas:gen.s
+
+@lc2 1: fio:ptc.pf.pass.nom.s.n sum:3s.pr.ind.act autem in dies:abl.p ille:abl.p.m exeo:3s.pf.ind.act edictum:nom.s a caesar:abl.s augustus:abl.s ut describo:3s.impf.subj.pass universus:nom.s.m orbis:nom.s
+@lc2 2: hic:nom.s.f descriptio:nom.s primus:nom.s.f fio:ptc.pf.pass.nom.s.f sum:3s.pr.ind.act a praeses:abl.s syria:gen.s cyrinus:abl.s
+@lc2 3: et eo:3p.impf.ind.act omnis:nom.p.m ut profiteor:3p.impf.subj.pass singuli:nom.p.m in suus:acc.s.f civitas:acc.s
+@lc2 4: ascendo:3s.pf.ind.act autem et ioseph:nom.s a galilaea:abl.s de civitas:abl.s nazareth:abl.s in iudaea:acc.s in civitas:acc.s david:gen.s qui:nom.s.f voco:3s.pr.ind.pass bethlehem:nom.s is:abl.s.n quod sum:3s.impf.subj.act de domus:abl.s et familia:abl.s david:gen.s
+@lc2 5: ut profiteor:3s.impf.subj.pass cum maria:abl.s desponso:ptc.pf.pass.abl.s.f sui:dat.s uxor:abl.s praegnans:abl.s.f
+@lc2 6: fio:ptc.pf.pass.nom.s.n sum:3s.pr.ind.act autem cum2 sum:3p.impf.subj.act ibi impleo:ptc.pf.pass.nom.p.m sum:3p.pr.ind.act dies:nom.p ut pario:3s.impf.subj.act
+@lc2 7: et pario:3s.pf.ind.act filius:acc.s suus:acc.s.m primogenitus:acc.s.m et pannus:abl.p is:acc.s.m involvo:3s.pf.ind.act et reclino:3s.pf.ind.act is:acc.s.m in praesepium:abl.s quia non sum:3s.impf.ind.act is:dat.p.m locus:nom.s in diversorium:abl.s
+@lc2 8: et pastor:nom.p sum:3p.impf.ind.act in regio:abl.s idem:abl.s.f vigilo:ptc.pr.act.nom.p.m et custodio:ptc.pr.act.nom.p.m vigilia:acc.p nox:gen.s super grex:acc.s suus:acc.s.m
+@lc2 9: et ecce angelus:nom.s dominus:gen.s sto:3s.pf.ind.act iuxta ille:acc.p.m et claritas:nom.s deus:gen.s circumfulgeo:3s.pf.ind.act ille:acc.p.m et timeo:3p.pf.ind.act timor:abl.s magnus:abl.s.m
+@lc2 10: et dico:3s.pf.ind.act ille:dat.p.m angelus:nom.s nolo:2p.pr.imp.act timeo:pr.inf.act ecce enim evangelizo:1s.pr.ind.act tu:dat.p gaudium:acc.s magnus:acc.s.n qui:nom.s.n sum:3s.fut.ind.act omnis:dat.s.m populus:dat.s
+@lc2 11: quia nascor:ptc.pf.pass.nom.s.m sum:3s.pr.ind.act tu:dat.p hodie salvator:nom.s qui:nom.s.m sum:3s.pr.ind.act christus:nom.s dominus:nom.s in civitas:abl.s david:gen.s
+@lc2 12: et hic:nom.s.n tu:dat.p signum:nom.s invenio:2p.fut.ind.act infans:acc.s pannus:abl.p involvo:ptc.pf.pass.acc.s.m et pono:ptc.pf.pass.acc.s.m in praesepium:abl.s
+@lc2 13: et subito fio:ptc.pf.pass.nom.s.f sum:3s.pr.ind.act cum angelus:abl.s multitudo:nom.s militia:gen.s caelestis:gen.s.f laudo:ptc.pr.act.gen.p.m deus:acc.s et dico:ptc.pr.act.gen.p.m
+@lc2 14: gloria:nom.s in altus:abl.p.n.superl deus:dat.s et in terra:abl.s pax:nom.s homo:dat.p bonus:gen.s.f voluntas:gen.s
+
+@lc15 11: aio:3s.pr.ind.act autem homo:nom.s quidam:nom.s.m habeo:3s.pf.ind.act duo:acc.p.m filius:acc.p
+@lc15 12: et dico:3s.pf.ind.act adolescens:nom.s.m.comp ex ille:abl.p.m pater:dat.s pater:voc.s do:2s.pr.imp.act ego:dat.s portio:acc.s substantia:gen.s qui:nom.s.f ego:acc.s contingo:3s.pr.ind.act et divido:3s.pf.ind.act ille:dat.p.m substantia:acc.s
+@lc15 13: et non post multus:acc.p.m dies:acc.p congrego:ptc.pf.pass.abl.p.n omnis:abl.p.n adolescens:nom.s.m.comp filius:nom.s peregre proficiscor:ptc.pf.pass.nom.s.m sum:3s.pr.ind.act in regio:acc.s longinquus:acc.s.f et ibi dissipo:3s.pf.ind.act substantia:acc.s suus:acc.s.f vivo:ger.abl luxuriose
+@lc15 14: et postquam omnis:acc.p.n consummo:3s.plpf.subj.act fio:ptc.pf.pass.nom.s.f sum:3s.pr.ind.act fames:nom.s validus:nom.s.f in regio:abl.s ille:abl.s.f et ipse:nom.s.m coepi:3s.pf.ind.act egeo:pr.inf.act
+@lc15 15: et abeo:3s.pf.ind.act et adhaereo:3s.pf.ind.act unus:dat.s.m civis:gen.p regio:gen.s ille:gen.s.f et mitto:3s.pf.ind.act ille:acc.s.m in villa:acc.s suus:acc.s.f ut pasco:3s.impf.subj.act porcus:acc.p
+@lc15 16: et cupio:3s.impf.ind.act impleo:pr.inf.act venter:acc.s suus:acc.s.m de siliqua:abl.p qui:acc.p.f porcus:nom.p manduco:3p.impf.ind.act et nemo:nom.s ille:dat.s.m do:3s.impf.ind.act
+@lc15 17: in sui:acc.s autem revertor:ptc.pf.pass.nom.s.m dico:3s.pf.ind.act quantus:nom.p.m mercenarius:nom.p in domus:abl.s pater:gen.s meus:gen.s.m abundo:3p.pr.ind.act panis:abl.p ego:nom.s autem hic2 fames:abl.s pereo:1s.pr.ind.act
+@lc15 18: surgo:1s.fut.ind.act et eo:1s.fut.ind.act ad pater:acc.s meus:acc.s.m et dico:1s.fut.ind.act is:dat.s.m pater:voc.s pecco:1s.pf.ind.act in caelum:acc.s et coram tu:abl.s
+@lc15 19: iam non sum:1s.pr.ind.act dignus:nom.s.m voco:pr.inf.pass filius:nom.s tuus:nom.s.m facio:2s.pr.imp.act ego:acc.s sicut unus:acc.s.m de mercenarius:abl.p tuus:abl.p.m
+@lc15 20: et surgo:ptc.pr.act.nom.s.m venio:3s.pf.ind.act ad pater:acc.s suus:acc.s.m cum2 autem adhuc longe sum:3s.impf.subj.act video:3s.pf.ind.act ille:acc.s.m pater:nom.s ipse:gen.s.m et misericordia:abl.s moveo:ptc.pf.pass.nom.s.m sum:3s.pr.ind.act et accurro:ptc.pr.act.nom.s.m cado:3s.pf.ind.act super collum:acc.s is:gen.s.m et osculor:ptc.pf.pass.nom.s.m sum:3s.pr.ind.act is:acc.s.m
+@lc15 21: dico:3s.pf.ind.act+que is:dat.s.m filius:nom.s pater:voc.s pecco:1s.pf.ind.act in caelum:acc.s et coram tu:abl.s iam non sum:1s.pr.ind.act dignus:nom.s.m voco:pr.inf.pass filius:nom.s tuus:nom.s.m
+@lc15 22: dico:3s.pf.ind.act autem pater:nom.s ad servus:acc.p suus:acc.p.m cito profero:2p.pr.imp.act stola:acc.s primus:acc.s.f et induo:2p.pr.imp.act ille:acc.s.m et do:2p.pr.imp.act anulus:acc.s in manus:acc.s is:gen.s.m et calceamentum:acc.p in pes:acc.p is:gen.s.m
+@lc15 23: et adduco:2p.pr.imp.act vitulus:acc.s sagino:ptc.pf.pass.acc.s.m et occido:2p.pr.imp.act et manduco:1p.pr.subj.act et epulor:1p.pr.subj.pass
+@lc15 24: quia hic:nom.s.m filius:nom.s meus:nom.s.m mortuus:nom.s.m sum:3s.impf.ind.act et revivisco:3s.pf.ind.act pereo:3s.plpf.ind.act et invenio:ptc.pf.pass.nom.s.m sum:3s.pr.ind.act et coepi:3p.pf.ind.act epulor:pr.inf.pass
