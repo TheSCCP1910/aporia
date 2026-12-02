@@ -98,6 +98,8 @@ a { color: var(--lazuli); }
 .rubrica { font: 15px var(--uncial); color: var(--rubro); letter-spacing: .08em; }
 .folio h1, .folio h2.titulo { font: 400 clamp(32px, 4.5vw, 48px)/1.08 var(--uncial); color: var(--tinta); margin: 6px 0 4px; text-wrap: balance; }
 .folio .sub { font-style: italic; color: var(--tinta-suave); margin: 0 0 18px; font-size: 19px; }
+.folio .nota-narr { display: inline-block; margin: -8px 0 16px; padding: 3px 12px; border: 1px solid var(--ouro); border-radius: 999px; font-size: 14px; color: var(--tinta-suave); }
+.glossa .atest { font-size: 14px; color: var(--tinta-suave); border-left: 3px solid var(--ouro); padding-left: 8px; margin: 4px 0; }
 .folio h3 { font: 20px var(--uncial); color: var(--rubro); margin: 34px 0 10px; letter-spacing: .03em; }
 .folio h4 { font-size: 18px; margin: 18px 0 6px; color: var(--tinta); }
 .intro { max-width: 70ch; }
@@ -266,3 +268,47 @@ table.par td.term b { color: var(--rubro); font-weight: 400; }
   .cabeca, .indice, .controles, .glossa, .nav-cap { display: none !important; }
   .folio { box-shadow: none; }
 }
+
+/* ---------- pronúncia ---------- */
+.glossa .pron { font-size: 17px; margin: 2px 0 8px; }
+.pron b, .lab .grande b, .silabas + .explic b { color: var(--rubro); }
+.hif { color: var(--tinta-suave); margin: 0 1px; }
+.afi { font-family: 'Cardo', 'Gentium Plus', 'Charis SIL', serif; color: var(--tinta-suave); letter-spacing: .01em; }
+.pron-sis { font-size: 12px; color: var(--lazuli); margin-left: 4px; white-space: nowrap; }
+.fala-palavra { background: rgba(176, 134, 42, .55); border-radius: 3px; box-shadow: 0 0 0 2px rgba(176, 134, 42, .55); }
+fieldset.cfg { border: 1px solid var(--linha); border-radius: 8px; padding: 10px 16px; margin: 0 0 14px; }
+fieldset.cfg legend { font-family: var(--uncial); color: var(--rubro); padding: 0 6px; }
+fieldset.cfg label { display: block; margin: 6px 0; }
+.cfg-taxa { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+#labIn { font: inherit; font-size: 20px; padding: 6px 10px; border: 1px solid var(--linha); border-radius: 6px; background: var(--pergaminho); color: var(--tinta); min-width: 220px; }
+.lab table { margin-top: 8px; }
+.peso { display: inline-block; text-align: center; margin-right: 6px; }
+.peso small { display: block; color: var(--rubro); }
+.silabas { display: flex; flex-wrap: wrap; gap: 6px; font-size: 22px; margin: 8px 0; }
+.bt.certo { background: var(--verde); color: #fff; border-color: var(--verde); }
+.bt.errado { background: var(--rubro); color: #fff; border-color: var(--rubro); }
+
+/* ---------- casos ---------- */
+.maestria { display: grid; gap: 6px; max-width: 560px; }
+.maestria .barra { display: grid; grid-template-columns: 100px 1fr 46px; gap: 10px; align-items: center; font-size: 15px; }
+.maestria .trilho { height: 10px; border-radius: 5px; background: rgba(120, 90, 40, .18); overflow: hidden; }
+.maestria .cheio { height: 100%; background: var(--ouro); }
+.casos { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 14px; }
+.caso { border: 1px solid var(--linha); border-radius: 10px; padding: 10px 16px; background: rgba(255, 255, 255, .18); }
+.caso h4 { margin: 4px 0; }
+.caso h4 small { display: block; font-weight: normal; font-style: italic; color: var(--tinta-suave); }
+.nome-caso { font-family: var(--uncial); color: var(--rubro); }
+.caso .funcoes { margin: 6px 0; padding-left: 18px; font-size: 15px; }
+.caso .exemplos { padding-left: 18px; }
+.caso .exemplos li { margin: 6px 0; }
+b.alvo { color: var(--rubro); text-decoration: underline; text-underline-offset: 3px; }
+.quadro td { white-space: nowrap; }
+.quadro td b { color: var(--rubro); }
+.quadro th.sep { text-align: left; font-style: italic; font-weight: normal; color: var(--tinta-suave); }
+.quadro th small { font-weight: normal; font-style: italic; }
+.frase { font-size: 20px; line-height: 1.6; }
+#tabDecl input { width: 100%; min-width: 90px; font: inherit; padding: 2px 6px; border: 1px solid var(--linha); border-radius: 4px; background: var(--pergaminho); color: var(--tinta); }
+#tabDecl td.certo { background: rgba(60, 130, 70, .18); }
+#tabDecl td.errado { background: rgba(160, 40, 30, .14); }
+#tabDecl .resposta { display: block; color: var(--rubro); font-size: 13px; }
+#selDecl { font: inherit; max-width: 100%; padding: 4px 8px; border-radius: 6px; border: 1px solid var(--linha); background: var(--pergaminho); color: var(--tinta); }

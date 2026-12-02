@@ -12,14 +12,18 @@ const LA = SC.LA;
 
 const lat = JSON.parse(fs.readFileSync(path.join(__dirname, 'fontes/vulgata_clementina_trechos.json'), 'utf8'));
 const grc = JSON.parse(fs.readFileSync(path.join(__dirname, 'fontes/sblgnt_morphgnt_trechos.json'), 'utf8'));
-const formasGr = JSON.parse(fs.readFileSync(path.join(__dirname, 'fontes/sblgnt_morphgnt_formas.json'), 'utf8'));
+const formasGr = JSON.parse(fs.readFileSync(path.join(__dirname, 'fontes/formas_gr.json'), 'utf8'));
 
 /* ---------- latim ---------- */
 const anot = {};
-fs.readFileSync(path.join(__dirname, 'anotacoes_la.txt'), 'utf8').split('\n').forEach(l => {
+const lerAnot = arq => fs.readFileSync(path.join(__dirname, arq), 'utf8').split('\n').forEach(l => {
   const m = /^@(\w+) (\d+): (.*)$/.exec(l.trim());
   if (m) anot[m[1] + ':' + m[2]] = m[3].trim().split(/\s+/);
+  const t = /^=(\w+) (\d+): (.*)$/.exec(l.trim()); // narrativas do curso: texto na mesma fonte
+  if (t) (lat[t[1]] = lat[t[1]] || []).push({ v: +t[2], t: t[3].trim() });
 });
+lerAnot('anotacoes_la.txt');
+lerAnot('originais_la.txt');
 
 const ENCL = ['que', 'cum', 'ne', 've'];
 const erros = [];
@@ -89,7 +93,16 @@ for (const [trecho, vs] of Object.entries(grc)) {
     }),
   }));
 }
-// inventário de formas gregas atestadas (para os jogos): só dos lemas do currículo
+// Septuaginta (Rahlfs, com análise do lxx-morph revista) e narrativas do curso (conferidas com o NT e a LXX)
+for (const arq of ['lxx_trechos.json', 'originais_gr.json']) {
+  const d = JSON.parse(fs.readFileSync(path.join(__dirname, 'fontes', arq), 'utf8'));
+  for (const [trecho, vs] of Object.entries(d)) {
+    saidaGr[trecho] = vs.map(({ v, w }) => ({
+      v, w: w.map(t => { if (!SC.LEX_GR[t[1]]) faltamGr.add(t[1]); return t.slice(0, arq === 'originais_gr.json' ? 5 : 4); }),
+    }));
+  }
+}
+// inventário de formas gregas atestadas (tabelas e jogos): NT e, na falta, Gênesis grego; só lemas do léxico
 const invGr = {};
 for (const l of Object.keys(formasGr)) invGr[l] = formasGr[l];
 

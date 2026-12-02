@@ -16,8 +16,8 @@ SC.CORPUS = (() => {
       const [lema, encl] = lemaEncl.split('+');
       return { l, txt, lema, encl, cod, macr, lex: SC.LEX_LA[lema], ref };
     }
-    const [txt, lema, pos, cod] = w;
-    return { l, txt, lema, pos, cod, lex: SC.LEX_GR[lema], ref };
+    const [txt, lema, pos, cod, att] = w; // att: onde a forma é atestada (só nas narrativas do curso)
+    return { l, txt, lema, pos, cod, att, lex: SC.LEX_GR[lema], ref };
   }
   function versos(l, c) {
     if (!c.trecho) return [];
@@ -133,7 +133,10 @@ SC.CORPUS = (() => {
     const F = (SC.FORMAS_GR || {})[t.lema] || {};
     return Object.entries(F).map(([cod, f]) => ({ cod, f }));
   }
-  const PARALELO = { la: { mt6: ['mt6'], mt5: ['mt5'], io1: ['jo1a', 'jo1b'], lc2: ['lc2'], lc15: ['lc15'] }, gr: { mt6: ['mt6'], mt5: ['mt5'], jo1a: ['io1'], jo1b: ['io1'], lc2: ['lc2'], lc15: ['lc15'] } };
+  const PARALELO = {
+    la: { gn1a: ['gn1lxxa'], gn1b: ['gn1lxxa', 'gn1lxxb'], gn1c: ['gn1lxxb'], ps22: ['ps22lxx'], mt6: ['mt6'], mt5: ['mt5'], io1: ['jo1a', 'jo1b'], lc2: ['lc2'], lc15: ['lc15'] },
+    gr: { gn1lxxa: ['gn1a', 'gn1b'], gn1lxxb: ['gn1b', 'gn1c'], ps22lxx: ['ps22'], mt6: ['mt6'], mt5: ['mt5'], jo1a: ['io1'], jo1b: ['io1'], lc2: ['lc2'], lc15: ['lc15'] },
+  };
   function paralelo(l, trecho, v) {
     const outra = l === 'la' ? 'gr' : 'la';
     for (const tr of (PARALELO[l][trecho] || [])) {

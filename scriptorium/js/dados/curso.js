@@ -7,8 +7,90 @@ window.SC = window.SC || {};
 SC.CURSO = {
   la: [
     {
-      id: 'gn1a', n: 'I', trecho: 'gn1a', ref: 'Gn 1,1–8', titulo: 'In prīncipiō', sub: 'A criação da luz e do céu',
-      intro: `<p>O primeiro capítulo do Gênesis é o melhor portão de entrada para o latim: frases curtas, poucas palavras que se repetem muitas vezes (<i>Deus, dīxit, fīat, factum est, vīdit</i>) e uma estrutura que você logo antecipa.</p>
+      id: 'hier1', n: 'I', trecho: 'hier1', ref: 'Narrātiō I', titulo: 'Bethlehem', sub: 'Jerônimo, monge em Belém', narr: true,
+      intro: `<p>As narrativas deste curso, como a de hoje, foram escritas para você, no estilo de Hans Ørberg (<i>Lingua Latina per se illustrata</i>). Cada capítulo acrescenta poucas palavras, que se repetem muitas vezes, e as notas da margem as explicam <b>em latim</b>. As personagens são históricas: <b>Jerônimo</b>, que viveu em Belém de 386 até a morte, em 420, e ali traduziu a Bíblia para o latim; <b>Paula</b>, nobre romana, e sua filha <b>Eustóquio</b>, que o seguiram e fundaram mosteiros junto à gruta da Natividade. Jerônimo conta essa fundação na Ep. 108, o epitáfio de Paula.</p>
+        <p>Leia em voz alta. Não traduza: olhe a margem, olhe o contexto, adivinhe. Só depois clique na palavra.</p>`,
+      gram: [
+        { t: 'Est, sunt', h: `<p><i>Bethlehem oppidum <b>est</b>. In monastēriō <b>sunt</b> monachī.</i> O verbo <b>esse</b> (“ser, estar, haver”) faz <b>est</b> no singular e <b>sunt</b> no plural. Em latim o verbo costuma vir no fim da frase.</p>{{conj:sum:PAI}}` },
+        { t: 'Singular e plural: -a/-ae, -us/-ī, -um/-a', h: `<p><i>fēmina → fēminae</i>, <i>monachus → monachī</i>, <i>liber → librī</i>, <i>oppidum → oppida</i>. São as três terminações básicas do nominativo, o caso do sujeito e do predicativo.</p>{{decl:femina}}{{decl:monachus}}{{decl:oppidum}}` },
+        { t: 'In + ablativo: onde?', h: `<p><i>in Iūdaeā, in cellā, in oppidō, in monastēriō</i>: depois de <b>in</b>, para dizer <b>onde</b> algo está, o nome vai para o <b>ablativo</b>: <b>-ā</b> (1ª declinação), <b>-ō</b> (2ª). Compare: <i>cella</i> (nominativo) e <i>in cellā</i> (ablativo).</p>` },
+        { t: 'O adjetivo concorda', h: `<p><i>oppidum magnum</i>, <i>cella parva</i>, <i>multī librī</i>, <i>fēminae Rōmānae</i>: o adjetivo toma o gênero, o número e o caso do substantivo. Por isso <i>Hierōnymus Rōmānus</i>, mas <i>Paula Rōmāna</i>.</p>` },
+        { t: 'Perguntas: ubi? e -ne', h: `<p><b>Ubi</b> pergunta “onde?”: <i>Ubi est Hierōnymus?</i> A partícula <b>-ne</b>, colada à primeira palavra, transforma a frase em pergunta de sim ou não: <i>Est<b>ne</b> Hierōnymus sōlus?</i> Responde-se repetindo o verbo: <i>Est</i> ou <i>Nōn est</i>.</p>` },
+        { t: 'Um primeiro genitivo', h: `<p><i>monastērium virōrum</i>, <i>monastērium fēminārum</i>, <i>librī Hierōnymī</i>: a terminação <b>-ōrum</b>, <b>-ārum</b>, <b>-ī</b> responde “de quem?”. O genitivo volta, com calma, no Gênesis.</p>` },
+      ],
+      quaest: [
+        { q: 'Ubi est Bethlehem?', op: ['In Iūdaeā', 'In Eurōpā', 'In Ītaliā'], r: 0 },
+        { q: 'Estne Bethlehem magnum oppidum?', op: ['Nōn est: parvum est', 'Est: magnum est', 'Bethlehem nōn est oppidum'], r: 0 },
+        { q: 'Quid est prope spēluncam?', op: ['Monastērium', 'Mare', 'Silva'], r: 0 },
+        { q: 'Quis est Hierōnymus?', op: ['Monachus Rōmānus', 'Iūdaeus', 'Fēmina'], r: 0 },
+        { q: 'Quae fēmina māter est?', op: ['Paula', 'Eustochium', 'Nūlla'], r: 0 },
+        { q: 'Quid est in cellā Hierōnymī?', op: ['Multī librī', 'Spēlunca', 'Monachī'], r: 0 },
+      ],
+      trad: {
+        1: 'Belém é uma cidade pequena. Belém fica na Judeia.',
+        2: 'A Judeia fica na Ásia, não na Europa.',
+        3: 'Belém não é uma cidade grande, mas pequena.',
+        4: 'Na cidade há uma gruta. Na gruta nasceu Jesus Cristo.',
+        5: 'Perto da gruta há um mosteiro. No mosteiro há monges.',
+        6: 'Jerônimo é monge. Jerônimo não é judeu, mas romano.',
+        7: 'Perto do mosteiro dos homens há também um mosteiro das mulheres.',
+        8: 'Paula e Eustóquio são mulheres romanas. Paula é a mãe; Eustóquio, a filha.',
+        9: 'Onde está Jerônimo? Jerônimo está na cela.',
+        10: 'A cela é pequena, mas na cela há muitos livros.',
+        11: 'Os livros de Jerônimo são latinos, gregos e hebraicos.',
+        12: 'Jerônimo está sozinho? Não está sozinho: com Jerônimo estão os livros e Deus.',
+        13: 'Jerônimo diz: Ignorar as Escrituras é ignorar Cristo.',
+      },
+      notas: {
+        4: 'Que Jesus nasceu numa gruta é tradição antiga: Justino (Diálogo com Trifão 78, c. 160) e Orígenes (Contra Celso I,51) já falam da gruta de Belém. A basílica da Natividade foi construída sobre ela no tempo de Constantino.',
+        6: '“Romano” no sentido de cidadão do Império. Jerônimo nasceu em Estridão, “nos confins da Dalmácia e da Panônia” (De viris illustribus 135), e estudou em Roma.',
+        13: 'Frase autêntica de Jerônimo, no prólogo do Comentário a Isaías. O Concílio Vaticano II a cita em Dei Verbum 25.',
+      },
+    },
+    {
+      id: 'hier2', n: 'II', trecho: 'hier2', ref: 'Narrātiō II', titulo: 'Cella Hierōnymī', sub: 'O tradutor e o sonho', narr: true,
+      intro: `<p>Jerônimo trabalha à noite, à luz de uma lamparina. Traduz o Antigo Testamento <b>do hebraico</b> (<i>iūxtā Hebraeōs</i>), coisa rara entre os cristãos de língua latina, que liam a Bíblia traduzida do grego. Para isso estudou com mestres judeus. Um deles, <b>Baraninas</b>, vinha às escondidas, de noite. Jerônimo o conta na Ep. 84,3: <i>Quō labōre, quō pretiō Baraninam nocturnum habuī praeceptōrem! Timēbat enim Iūdaeōs.</i></p>
+        <p>A segunda metade lembra o sonho que o próprio Jerônimo narra à jovem Eustóquio (Ep. 22,30). O episódio é anterior a Belém: aconteceu por volta de 375, na Síria, numa Quaresma em que ele estava doente de febre.</p>`,
+      gram: [
+        { t: 'O acusativo: o que se escreve, o que se ama', h: `<p><i>Hierōnymus <b>librum</b> scrībit. Lucerna <b>cellam</b> illūminat. Hierōnymus librōs Cicerōnis <b>amat</b>.</i> O objeto direto vai para o <b>acusativo</b>: <b>-am</b>, <b>-um</b>, <b>-em</b> no singular; <b>-ās</b>, <b>-ōs</b>, <b>-ēs</b> no plural.</p>{{decl:liber}}` },
+        { t: 'In + acusativo: para onde?', h: `<p>Compare: <i>in <b>cellā</b> sedet</i> (ablativo: <b>onde</b> está) e <i>ex linguā Hebraicā <b>in linguam Latīnam</b> vertit</i> (acusativo: <b>para onde</b> vai). A mesma preposição muda de sentido conforme o caso.</p>` },
+        { t: 'O presente: -t, -nt', h: `<p><i>sedet, scrībit, lūcet, venit, timet, legit</i>: a 3ª pessoa do singular termina em <b>-t</b>; o plural, em <b>-nt</b>. A vogal antes dela mostra a conjugação: <i>amat</i> (1ª), <i>sedet</i> (2ª), <i>scrībit</i> (3ª), <i>venit</i> (4ª).</p>{{conj:scribo:PAI}}` },
+        { t: 'Quis? Quid?', h: `<p><b>Quis</b> pergunta por pessoas (“quem?”), <b>quid</b> por coisas (“o quê?”): <i>Quis es? — Christiānus sum. Quid scrībit? — Scrīptūrās.</i></p>{{decl:quis}}` },
+        { t: 'Sum, es, est', h: `<p>No sonho aparecem as outras pessoas de <i>esse</i>: <i>Quis <b>es</b>?</i> (“tu és”) — <i>Christiānus <b>sum</b></i> (“eu sou”).</p>` },
+        { t: 'Vocātur, mentīris: a forma passiva', h: `<p><i>Magister Baraninas <b>vocātur</b></i>: “chama-se”, “é chamado”. A terminação <b>-tur</b> é passiva. Alguns verbos, os <b>depoentes</b>, só têm forma passiva, mas sentido ativo: <i><b>mentīris</b></i>, “mentes”.</p>` },
+      ],
+      quaest: [
+        { q: 'Quid est in mēnsā?', op: ['Lucerna', 'Liber', 'Leō'], r: 0 },
+        { q: 'Ex quā linguā Hierōnymus Scrīptūrās vertit?', op: ['Ex linguā Hebraicā', 'Ex linguā Latīnā', 'Ex linguā Graecā'], r: 0 },
+        { q: 'Quis Hierōnymum linguam Hebraicam docet?', op: ['Baraninas', 'Cicerō', 'Paula'], r: 0 },
+        { q: 'Cūr Baraninas nocte venit?', op: ['Quia Iūdaeōs timet', 'Quia diē dormit', 'Quia lucernam nōn habet'], r: 0 },
+        { q: 'Quis est Cicerō?', op: ['Ōrātor Rōmānus', 'Monachus', 'Iūdex'], r: 0 },
+        { q: 'Quid Hierōnymus iūdicī respondet?', op: ['Christiānus sum', 'Cicerōniānus sum', 'Iūdaeus sum'], r: 0 },
+      ],
+      trad: {
+        1: 'É noite. Jerônimo está sentado na cela e escreve.',
+        2: 'Na mesa há uma lamparina. A lamparina brilha e ilumina a cela.',
+        3: 'O que Jerônimo escreve? Jerônimo traduz as Sagradas Escrituras da língua hebraica para a língua latina.',
+        4: 'Jerônimo sabe bem a língua hebraica, pois tem um mestre judeu.',
+        5: 'O mestre se chama Baraninas. Baraninas não vem de dia, mas de noite.',
+        6: 'Por que vem de noite? Porque tem medo dos judeus.',
+        7: 'Jerônimo o chama de “mestre noturno”.',
+        8: 'Jerônimo também ama os livros de Cícero. Cícero é um orador romano.',
+        9: 'Certa vez, em sonho, Jerônimo está de pé diante de um juiz.',
+        10: 'O juiz pergunta: Quem és? Jerônimo responde: Sou cristão.',
+        11: 'O juiz diz: Mentes, és ciceroniano, não cristão: onde está o teu tesouro, ali está também o teu coração.',
+        12: 'Jerônimo promete: Nunca mais lerei livros profanos.',
+        13: 'Agora Jerônimo lê as Sagradas Escrituras, de noite e de dia.',
+      },
+      notas: {
+        5: 'Jerônimo, Ep. 84,3. Antes de Belém, no deserto de Cálcis, ele já tinha começado o hebraico com um judeu convertido (Ep. 125,12).',
+        11: 'Palavras do juiz na Ep. 22,30: Mentīris, Cicerōniānus es, nōn Christiānus; ubi thēsaurus tuus, ibi et cor tuum (cf. Mt 6,21).',
+        12: 'Na carta, a promessa é: Domine, sī umquam habuerō cōdicēs saeculārēs, sī lēgerō, tē negāvī. Rufino acusou Jerônimo de perjúrio, porque continuou citando os clássicos; Jerônimo respondeu que não se pode cobrar a promessa feita num sonho (Contra Rufinum I,30–31).',
+      },
+    },
+    {
+      id: 'gn1a', n: 'III', trecho: 'gn1a', ref: 'Gn 1,1–8', titulo: 'In prīncipiō', sub: 'A criação da luz e do céu',
+      intro: `<p>O primeiro capítulo do Gênesis é o melhor portão de entrada para o latim bíblico: frases curtas, poucas palavras que se repetem muitas vezes (<i>Deus, dīxit, fīat, factum est, vīdit</i>) e uma estrutura que você logo antecipa.</p>
         <p>Leia o texto em voz alta, sem traduzir. Quando não entender, olhe as notas na margem, que explicam a palavra <b>em latim</b>, com sinais (↑ ↓ ≠ =). Só depois clique na palavra para ver o significado em português.</p>`,
       gram: [
         { t: 'Quem faz e o que é feito: nominativo e acusativo', h: `<p>Em <i>creāvit <b>Deus</b> caelum et <b>terram</b></i>, quem cria é <b>Deus</b> (nominativo, o sujeito) e o que é criado é <b>terram</b> (acusativo, o objeto). Em latim é a <b>terminação</b>, e não a ordem das palavras, que diz quem faz o quê: <i>Deus terram creāvit</i> e <i>terram creāvit Deus</i> dizem o mesmo.</p>{{decl:terra}}` },
@@ -35,7 +117,7 @@ SC.CURSO = {
       },
     },
     {
-      id: 'gn1b', n: 'II', trecho: 'gn1b', ref: 'Gn 1,9–19', titulo: 'Terra et lūmināria', sub: 'A terra seca, as plantas e os astros',
+      id: 'gn1b', n: 'IV', trecho: 'gn1b', ref: 'Gn 1,9–19', titulo: 'Terra et lūmināria', sub: 'A terra seca, as plantas e os astros',
       intro: `<p>O texto segue o mesmo ritmo: Deus diz, a coisa se faz, Deus vê que é boa. Repare no que muda: agora aparecem <b>plurais</b> (<i>aquae, lūmināria, stēllās</i>) e o <b>genitivo</b>, o caso que responde “de quem? de quê?” (<i>congregātiōnēs aquārum</i>, “os ajuntamentos <b>das águas</b>”).</p>`,
       gram: [
         { t: 'O genitivo: “de”', h: `<p><i>in firmāmentō <b>caelī</b></i> = “no firmamento <b>do céu</b>”; <i>bēstiās <b>terrae</b></i> = “as feras <b>da terra</b>”. O genitivo singular da 1ª declinação termina em <b>-ae</b>; o da 2ª, em <b>-ī</b>.</p>{{decl:caelum}}` },
@@ -65,7 +147,7 @@ SC.CURSO = {
       },
     },
     {
-      id: 'gn1c', n: 'III', trecho: 'gn1c', ref: 'Gn 1,20–31', titulo: 'Animālia et homō', sub: 'Os animais e o ser humano',
+      id: 'gn1c', n: 'V', trecho: 'gn1c', ref: 'Gn 1,20–31', titulo: 'Animālia et homō', sub: 'Os animais e o ser humano',
       intro: `<p>Os seres vivos enchem as águas, o céu e a terra; por fim, o ser humano é criado “à imagem de Deus”. Você vai encontrar a <b>3ª declinação</b> (<i>homō, hominis; piscis; mare</i>), o <b>ablativo</b> com preposições (<i>in terrā, sub firmāmentō</i>) e o <b>imperativo</b>: <i>Crēscite et multiplicāminī!</i></p>`,
       gram: [
         { t: 'O ablativo: onde, com quê, de onde', h: `<p>Depois de <b>in</b> (“em”), <b>sub</b>, <b>ā/ab</b>, <b>ex</b>, <b>dē</b>, <b>cum</b> e <b>sine</b>, o latim usa o ablativo: <i>in terr<b>ā</b>, sub firmāment<b>ō</b>, in gener<b>e</b> suō</i>. Mas <i>in</i> com acusativo indica movimento “para dentro de”: <i>in speciēs suās</i>.</p>` },
@@ -95,7 +177,45 @@ SC.CURSO = {
       },
     },
     {
-      id: 'ps22', n: 'IV', trecho: 'ps22', ref: 'Sl 22 (23)', titulo: 'Dominus regit mē', sub: 'O Senhor é meu pastor',
+      id: 'hier3', n: 'VI', trecho: 'hier3', ref: 'Narrātiō III', titulo: 'Leō claudus', sub: 'A lenda do leão', narr: true,
+      intro: `<p>Jerônimo nunca fala de um leão. A história nasceu no Oriente, com outro santo: <b>Gerásimo</b>, abade junto ao Jordão, cujo leão João Mosco conta no <i>Prado espiritual</i> (cap. 107, início do séc. VII). No Ocidente ela passou a Jerônimo, talvez pela semelhança entre <i>Gerasimus</i> e <i>Geronimus</i>. Aparece numa Vida anônima medieval (a chamada <i>Plērōsque nīmīrum</i>) e na <i>Legenda aurea</i> de Tiago de Voragine (c. 1260), que seguimos aqui. Por isso o leão está aos pés de Jerônimo em tantos quadros, de Antonello da Messina a Dürer.</p>
+        <p>Agora a narrativa passa para o <b>passado</b>, com os tempos que você conheceu no Gênesis.</p>`,
+      gram: [
+        { t: 'Perfeito: o que aconteceu', h: `<p><i>intrāv<b>it</b>, vīd<b>ērunt</b>, timu<b>ērunt</b>, fūg<b>ērunt</b>, prōcess<b>it</b>, extrāx<b>it</b></i>: o perfeito narra os fatos da história, um depois do outro. O tema do perfeito se forma de vários modos: <i>-v-</i> (<i>intrāvit</i>), <i>-u-</i> (<i>timuit</i>), <i>-s-</i> (<i>prōcessit, extrāxit</i> = extrah-s-it), ou alongando a vogal (<i>fugit → fūgit, venit → vēnit</i>).</p>{{conj:video:XAI}}` },
+        { t: 'Imperfeito: o cenário', h: `<p><i>Hierōnymus <b>sedēbat</b>… Leō <b>claudicābat</b>… pēs eius <b>dolēbat</b></i>: o imperfeito (<b>-bat, -bant</b>) descreve o que estava acontecendo, o pano de fundo, ou o que se repetia (<i>cotīdiē asinus ligna <b>portābat</b></i>). O perfeito, por sua vez, faz a história andar: <i>subitō leō <b>intrāvit</b></i>.</p>{{conj:porto:IAI}}` },
+        { t: 'O dativo: a quem?', h: `<p><i><b>leōnī</b> obviam prōcessit</i> (“foi ao encontro do leão”), <i>pedem <b>Hierōnymō</b> ostendit</i> (“mostrou a pata a Jerônimo”). O dativo indica a pessoa a quem algo é dado, mostrado ou dito: <b>-ō</b> (2ª), <b>-ī</b> (3ª), <b>-ae</b> (1ª).</p>{{decl:leo}}` },
+        { t: 'Imperativo: Lavāte!', h: `<p><i><b>Lavāte</b> pedēs leōnis!</i> O imperativo plural termina em <b>-te</b>: <i>lavā-te, vidē-te, audī-te</i>; na 3ª conjugação, <i>-ite</i>: <i>dūc-ite</i>. O singular é o tema puro: <i>lavā!, vidē!, audī!, dūc!</i></p>` },
+        { t: 'Futuro: erit, custōdiet', h: `<p><i>Leō ōtiōsus nōn <b>erit</b>: asinum <b>custōdiet</b>.</i> <b>Erit</b> é o futuro de <i>est</i>. Na 3ª e na 4ª conjugações o futuro tem <b>-e-</b>: <i>custōdi-e-t, dūc-e-t</i>; na 1ª e na 2ª, <b>-bi-</b>: <i>portā-bi-t, vidē-bi-t</i>.</p>` },
+      ],
+      quaest: [
+        { q: 'Quis in monastērium intrāvit?', op: ['Leō', 'Asinus', 'Mercātor'], r: 0 },
+        { q: 'Cūr leō claudicābat?', op: ['Quia pēs eius dolēbat', 'Quia senex erat', 'Quia dormiēbat'], r: 0 },
+        { q: 'Quid fēcērunt frātrēs, cum leōnem vīdērunt?', op: ['Fūgērunt', 'Rīsērunt', 'Leōnem cēpērunt'], r: 0 },
+        { q: 'Quid frātrēs in plantā pedis invēnērunt?', op: ['Spīnās', 'Vulnus nūllum', 'Lapidem'], r: 0 },
+        { q: 'Quid leō cotīdiē custōdiēbat?', op: ['Asinum', 'Librōs', 'Portam'], r: 0 },
+      ],
+      trad: {
+        1: 'Certo dia, ao entardecer, Jerônimo estava sentado com os irmãos no mosteiro.',
+        2: 'De repente, um grande leão entrou no mosteiro.',
+        3: 'O leão mancava, pois a sua pata doía.',
+        4: 'Os irmãos viram o leão, tiveram medo, fugiram.',
+        5: 'Jerônimo, porém, não fugiu, mas foi ao encontro do leão como de um hóspede.',
+        6: 'O leão mostrou a Jerônimo a pata ferida.',
+        7: 'Jerônimo chamou os irmãos e disse: Lavai as patas do leão!',
+        8: 'Os irmãos lavaram as patas e encontraram espinhos na planta da pata.',
+        9: 'Jerônimo tirou os espinhos da pata e tratou a ferida com cuidado.',
+        10: 'Logo o leão ficou são e deixou de lado toda a ferocidade.',
+        11: 'O leão passou a morar no mosteiro com os irmãos, como um animal doméstico.',
+        12: 'Jerônimo disse: O nosso leão não ficará ocioso: guardará o nosso jumento.',
+        13: 'Todos os dias o jumento carregava lenha da floresta, e o leão levava o jumento ao pasto e o guardava.',
+      },
+      notas: {
+        5: 'Quasi hospitī obviam prōcessit: palavras da Legenda aurea.',
+        10: 'Omnī feritāte dēpositā, diz a Legenda aurea, com um ablativo absoluto que você verá no capítulo de S. Martinho.',
+      },
+    },
+    {
+      id: 'ps22', n: 'VII', trecho: 'ps22', ref: 'Sl 22 (23)', titulo: 'Dominus regit mē', sub: 'O Senhor é meu pastor',
       intro: `<p>A Vulgata numera os Salmos como a Septuaginta: o nosso Salmo 23 é ali o 22. O texto é o do <b>Saltério Galicano</b>, que Jerônimo revisou a partir do grego; por isso diz <i>Dominus regit mē</i> (do grego κύριος ποιμαίνει με, “o Senhor me apascenta”), e não “o Senhor é meu pastor”.</p>
         <p>É o capítulo dos <b>pronomes</b>: <i>mē, mihi, tū, mēcum</i>.</p>`,
       gram: [
@@ -119,7 +239,44 @@ SC.CURSO = {
       },
     },
     {
-      id: 'mt6', n: 'V', trecho: 'mt6', ref: 'Mt 6,9–13', titulo: 'Pater noster', sub: 'O Pai-Nosso',
+      id: 'hier4', n: 'VIII', trecho: 'hier4', ref: 'Narrātiō IV', titulo: 'Asinus āmissus', sub: 'O jumento perdido', narr: true,
+      intro: `<p>Continuação da lenda, ainda segundo a <i>Legenda aurea</i>. O leão adormece, o jumento desaparece, e os irmãos tiram a conclusão mais óbvia… Repare como a narrativa combina os três tempos do passado: o <b>imperfeito</b> para o cenário, o <b>perfeito</b> para os fatos e o <b>mais-que-perfeito</b> para o que aconteceu antes.</p>`,
+      gram: [
+        { t: 'Mais-que-perfeito: portāverat', h: `<p><i>sīcut asinus anteā <b>portāverat</b></i>: “como o jumento <b>tinha carregado</b> antes”. O mais-que-perfeito (<b>-erat, -erant</b> sobre o tema do perfeito) indica um fato anterior a outro fato passado.</p>{{conj:porto:YAI}}` },
+        { t: 'O particípio perfeito: excitātus, territī', h: `<p><i>Leō ē somnō <b>excitātus</b></i>, “o leão, acordado do sono”; <i>mercātōrēs <b>territī</b></i>, “os mercadores, aterrorizados”. O particípio perfeito passivo (<b>-tus, -ta, -tum</b>) funciona como adjetivo e concorda com o nome.</p>` },
+        { t: 'Is, ea, id', h: `<p><i>eīs ignōvit</i> (“perdoou-<b>lhes</b>”), <i>pēs <b>eius</b></i> (“a pata <b>dele</b>”): o pronome <b>is, ea, id</b> retoma alguém já mencionado.</p>{{decl:is}}` },
+        { t: 'Sēcum', h: `<p><i>asinum <b>sēcum</b> dūxērunt</i>: “levaram o jumento <b>consigo</b>”. A preposição <i>cum</i> cola-se ao fim dos pronomes pessoais e reflexivos: <i>mēcum, tēcum, sēcum, nōbīscum, vōbīscum</i>.</p>` },
+        { t: 'Nōlīte + infinitivo', h: `<p><i><b>Nōlīte</b> leōnem <b>accūsāre</b></i>: “não acuseis o leão”. A proibição educada usa o imperativo de <i>nōlle</i> (“não querer”) com infinitivo: <i>nōlī</i> (a uma pessoa), <i>nōlīte</i> (a várias).</p>` },
+      ],
+      quaest: [
+        { q: 'Quid faciēbat leō, cum mercātōrēs vēnērunt?', op: ['Dormiēbat', 'Edēbat', 'Ligna portābat'], r: 0 },
+        { q: 'Quid mercātōrēs cēpērunt?', op: ['Asinum', 'Leōnem', 'Camēlōs frātrum'], r: 0 },
+        { q: 'Quid frātrēs dīxērunt?', op: ['Leō asinum comēdit', 'Mercātōrēs asinum cēpērunt', 'Asinus in silvā est'], r: 0 },
+        { q: 'Quod officium leō accēpit?', op: ['Ligna portābat', 'Monastērium custōdiēbat', 'Nūllum'], r: 0 },
+        { q: 'Quis mercātōribus ignōvit?', op: ['Hierōnymus', 'Leō', 'Asinus'], r: 0 },
+      ],
+      trad: {
+        1: 'Certo dia o leão dormia no pasto, e o jumento, sozinho, comia capim.',
+        2: 'Então uns mercadores passavam com camelos e viram o jumento sozinho.',
+        3: 'Os mercadores pegaram o jumento e o levaram consigo.',
+        4: 'O leão, despertado do sono, procurou o jumento, mas não o encontrou.',
+        5: 'Triste, o leão voltou ao mosteiro e parou diante da porta.',
+        6: 'Os irmãos disseram: O leão comeu o nosso jumento!',
+        7: 'Jerônimo, porém, disse: Não acuseis o leão. Mas, já que não guardou o jumento, agora fará o serviço do jumento.',
+        8: 'Assim, o leão carregava lenha da floresta, como o jumento carregara antes.',
+        9: 'Muitos dias depois, os mercadores voltavam com os camelos e com o jumento.',
+        10: 'O leão reconheceu o jumento e rugiu com força.',
+        11: 'Os mercadores fugiram aterrorizados, e o leão tocou o jumento e os camelos até o mosteiro.',
+        12: 'Os irmãos viram e compreenderam: o leão era inocente.',
+        13: 'Os mercadores foram a Jerônimo e pediram perdão, e Jerônimo os perdoou de bom grado.',
+      },
+      notas: {
+        10: 'Rugiit (por rugīvit): no perfeito em -īvī, o v cai com frequência (audiit, petiit).',
+        13: 'Na Legenda aurea, os mercadores ainda prometem dar todos os anos aos monges uma medida de azeite.',
+      },
+    },
+    {
+      id: 'mt6', n: 'IX', trecho: 'mt6', ref: 'Mt 6,9–13', titulo: 'Pater noster', sub: 'O Pai-Nosso',
       intro: `<p>Talvez o texto latino mais recitado da história. Muitos o sabem de cor: aproveite e observe <b>por que</b> cada palavra tem a forma que tem.</p>`,
       gram: [
         { t: 'O vocativo: chamar alguém', h: `<p><i>Pater noster</i> é vocativo: chama-se o Pai. Na maioria das palavras o vocativo é igual ao nominativo; na 2ª declinação em <i>-us</i> termina em <b>-e</b> (<i>Domin-e</i>), e em <i>-ius</i>, em <b>-ī</b> (<i>fīlī</i>).</p>` },
@@ -142,7 +299,7 @@ SC.CURSO = {
       },
     },
     {
-      id: 'mt5', n: 'VI', trecho: 'mt5', ref: 'Mt 5,3–12', titulo: 'Beātī', sub: 'As bem-aventuranças',
+      id: 'mt5', n: 'X', trecho: 'mt5', ref: 'Mt 5,3–12', titulo: 'Beātī', sub: 'As bem-aventuranças',
       intro: `<p>Oito frases com a mesma estrutura: <i>Beātī …, quoniam ipsī …</i>. A repetição é ideal para fixar o <b>plural</b>, o <b>relativo</b> <i>quī</i> e o <b>futuro passivo</b>.</p>
         <p class="pequeno">Note que a Vulgata põe os mansos (v. 4) antes dos que choram (v. 5), ao contrário do texto grego crítico: a ordem desses dois versículos varia nos manuscritos.</p>`,
       gram: [
@@ -170,7 +327,48 @@ SC.CURSO = {
       },
     },
     {
-      id: 'io1', n: 'VII', trecho: 'io1', ref: 'Jo 1,1–14', titulo: 'In prīncipiō erat Verbum', sub: 'O prólogo de João',
+      id: 'mart', n: 'XI', trecho: 'mart', ref: 'Narrātiō V', titulo: 'Mārtīnus et pauper', sub: 'A capa de S. Martinho', narr: true,
+      intro: `<p><b>Sulpício Severo</b> escreveu a <i>Vida de S. Martinho</i> por volta de 396, quando o santo, então bispo de Tours, ainda vivia. O capítulo 3 conta o episódio mais famoso. Em Amiens, num inverno muito rigoroso, o jovem soldado, ainda catecúmeno, divide a capa com um pobre. Nossa narrativa simplifica o texto de Sulpício, mas conserva as suas frases-chave, e as palavras de Cristo (v. 12) são as do original. A metade da capa (<i>cappa</i>) que ficou com Martinho tornou-se relíquia dos reis francos. O oratório onde era guardada chamou-se <i>cappella</i>, e daí vem a palavra “capela”.</p>`,
+      gram: [
+        { t: 'Ablativo absoluto', h: `<p><i><b>Gladiō arreptō</b> chlamydem dīvīsit</i>: “<b>empunhada a espada</b>, cortou a capa”. <i><b>Nocte īnsecūtā</b></i>: “<b>vinda a noite seguinte</b>”. Um nome e um particípio no <b>ablativo</b>, soltos do resto da frase, formam uma oração de circunstância (tempo, causa, modo). É uma das construções mais típicas da prosa latina.</p>` },
+        { t: 'O particípio presente: -ns, -ntis', h: `<p><i>ā <b>praetereuntibus</b></i> (“aos que passavam”), <i>ex <b>circumstantibus</b></i> (“dos que estavam em volta”), <i>Iēsum <b>dīcentem</b></i> (“Jesus, dizendo”). O particípio presente se declina como um adjetivo da 3ª declinação.</p>{{decl:dico:ptc}}` },
+        { t: 'Cum + subjuntivo', h: `<p><i><b>cum</b> frīgus magnum <b>esset</b></i> (“como fazia muito frio”), <i><b>cum</b> Mārtīnus <b>dormīret</b></i> (“enquanto Martinho dormia”). Na narrativa, <i>cum</i> com o subjuntivo imperfeito apresenta as circunstâncias da ação principal.</p>{{conj:sum:IAS}}` },
+        { t: 'Quid ageret?', h: `<p>“Que havia de fazer?” O <b>subjuntivo deliberativo</b> exprime a pergunta que alguém se faz quando não sabe o que fazer. Sulpício, como bom narrador, põe o leitor dentro da hesitação de Martinho.</p>` },
+        { t: 'A 3ª declinação', h: `<p><i>pauper, pauperis; pars, partis; vōx, vōcis; mīles, mīlitis</i>: o nominativo engana, e é o <b>genitivo</b> que mostra o tema. Por isso os dicionários dão sempre as duas formas.</p>{{decl:pars}}` },
+      ],
+      quaest: [
+        { q: 'Quis erat Mārtīnus?', op: ['Mīles Rōmānus', 'Monachus', 'Mercātor'], r: 0 },
+        { q: 'Ubi Mārtīnus pauperem vīdit?', op: ['Ad portam cīvitātis', 'In monastēriō', 'In spēluncā'], r: 0 },
+        { q: 'Quid Mārtīnus habēbat?', op: ['Nihil praeter arma et chlamydem', 'Multam pecūniam', 'Asinum'], r: 0 },
+        { q: 'Quid Mārtīnus gladiō fēcit?', op: ['Chlamydem dīvīsit', 'Pauperem fugāvit', 'Portam aperuit'], r: 0 },
+        { q: 'Quem Mārtīnus nocte vīdit?', op: ['Chrīstum', 'Pauperem', 'Hierōnymum'], r: 0 },
+      ],
+      trad: {
+        1: 'Martinho, ainda catecúmeno, era soldado romano.',
+        2: 'Em pleno inverno, como fazia muito frio, Martinho chegou à porta da cidade dos ambianos.',
+        3: 'Ali viu um pobre nu, que tremia de frio e pedia misericórdia aos que passavam.',
+        4: 'Mas todos passavam ao largo do infeliz.',
+        5: 'Martinho, porém, nada tinha além das armas e da capa: o resto, já o tinha dado aos pobres.',
+        6: 'Que havia de fazer?',
+        7: 'Empunhando a espada, cortou a capa ao meio e deu uma parte ao pobre.',
+        8: 'Com a parte que restou, vestiu-se de novo.',
+        9: 'Alguns dos que estavam em volta riam, porque Martinho, com a roupa cortada, parecia ridículo.',
+        10: 'Na noite seguinte, enquanto Martinho dormia, viu Cristo vestido com a parte da sua capa.',
+        11: 'E ouviu Jesus dizer em voz clara aos anjos que estavam em volta:',
+        12: 'Martinho, ainda catecúmeno, cobriu-me com esta veste.',
+        13: 'Depois disso, Martinho foi batizado.',
+        14: 'Pois o Senhor disse no Evangelho: Todas as vezes que o fizestes a um destes meus irmãos mais pequeninos, a mim o fizestes.',
+      },
+      notas: {
+        2: 'Sulpício: obvium habet in portā Ambiānēnsium cīvitātis pauperem nūdum (Vita Martini 3,1). A data depende da cronologia que se adote para a vida de Martinho (nascido c. 316 ou c. 336) e é discutida.',
+        6: 'Quid tamen ageret? (Vita Martini 3,2).',
+        12: 'Palavras textuais de Sulpício (Vita Martini 3,3): Mārtīnus adhūc catēchūmenus hāc mē veste contēxit.',
+        13: 'Sulpício diz que Martinho foi batizado aos dezoito anos (Vita Martini 3,5). Sua cronologia não se harmoniza bem com outros dados e é muito debatida.',
+        14: 'Mt 25,40, no texto da Vulgata. Sulpício cita o mesmo versículo logo depois da visão.',
+      },
+    },
+    {
+      id: 'io1', n: 'XII', trecho: 'io1', ref: 'Jo 1,1–14', titulo: 'In prīncipiō erat Verbum', sub: 'O prólogo de João',
       intro: `<p>O prólogo de João começa como o Gênesis (<i>In prīncipiō</i>) e o responde: o que lá era “Deus disse” aqui é <i>Verbum</i>, o Logos. O vocabulário é pequeno — <i>lūx, tenebrae, vīta, mundus, Verbum</i> —, mas denso.</p>
         <p>Compare com o grego no Codex Graecus: a Vulgata é tradução do grego, e às vezes o latim não consegue guardar uma nuance (κατέλαβεν, v. 5).</p>`,
       gram: [
@@ -204,7 +402,7 @@ SC.CURSO = {
       },
     },
     {
-      id: 'lc2', n: 'VIII', trecho: 'lc2', ref: 'Lc 2,1–14', titulo: 'Nātīvitās', sub: 'O nascimento em Belém',
+      id: 'lc2', n: 'XIII', trecho: 'lc2', ref: 'Lc 2,1–14', titulo: 'Nātīvitās', sub: 'O nascimento em Belém',
       intro: `<p>Uma narrativa: datas, lugares, viagem, personagens. Lucas começa com a política do Império (o recenseamento de Augusto) e termina no canto dos anjos.</p>`,
       gram: [
         { t: 'Particípios: adjetivos verbais', h: `<p><i>pāstōrēs… <b>vigilantēs</b> et <b>cūstōdientēs</b></i> (“pastores velando e guardando”): particípio presente, ação simultânea. <i>īnfantem pannīs <b>involūtum</b> et <b>positum</b></i> (“envolvido e posto”): particípio perfeito passivo. Ambos concordam com o substantivo como adjetivos.</p>{{decl:vivo:ptc}}` },
@@ -236,7 +434,7 @@ SC.CURSO = {
       },
     },
     {
-      id: 'lc15', n: 'IX', trecho: 'lc15', ref: 'Lc 15,11–24', titulo: 'Fīlius prōdigus', sub: 'O filho pródigo',
+      id: 'lc15', n: 'XIV', trecho: 'lc15', ref: 'Lc 15,11–24', titulo: 'Fīlius prōdigus', sub: 'O filho pródigo',
       intro: `<p>Uma das narrativas mais perfeitas da literatura antiga. O filho parte, perde tudo, “cai em si” e volta; o pai corre ao seu encontro. Observe como os <b>tempos verbais</b> dão o ritmo: o perfeito avança a ação, o imperfeito a suspende.</p>`,
       gram: [
         { t: 'Perfeito e imperfeito', h: `<p>Perfeito (ações que avançam): <i>dīxit, dīvīsit, dissipāvit, abiit, mīsit, vīdit, cecidit</i>. Imperfeito (pano de fundo, ação repetida ou em curso): <i>cupiēbat implēre… et nēmō illī dabat</i>, “desejava encher… e ninguém lhe dava”.</p>{{conj:do:IAI,XAI}}` },
@@ -286,8 +484,81 @@ SC.CURSO = {
       trad: {},
     },
     {
-      id: 'jo1a', n: 'Β', trecho: 'jo1a', ref: 'Jo 1,1–5', titulo: 'Ἐν ἀρχῇ ἦν ὁ λόγος', sub: 'O Logos e a luz',
-      intro: `<p>O primeiro texto grego de quase todo estudante: frases curtas, vocabulário simples, e tudo o que há de essencial na língua — o <b>artigo</b>, os <b>casos</b>, o verbo <b>εἰμί</b>.</p>
+      id: 'sim1', n: 'Β', trecho: 'sim1', ref: 'Διήγημα Α′', titulo: 'Σίμων ὁ ἁλιεύς', sub: 'Um pescador da Galileia', narr: true,
+      intro: `<p>Como no <i>Athenaze</i>, que começa com o lavrador Diceópolis, as narrativas gregas deste curso acompanham uma personagem pelo seu dia a dia. Aqui é <b>Simão</b>, pescador do lago da Galileia, antes de ser chamado Pedro. O texto foi escrito para o curso, mas cada palavra foi <b>conferida com a Bíblia grega</b>. Ao abrir o verbete, você vê onde aquela mesma forma, com a mesma análise, aparece no Novo Testamento ou no Gênesis da Septuaginta. As poucas formas que não ocorrem ali estão assinaladas, e a análise delas foi conferida à mão.</p>`,
+      gram: [
+        { t: 'O artigo e os três gêneros', h: `<p><b>ὁ</b> πατήρ, <b>ἡ</b> θάλασσα, <b>τὸ</b> πλοῖον: o artigo mostra o gênero, o número e o caso. Os nomes em <b>-α, -η</b> são em geral femininos; em <b>-ος</b>, masculinos; em <b>-ον</b>, neutros.</p>{{gr:artigo}}` },
+        { t: 'εἰμί no presente', h: `<p><i>Σίμων καὶ Ἀνδρέας ἁλιεῖς <b>εἰσιν</b>. Τὸ πλοῖον μικρόν <b>ἐστιν</b>.</i> Com εἰμί, o predicativo fica no <b>nominativo</b>, como o sujeito.</p>{{gr:eimi}}` },
+        { t: 'Enclíticas: ἐστίν, εἰσίν', h: `<p>As formas do presente de εἰμί (menos εἶ) são <b>enclíticas</b>: apoiam-se na palavra anterior e muitas vezes perdem o acento (ἀδελφοί εἰσιν), ou o passam para ela (Σίμωνός ἐστιν). Quando significa “há, existe”, ou no início da frase, escreve-se <b>ἔστιν</b>, com acento na primeira sílaba: <i>Ἔστιν ἐν τῇ Γαλιλαίᾳ θάλασσα</i>, “há na Galileia um mar”.</p>` },
+        { t: 'O genitivo: de quem?', h: `<p><i>ἡ πενθερὰ <b>Σίμωνος</b></i>, <i>ἡ μήτηρ <b>τῆς γυναικός</b></i>, <i>ἡ οἰκία <b>αὐτῶν</b></i>: o genitivo responde “de quem?”. A terminação varia (<b>-ου, -ης, -ος</b>), mas o artigo (<b>τοῦ, τῆς, τῶν</b>) denuncia o caso.</p>` },
+        { t: 'A 3ª declinação: ἁλιεύς', h: `<p>Ao lado das declinações em -α/-η e -ος, o grego tem uma 3ª declinação, com o tema escondido no nominativo: πατήρ, πατρός; γυνή, γυναικός; Σίμων, Σίμωνος. Os nomes em <b>-εύς</b> (ἁλιεύς, βασιλεύς, ἱερεύς) formam um grupo próprio.</p>{{gr:halieus}}` },
+      ],
+      quaest: [
+        { q: 'Ποῦ ἐστιν ἡ θάλασσα;', op: ['ἐν τῇ Γαλιλαίᾳ', 'ἐν τῇ Ἰουδαίᾳ', 'ἐν Ῥώμῃ'], r: 0 },
+        { q: 'Τίνες εἰσὶν Σίμων καὶ Ἀνδρέας;', op: ['ἁλιεῖς', 'ἱερεῖς', 'βασιλεῖς'], r: 0 },
+        { q: 'Τίς ἐστιν ὁ πατὴρ αὐτῶν;', op: ['Ἰωάννης', 'Ζεβεδαῖος', 'Ἰωσήφ'], r: 0 },
+        { q: 'Μέγα ἐστὶν τὸ πλοῖον;', op: ['οὐ· μικρόν ἐστιν', 'ναί· μέγα ἐστίν', 'οὐκ ἔχουσιν πλοῖον'], r: 0 },
+        { q: 'Τίς μένει ἐν τῇ οἰκίᾳ;', op: ['ἡ πενθερὰ Σίμωνος', 'ὁ πατὴρ Σίμωνος', 'ὁ Ἰησοῦς'], r: 0 },
+      ],
+      trad: {
+        1: 'Há na Galileia um grande mar.',
+        2: 'O mar também se chama lago de Genesaré.',
+        3: 'No mar há muitos peixes.',
+        4: 'Cafarnaum é uma cidade junto ao mar.',
+        5: 'Simão e André são irmãos; a casa deles fica em Cafarnaum.',
+        6: 'O pai deles é João.',
+        7: 'Simão e André são pescadores.',
+        8: 'Têm um barco e redes.',
+        9: 'O barco não é grande, mas pequeno.',
+        10: 'Na casa mora também a sogra de Simão.',
+        11: 'Quem é a sogra? A sogra é a mãe da mulher de Simão.',
+        12: 'Simão diz: Amo o mar.',
+      },
+      notas: {
+        2: 'Assim o chama Lucas (Lc 5,1). Os outros evangelistas dizem “mar da Galileia” ou “de Tiberíades” (Jo 21,1).',
+        5: 'Mc 1,29 fala da “casa de Simão e André” em Cafarnaum. Segundo Jo 1,44, eram de Betsaida.',
+        6: 'Jo 1,42: Σίμων ὁ υἱὸς Ἰωάννου; Jo 21,15: Σίμων Ἰωάννου. Mt 16,17: Σίμων Βαριωνᾶ, “filho de Jonas” (aramaico bar Yônâ). As duas formas do nome do pai convivem na tradição.',
+        11: 'A sogra de Pedro (Mc 1,30) mostra que ele era casado; cf. 1Cor 9,5.',
+      },
+    },
+    {
+      id: 'sim2', n: 'Γ', trecho: 'sim2', ref: 'Διήγημα Β′', titulo: 'Ὅλην τὴν νύκτα', sub: 'Uma noite sem peixes', narr: true,
+      intro: `<p>Uma noite de trabalho perdido, que Pedro mesmo resume em Lc 5,5: <i>δι᾿ ὅλης νυκτὸς κοπιάσαντες οὐδὲν ἐλάβομεν</i>, “trabalhamos a noite inteira e nada apanhamos”. Neste capítulo, os verbos de ação no <b>presente</b>.</p>`,
+      gram: [
+        { t: 'O presente: λύω', h: `<p><i>βάλλ<b>ουσιν</b>, λαμβάν<b>ουσιν</b>, ἔχ<b>ομεν</b>, ὑπάγ<b>ω</b>, λέγ<b>ει</b></i>: as desinências pessoais dizem quem faz a ação, sem precisar de pronome.</p>{{gr:luo}}` },
+        { t: 'Verbos contratos: κοπιῶμεν, ἀγαπῶ', h: `<p>Nos verbos em <b>-άω, -έω, -όω</b>, a vogal do tema funde-se com a desinência: κοπιά-ομεν → <b>κοπιῶμεν</b>, ἀγαπά-ω → <b>ἀγαπῶ</b>, λαλέ-ει → λαλεῖ. O dicionário dá a forma não contraída.</p>` },
+        { t: 'Médio: ἔρχεται, ἐξέρχονται', h: `<p><i>ἔρχ<b>εται</b> ἡ ἡμέρα</i>, <i>οἱ ἁλιεῖς ἐξέρχ<b>ονται</b></i>: alguns verbos só têm desinências médias (<b>-ομαι, -εται, -ονται</b>), mas sentido ativo, como os depoentes latinos.</p>` },
+        { t: 'Ὅλην τὴν νύκτα: acusativo de tempo', h: `<p>O acusativo também diz <b>por quanto tempo</b>: <i>ὅλην τὴν νύκτα κοπιῶμεν</i>, “trabalhamos a noite inteira”. O dativo diz <b>quando</b> (τῇ ἡμέρᾳ), e o genitivo, <b>em que período</b> (νυκτός, “de noite”).</p>` },
+        { t: 'Neutro plural com verbo no singular', h: `<p><i>τὰ δίκτυα κενά <b>ἐστιν</b></i>: um sujeito neutro plural leva o verbo, em regra, ao singular. É regra do grego clássico, que o Novo Testamento segue com frequência, mas não sempre.</p>` },
+        { t: 'Βάλωμεν: “lancemos”', h: `<p>O subjuntivo da 1ª pessoa do plural exorta: <i>πάλιν <b>βάλωμεν</b> τὰ δίκτυα</i>, “lancemos de novo as redes”. É como o latim <i>faciāmus</i>.</p>` },
+      ],
+      quaest: [
+        { q: 'Ποῦ εἰσιν οἱ ἀδελφοὶ τὴν νύκτα;', op: ['ἐν τῷ πλοίῳ', 'ἐν τῇ οἰκίᾳ', 'ἐν τῇ συναγωγῇ'], r: 0 },
+        { q: 'Τί λαμβάνουσιν;', op: ['οὐδέν', 'ἰχθύας πολλούς', 'πλοῖον'], r: 0 },
+        { q: 'Τί λέγει Ἀνδρέας;', op: ['Κοπιῶμεν καὶ οὐδὲν ἔχομεν', 'Ἀγαπῶ τὴν θάλασσαν', 'Ὑπάγω ἁλιεύειν'], r: 0 },
+        { q: 'Τί ποιοῦσιν οἱ ἁλιεῖς πρωΐ;', op: ['πλύνουσιν τὰ δίκτυα', 'βάλλουσιν τὰ δίκτυα', 'ἐσθίουσιν ἰχθύας'], r: 0 },
+      ],
+      trad: {
+        1: 'É noite, e os irmãos estão no barco.',
+        2: 'Lançam as redes ao mar.',
+        3: 'Mas não apanham peixes.',
+        4: 'Lançam de novo, e de novo nada apanham.',
+        5: 'André diz: Trabalhamos a noite inteira e nada temos.',
+        6: 'Mas Simão diz: Lancemos de novo as redes.',
+        7: 'Lançam, mas as redes estão vazias.',
+        8: 'De manhã vem o dia, e o sol nasce.',
+        9: 'Os pescadores saem do barco e lavam as redes.',
+        10: 'Simão diz: Amanhã vou pescar de novo.',
+      },
+      notas: {
+        5: 'Cf. Lc 5,5. A pesca no lago se fazia sobretudo à noite.',
+        9: 'Cf. Lc 5,2: οἱ δὲ ἁλιεῖς ἀπ᾿ αὐτῶν ἀποβάντες ἔπλυνον τὰ δίκτυα.',
+        10: 'Ὑπάγω ἁλιεύειν são as palavras de Pedro em Jo 21,3, depois da ressurreição.',
+      },
+    },
+    {
+      id: 'jo1a', n: 'Δ', trecho: 'jo1a', ref: 'Jo 1,1–5', titulo: 'Ἐν ἀρχῇ ἦν ὁ λόγος', sub: 'O Logos e a luz',
+      intro: `<p>O primeiro texto bíblico de quase todo estudante de grego: frases curtas, vocabulário simples, e tudo o que há de essencial na língua — o <b>artigo</b>, os <b>casos</b>, o verbo <b>εἰμί</b>.</p>
         <p>Leia em voz alta, devagar, letra por letra. Clique nas palavras.</p>`,
       gram: [
         { t: 'O artigo', h: `<p>O grego tem artigo definido, que concorda em gênero, número e caso: <b>ὁ</b> λόγος (nominativo), πρὸς <b>τὸν</b> θεόν (acusativo), <b>τῶν</b> ἀνθρώπων (genitivo plural), ἐν <b>τῇ</b> σκοτίᾳ (dativo). O artigo é a melhor pista para reconhecer o caso.</p>{{gr:artigo}}` },
@@ -309,7 +580,7 @@ SC.CURSO = {
       },
     },
     {
-      id: 'jo1b', n: 'Γ', trecho: 'jo1b', ref: 'Jo 1,6–14', titulo: 'Ὁ λόγος σὰρξ ἐγένετο', sub: 'O testemunho e a encarnação',
+      id: 'jo1b', n: 'Ε', trecho: 'jo1b', ref: 'Jo 1,6–14', titulo: 'Ὁ λόγος σὰρξ ἐγένετο', sub: 'O testemunho e a encarnação',
       intro: `<p>Entra em cena João Batista, e o texto passa a <b>narrar</b>: é a vez do <b>aoristo</b>, o tempo da narrativa (ἐγένετο, ἦλθεν, ἔλαβον, ἔδωκεν).</p>`,
       gram: [
         { t: 'O aoristo', h: `<p>O aoristo apresenta a ação como um todo, um fato: ἦλθεν (“veio”), ἔγνω (“conheceu”), ἔδωκεν (“deu”), ἐσκήνωσεν (“habitou”). No indicativo, leva o <b>aumento</b> ἐ- (ἐ-γένετο, ἔ-λαβον) e indica o passado.</p>` },
@@ -336,7 +607,7 @@ SC.CURSO = {
       notas: { 9: 'O particípio ἐρχόμενον pode concordar com τὸ φῶς (“a luz… vinha ao mundo”) ou com ἄνθρωπον (“todo homem que vem ao mundo”, como lê a Vulgata).' },
     },
     {
-      id: '1jo1', n: 'Δ', trecho: '1jo1', ref: '1Jo 1,5–10', titulo: 'Ὁ θεὸς φῶς ἐστιν', sub: 'Andar na luz',
+      id: '1jo1', n: 'Ϛ', trecho: '1jo1', ref: '1Jo 1,5–10', titulo: 'Ὁ θεὸς φῶς ἐστιν', sub: 'Andar na luz',
       intro: `<p>A Primeira Carta de João tem o grego mais simples do Novo Testamento: frases curtas, muitos paralelismos (“se dissermos… se andarmos…”). Ótima para ganhar fluência.</p>`,
       gram: [
         { t: 'ἐάν + subjuntivo', h: `<p><i>ἐὰν εἴπωμεν… ἐὰν περιπατῶμεν… ἐὰν ὁμολογῶμεν</i>: “se dissermos… se andarmos… se confessarmos”. ἐάν com subjuntivo apresenta uma hipótese aberta, que pode acontecer.</p>` },
@@ -358,7 +629,44 @@ SC.CURSO = {
       },
     },
     {
-      id: 'mt6g', n: 'Ε', trecho: 'mt6', ref: 'Mt 6,9–13', titulo: 'Πάτερ ἡμῶν', sub: 'O Pai-Nosso',
+      id: 'sim3', n: 'Ζ', trecho: 'sim3', ref: 'Διήγημα Γ′', titulo: 'Δεῦτε ὀπίσω μου', sub: 'O chamado e a sogra de Simão', narr: true,
+      intro: `<p>Os evangelhos contam de três maneiras como Simão e André foram chamados: Mc 1,16–20 (seguido por Mt 4,18–22), Lc 5,1–11 (depois da noite sem peixes e da pesca milagrosa) e Jo 1,35–42 (junto ao Jordão, por meio de João Batista). Esta narrativa segue a ordem de <b>Marcos</b>: o chamado à beira do lago e, em seguida, a cura da sogra de Simão em Cafarnaum (Mc 1,29–31). As frases dos vv. 2–9 são quase todas textuais (Mt 4,18–20; Mc 1,29–31).</p>
+        <p>A narração passa ao passado, e o grego tem dois tempos para isso: o <b>aoristo</b> e o <b>imperfeito</b>.</p>`,
+      gram: [
+        { t: 'O aoristo: o fato, visto por inteiro', h: `<p><i><b>εἶδεν</b> τοὺς δύο ἀδελφούς… <b>ἠκολούθησαν</b> αὐτῷ… <b>ἦλθον</b>… <b>ἤγειρεν</b> αὐτήν</i>: o aoristo apresenta a ação como um todo, sem considerar a duração. É o tempo normal da narração. Leva <b>aumento</b> (ἐ-) no indicativo.</p>{{gr:luo}}` },
+        { t: 'Aoristo sigmático e aoristo temático', h: `<p>Uns verbos fazem o aoristo com <b>-σα-</b>: ἠκολούθη<b>σα</b>ν, ἐθαύμα<b>σε</b>ν, κρατή<b>σα</b>ς. Outros mudam o tema e usam as desinências do imperfeito: λείπω → ἔλιπον, βάλλω → ἔβαλον, ἔρχομαι → <b>ἦλθον</b>, ὁράω → <b>εἶδον</b>, λέγω → <b>εἶπον</b>. Esses é preciso decorar.</p>` },
+        { t: 'O imperfeito: a ação em curso', h: `<p><i><b>Ἔβαλλον</b> γὰρ τὰ δίκτυα</i>, “estavam lançando as redes”; <i>κατέκειτο πυρέσσουσα</i>, “estava de cama com febre”; <i><b>διηκόνει</b> αὐτοῖς</i>, “e se pôs a servi-los”. Compare ἔβαλλον (imperfeito, tema do presente βαλλ-) com ἔβαλον (aoristo, tema βαλ-).</p>` },
+        { t: 'O particípio', h: `<p><i><b>Περιπατῶν</b> παρὰ τὴν θάλασσαν… εἶδεν</i>, “<b>andando</b> junto ao mar, viu”; <i><b>ἀφέντες</b> τὰ δίκτυα ἠκολούθησαν</i>, “<b>tendo deixado</b> as redes, seguiram-no”. O particípio presente indica uma ação simultânea; o aoristo, em geral, uma ação anterior. O grego encadeia ações com particípios onde o português usa “e”.</p>{{gr:participio}}` },
+        { t: 'O futuro: ποιήσω', h: `<p><i>ποιή<b>σ</b>ω ὑμᾶς ἁλιεῖς ἀνθρώπων</i>, “farei de vós pescadores de homens”. O futuro acrescenta <b>-σ-</b> ao tema: λύ-σ-ω, ποιή-σ-ω.</p>` },
+      ],
+      quaest: [
+        { q: 'Ποῦ περιεπάτει ὁ Ἰησοῦς;', op: ['παρὰ τὴν θάλασσαν', 'ἐν τῇ ἐρήμῳ', 'ἐν τῷ ἱερῷ'], r: 0 },
+        { q: 'Τί ἐποίουν οἱ ἀδελφοί;', op: ['ἔβαλλον τὰ δίκτυα', 'ἔπλυνον τὰ δίκτυα', 'ἐκάθευδον'], r: 0 },
+        { q: 'Τί λέγει αὐτοῖς ὁ Ἰησοῦς;', op: ['Δεῦτε ὀπίσω μου', 'Μὴ φοβεῖσθε', 'Ὑπάγετε ἁλιεύειν'], r: 0 },
+        { q: 'Τίς κατέκειτο πυρέσσουσα;', op: ['ἡ πενθερὰ Σίμωνος', 'ἡ μήτηρ Ἰησοῦ', 'ἡ θυγάτηρ Ἀνδρέου'], r: 0 },
+        { q: 'Τί ἐποίει ἡ πενθερὰ μετὰ τὸν πυρετόν;', op: ['διηκόνει αὐτοῖς', 'ἐκάθευδεν', 'ἔκλαιεν'], r: 0 },
+      ],
+      trad: {
+        1: 'De manhã, Simão e André estavam de novo no barco.',
+        2: 'Andando junto ao mar da Galileia, Jesus viu os dois irmãos.',
+        3: 'Pois estavam lançando as redes ao mar.',
+        4: 'E diz-lhes: Vinde atrás de mim, e eu vos farei pescadores de homens.',
+        5: 'E eles, deixando imediatamente as redes, o seguiram.',
+        6: 'E foram para a casa de Simão e André.',
+        7: 'A sogra de Simão estava de cama, com febre.',
+        8: 'E Jesus a levantou, tomando-a pela mão.',
+        9: 'E a febre a deixou, e ela se pôs a servi-los.',
+        10: 'Simão ficou admirado e disse: Quem é este?',
+      },
+      notas: {
+        4: 'Mt 4,19, palavra por palavra. Mc 1,17 acrescenta γενέσθαι: “farei que vos torneis pescadores de homens”. O presente histórico λέγει alterna com os aoristos, como nos evangelhos.',
+        5: 'Mt 4,20, palavra por palavra.',
+        8: 'Mc 1,31. Κρατήσας τῆς χειρός: genitivo da parte pela qual se segura.',
+        9: 'Διηκόνει: imperfeito incoativo, “começou a servir”.',
+      },
+    },
+    {
+      id: 'mt6g', n: 'Η', trecho: 'mt6', ref: 'Mt 6,9–13', titulo: 'Πάτερ ἡμῶν', sub: 'O Pai-Nosso',
       intro: `<p>O Pai-Nosso em grego revela algo que o latim e o português não têm: <b>imperativos de 3ª pessoa</b> (“seja santificado!”, “venha!”) — pedidos diretos, não apenas desejos.</p>`,
       gram: [
         { t: 'Imperativos de 3ª pessoa', h: `<p><i>ἁγιασθή-τω τὸ ὄνομά σου, ἐλθέ-τω ἡ βασιλεία σου, γενηθή-τω τὸ θέλημά σου</i>: a terminação <b>-τω</b> forma o imperativo de 3ª pessoa: “seja santificado!”, “venha!”, “seja feita!”. Todos estão no aoristo: o pedido visa um ato, não um processo.</p>` },
@@ -379,7 +687,7 @@ SC.CURSO = {
       },
     },
     {
-      id: 'mt5g', n: 'Ϛ', trecho: 'mt5', ref: 'Mt 5,3–12', titulo: 'Μακάριοι', sub: 'As bem-aventuranças',
+      id: 'mt5g', n: 'Θ', trecho: 'mt5', ref: 'Mt 5,3–12', titulo: 'Μακάριοι', sub: 'As bem-aventuranças',
       intro: `<p>A forma <i>μακάριοι οἱ …, ὅτι αὐτοὶ …</i> repete-se oito vezes. É o lugar ideal para dominar o <b>artigo com particípio</b> e o <b>futuro</b>.</p>
         <p class="pequeno">O número do capítulo, Ϛ (<i>stigma</i>), é o antigo sinal grego para 6.</p>`,
       gram: [
@@ -407,7 +715,124 @@ SC.CURSO = {
       },
     },
     {
-      id: 'lc2g', n: 'Ζ', trecho: 'lc2', ref: 'Lc 2,1–14', titulo: 'Ἡ γέννησις', sub: 'O nascimento em Belém',
+      id: 'gn1lxxa', n: 'Ι', trecho: 'gn1lxxa', ref: 'Gn 1,1–13 (LXX)', titulo: 'Ἐν ἀρχῇ ἐποίησεν ὁ θεός', sub: 'A criação na Septuaginta',
+      intro: `<p>A <b>Septuaginta</b> (LXX) é a tradução grega do Antigo Testamento. O Pentateuco foi traduzido em Alexandria no séc. III a.C., e a <i>Carta de Aristeias</i> atribui o trabalho a setenta e dois sábios. Era a Bíblia dos judeus de língua grega, dos apóstolos e dos Padres gregos. Quando o Novo Testamento cita o Antigo, cita-o quase sempre nesta tradução.</p>
+        <p>O texto é o da edição de <b>Alfred Rahlfs</b> (1935, domínio público). A análise morfológica vem do projeto aberto <i>lxx-morph</i> (CC BY 4.0) e foi revista palavra por palavra para este curso. A pontuação segue as convenções de Rahlfs (maiúscula no início do discurso direto).</p>
+        <p>Você já leu este capítulo em latim (capítulos III a V). Compare: <b>Jerônimo traduziu do hebraico</b>, e o grego é uma tradução independente e mais antiga. Onde os dois divergem, você vê a interpretação de cada tradutor. Use o botão <b>Latim ao lado</b> para ler os dois juntos.</p>`,
+      gram: [
+        { t: 'Imperativo de 3ª pessoa: Γενηθήτω φῶς', h: `<p>O latim diz <i>fīat lūx</i>, com subjuntivo. O grego tem um <b>imperativo de 3ª pessoa</b>: <i>Γενη<b>θήτω</b> φῶς</i>, “que a luz venha a ser”; <i>Συναχ<b>θήτω</b> τὸ ὕδωρ</i>, “reúna-se a água”; <i>ὀφ<b>θήτω</b> ἡ ξηρά</i>, “apareça a terra seca”; <i>Βλαστη<b>σάτω</b> ἡ γῆ</i>, “faça a terra brotar”.</p>{{gr:imperativo}}` },
+        { t: 'O aoristo narrativo', h: `<p><i>ἐποίησεν, εἶπεν, εἶδεν, ἐκάλεσεν, διεχώρισεν, ἐξήνεγκεν</i>: os fatos da criação, um a um, no aoristo. <b>Ἐγένετο</b> (aoristo de γίνομαι) responde a cada ordem: <i>καὶ ἐγένετο φῶς</i>, “e a luz veio a ser”.</p>` },
+        { t: 'Parataxe e hebraísmos', h: `<p>A tradução segue o hebraico de perto: quase todas as frases começam com <b>καί</b>, e expressões hebraicas são decalcadas: <i><b>ἀνὰ μέσον</b> τοῦ φωτὸς καὶ <b>ἀνὰ μέσον</b> τοῦ σκότους</i> (“entre a luz e entre a treva”, hebr. <i>bên… ûbên</i>), <i>ἡμέρα <b>μία</b></i> (“dia um”, não “primeiro dia”), e o pronome redundante de <i>οὗ τὸ σπέρμα <b>αὐτοῦ</b> ἐν αὐτῷ</i> (“cuja semente dele está nele”).</p>` },
+        { t: 'Particípios neutros: σπεῖρον, ποιοῦν', h: `<p><i>βοτάνην χόρτου, <b>σπεῖρον</b> σπέρμα… ξύλον κάρπιμον <b>ποιοῦν</b> καρπόν</i>: os particípios concordam com o substantivo neutro mais próximo, ou com a ideia (“erva que semeia”). O mesmo em <i>ἔστω <b>διαχωρίζον</b></i> (v. 6), “seja ele um separador”.</p>` },
+        { t: 'Neutros da 3ª declinação: φῶς, σκότος, ὕδωρ', h: `<p>Três neutros com genitivos inesperados: <i>φῶς, <b>φωτός</b>; σκότος, <b>σκότους</b>; ὕδωρ, <b>ὕδατος</b></i>. Compare ἀνὰ μέσον τοῦ φωτός e ἀνὰ μέσον τοῦ σκότους (v. 4).</p>{{gr:phos}}` },
+      ],
+      quaest: [
+        { q: 'Τί ἐποίησεν ὁ θεὸς ἐν ἀρχῇ;', op: ['τὸν οὐρανὸν καὶ τὴν γῆν', 'τὸν ἄνθρωπον', 'τοὺς φωστῆρας'], r: 0 },
+        { q: 'Τί ἦν ἐπάνω τῆς ἀβύσσου;', op: ['σκότος', 'φῶς', 'ἡ ξηρά'], r: 0 },
+        { q: 'Τί ἐκάλεσεν ὁ θεὸς τὸ φῶς;', op: ['ἡμέραν', 'νύκτα', 'οὐρανόν'], r: 0 },
+        { q: 'Τί ἐκάλεσεν ὁ θεὸς τὸ στερέωμα;', op: ['οὐρανόν', 'γῆν', 'θάλασσαν'], r: 0 },
+        { q: 'Τί ἐξήνεγκεν ἡ γῆ;', op: ['βοτάνην χόρτου καὶ ξύλον κάρπιμον', 'φωστῆρας καὶ ἀστέρας', 'ἰχθύας καὶ πετεινά'], r: 0 },
+      ],
+      trad: {
+        1: 'No princípio Deus fez o céu e a terra.',
+        2: 'A terra, porém, era invisível e não organizada, e havia treva sobre o abismo, e o sopro de Deus era levado sobre a água.',
+        3: 'E Deus disse: Venha a ser a luz. E a luz veio a ser.',
+        4: 'E Deus viu que a luz era bela. E Deus separou entre a luz e entre a treva.',
+        5: 'E Deus chamou a luz de dia, e a treva chamou de noite. E houve tarde e houve manhã: dia um.',
+        6: 'E Deus disse: Venha a ser um firmamento no meio da água, e seja ele um separador entre água e água. E assim se fez.',
+        7: 'E Deus fez o firmamento, e Deus separou entre a água que estava debaixo do firmamento e entre a água que estava acima do firmamento.',
+        8: 'E Deus chamou o firmamento de céu. E Deus viu que era belo. E houve tarde e houve manhã: segundo dia.',
+        9: 'E Deus disse: Reúna-se a água que está debaixo do céu num só ajuntamento, e apareça a terra seca. E assim se fez. E a água que está debaixo do céu reuniu-se nos seus ajuntamentos, e a terra seca apareceu.',
+        10: 'E Deus chamou a terra seca de terra, e as massas das águas chamou de mares. E Deus viu que era belo.',
+        11: 'E Deus disse: Faça a terra brotar erva de pasto, que semeie semente segundo a espécie e segundo a semelhança, e árvore frutífera que produza fruto, cuja semente esteja nela, segundo a espécie, sobre a terra. E assim se fez.',
+        12: 'E a terra produziu erva de pasto, que semeia semente segundo a espécie e segundo a semelhança, e árvore frutífera que produz fruto, cuja semente está nela, segundo a espécie, sobre a terra. E Deus viu que era belo.',
+        13: 'E houve tarde e houve manhã: terceiro dia.',
+      },
+      notas: {
+        2: 'Ἀόρατος καὶ ἀκατασκεύαστος, “invisível e não organizada”, interpreta o hebraico tōhû wābōhû. O latim inānis et vacua está mais perto do hebraico. Πνεῦμα θεοῦ pode ser “o Espírito de Deus” ou “um sopro divino”, como o hebraico rûaḥ.',
+        6: 'Καὶ ἐγένετο οὕτως: o grego põe a fórmula aqui; o hebraico e a Vulgata a põem no fim do v. 7.',
+        8: 'Καὶ εἶδεν ὁ θεὸς ὅτι καλόν: só o grego tem esta frase no segundo dia; o hebraico e a Vulgata não a têm.',
+        9: 'A segunda metade do versículo (καὶ συνήχθη… καὶ ὤφθη ἡ ξηρά) também é exclusiva do grego: falta no texto hebraico tradicional e na Vulgata.',
+      },
+    },
+    {
+      id: 'gn1lxxb', n: 'ΙΑ', trecho: 'gn1lxxb', ref: 'Gn 1,14–31 (LXX)', titulo: 'Κατ᾿ εἰκόνα ἡμετέραν', sub: 'Os astros, os animais e o homem',
+      intro: `<p>A segunda metade do capítulo traz o versículo mais comentado de toda a Bíblia grega pelos Padres: <i>Ποιήσωμεν ἄνθρωπον κατ᾿ εἰκόνα ἡμετέραν καὶ καθ᾿ ὁμοίωσιν</i> (v. 26). Ireneu, Orígenes, os Capadócios e muitos outros distinguiram aqui a <b>imagem</b> (dada na criação) da <b>semelhança</b> (a realizar pela graça e pela virtude). A distinção nasce da leitura deste texto grego, já que no hebraico as duas palavras (<i>ṣelem</i>, <i>dᵉmût</i>) são quase sinônimas.</p>`,
+      gram: [
+        { t: 'O infinitivo com artigo: τοῦ διαχωρίζειν', h: `<p><i>εἰς φαῦσιν τῆς γῆς <b>τοῦ διαχωρίζειν</b></i>: “para iluminar a terra, <b>para separar</b>”. O infinitivo pode levar artigo, como um substantivo; no genitivo (<b>τοῦ</b> + infinitivo) indica finalidade. Também se diz <i><b>ὥστε</b> φαίνειν</i> (vv. 15.17).</p>` },
+        { t: 'Εἰς + acusativo: para quê?', h: `<p><i>εἰς σημεῖα, εἰς καιρούς, εἰς φαῦσιν, εἰς ἀρχὰς τῆς ἡμέρας, εἰς βρῶσιν</i>: εἰς indica a finalidade, “para servir de”. É um decalque do hebraico <i>lᵉ-</i>.</p>` },
+        { t: 'Imperativos: Αὐξάνεσθε καὶ πληθύνεσθε', h: `<p>A bênção (vv. 22.28) mistura dois imperativos: o <b>presente médio-passivo</b> <i>αὐξάνε<b>σθε</b>, πληθύνε<b>σθε</b></i> (“crescei, multiplicai-vos”: ação contínua) e o <b>aoristo ativo</b> <i>πληρώ<b>σατε</b>, κατακυριεύ<b>σατε</b></i> (“enchei, dominai”: ação vista como um todo). O latim diz <i>crēscite et multiplicāminī et replēte</i>.</p>` },
+        { t: 'Ποιήσωμεν: “façamos”', h: `<p>O subjuntivo aoristo de 1ª pessoa do plural é exortativo: <i>Ποιήσωμεν ἄνθρωπον</i>, “façamos o homem”. Os Padres leram o plural como indício da Trindade; os rabinos, como deliberação de Deus com a corte celeste. Gramaticalmente, é o mesmo βάλωμεν do capítulo de Simão.</p>` },
+        { t: 'O perfeito: δέδωκα', h: `<p><i>Ἰδοὺ <b>δέδωκα</b> ὑμῖν</i>, “eis que vos dei”: o perfeito, com <b>reduplicação</b> (δέ-δω-κα), indica uma ação passada cujo resultado permanece: o alimento está dado e continua à disposição.</p>` },
+      ],
+      quaest: [
+        { q: 'Τίνας ἐποίησεν ὁ θεὸς τῇ τετάρτῃ ἡμέρᾳ;', op: ['τοὺς φωστῆρας καὶ τοὺς ἀστέρας', 'τὰ κήτη τὰ μεγάλα', 'τὸν ἄνθρωπον'], r: 0 },
+        { q: 'Τί ἐξήγαγεν τὰ ὕδατα;', op: ['ἑρπετὰ καὶ πετεινά', 'τετράποδα καὶ θηρία', 'βοτάνην χόρτου'], r: 0 },
+        { q: 'Κατὰ τί ἐποίησεν ὁ θεὸς τὸν ἄνθρωπον;', op: ['κατ᾿ εἰκόνα θεοῦ', 'κατὰ γένος', 'κατὰ τὸ στερέωμα'], r: 0 },
+        { q: 'Τί δέδωκεν ὁ θεὸς τοῖς ἀνθρώποις εἰς βρῶσιν;', op: ['πᾶν χόρτον σπόριμον καὶ πᾶν ξύλον', 'τοὺς ἰχθύας τῆς θαλάσσης', 'τὰ κτήνη'], r: 0 },
+        { q: 'Πῶς ἦν τὰ πάντα ὅσα ἐποίησεν;', op: ['καλὰ λίαν', 'ἀόρατα', 'κενά'], r: 0 },
+      ],
+      trad: {
+        14: 'E Deus disse: Venham a ser luzeiros no firmamento do céu, para iluminação da terra, para separar entre o dia e entre a noite; e sirvam de sinais, e de estações, e de dias, e de anos;',
+        15: 'e sirvam de iluminação no firmamento do céu, para brilhar sobre a terra. E assim se fez.',
+        16: 'E Deus fez os dois grandes luzeiros: o luzeiro maior para governar o dia e o luzeiro menor para governar a noite, e as estrelas.',
+        17: 'E Deus os pôs no firmamento do céu para brilhar sobre a terra',
+        18: 'e governar o dia e a noite e separar entre a luz e entre a treva. E Deus viu que era belo.',
+        19: 'E houve tarde e houve manhã: quarto dia.',
+        20: 'E Deus disse: Façam as águas sair répteis de almas viventes, e aves que voem sobre a terra, ao longo do firmamento do céu. E assim se fez.',
+        21: 'E Deus fez os grandes monstros marinhos e toda alma de animais que rastejam, que as águas fizeram sair segundo as suas espécies, e toda ave alada segundo a espécie. E Deus viu que eram belos.',
+        22: 'E Deus os abençoou, dizendo: Crescei e multiplicai-vos, e enchei as águas nos mares, e multipliquem-se as aves sobre a terra.',
+        23: 'E houve tarde e houve manhã: quinto dia.',
+        24: 'E Deus disse: Faça a terra sair alma vivente segundo a espécie: quadrúpedes, répteis e feras da terra, segundo a espécie. E assim se fez.',
+        25: 'E Deus fez as feras da terra segundo a espécie, e os animais domésticos segundo a espécie, e todos os répteis da terra segundo a sua espécie. E Deus viu que eram belos.',
+        26: 'E Deus disse: Façamos o homem segundo a nossa imagem e segundo a semelhança, e que eles governem os peixes do mar, e as aves do céu, e os animais domésticos, e toda a terra, e todos os répteis que rastejam sobre a terra.',
+        27: 'E Deus fez o homem; segundo a imagem de Deus o fez; macho e fêmea os fez.',
+        28: 'E Deus os abençoou, dizendo: Crescei e multiplicai-vos, e enchei a terra e dominai-a, e governai os peixes do mar, e as aves do céu, e todos os animais domésticos, e toda a terra, e todos os répteis que rastejam sobre a terra.',
+        29: 'E Deus disse: Eis que vos dei toda erva semeável que semeia semente, que está sobre toda a terra, e toda árvore que tem em si fruto de semente semeável: para vós será alimento,',
+        30: 'e para todas as feras da terra, e para todas as aves do céu, e para todo réptil que rasteja sobre a terra, que tem em si alma de vida, toda erva verde para alimento. E assim se fez.',
+        31: 'E Deus viu todas as coisas que fizera, e eis que eram muito belas. E houve tarde e houve manhã: sexto dia.',
+      },
+      notas: {
+        20: 'Καὶ ἐγένετο οὕτως: também aqui o grego tem a fórmula, que falta no hebraico e na Vulgata.',
+        26: 'Κατ᾿ εἰκόνα ἡμετέραν καὶ καθ᾿ ὁμοίωσιν: o grego não repete o possessivo (o hebraico diz “à nossa imagem, como nossa semelhança”). Ireneu, Adv. haer. V,6,1; Orígenes, De principiis III,6,1.',
+        27: 'Ἄρσεν καὶ θῆλυ: adjetivos neutros, “o que é macho e o que é fêmea”.',
+      },
+    },
+    {
+      id: 'ps22lxx', n: 'ΙΒ', trecho: 'ps22lxx', ref: 'Sl 22 (23) (LXX)', titulo: 'Κύριος ποιμαίνει με', sub: 'O Senhor é meu pastor, em grego',
+      intro: `<p>A Septuaginta e a Vulgata numeram este salmo como <b>22</b>; o texto hebraico e a maioria das Bíblias modernas, como <b>23</b>. A diferença vem dos Salmos 9 e 10 do hebraico, que o grego une num só.</p>
+        <p>Aqui a comparação com o latim é especialmente instrutiva. O salmo latino que você leu (capítulo VII) é o do <b>Saltério galicano</b>, que Jerônimo fez <b>revisando a antiga versão latina pelo grego</b> da Septuaginta, na recensão de Orígenes. Por isso o latim é, quase palavra por palavra, uma tradução deste texto: ποιμαίνει / <i>regit</i>, οὐδέν με ὑστερήσει / <i>nihil mihi deerit</i>, εἰς τόπον χλόης / <i>in locō pāscuae</i>, ὕδατος ἀναπαύσεως / <i>aquam refectiōnis</i>, ἐξέθρεψέν με / <i>ēducāvit mē</i>. Use o botão <b>Latim ao lado</b>.</p>`,
+      gram: [
+        { t: 'Pronomes enclíticos: με, μου, σου', h: `<p>As formas átonas dos pronomes pessoais apoiam-se na palavra anterior: <i>ποιμαίνει <b>με</b>, τὴν ψυχήν <b>μου</b>, ἡ ῥάβδος <b>σου</b></i>. Quando há ênfase, usam-se as tônicas: <i>σὺ μετ᾿ <b>ἐμοῦ</b> εἶ</i>, “<b>tu</b> estás <b>comigo</b>”.</p>{{gr:pronomes}}` },
+        { t: 'Futuro: ὑστερήσει, φοβηθήσομαι', h: `<p><i>οὐδέν με <b>ὑστερήσει</b></i> (“nada me faltará”), <i>οὐ <b>φοβηθήσομαι</b> κακά</i> (“não temerei males”), <i>τὸ ἔλεός σου <b>καταδιώξεταί</b> με</i> (“a tua misericórdia me perseguirá”). O futuro tem <b>-σ-</b>; φοβηθήσομαι é um futuro de forma passiva, com sentido ativo.</p>` },
+        { t: 'Ἐὰν + subjuntivo', h: `<p><i><b>ἐὰν</b> γὰρ καὶ <b>πορευθῶ</b></i>: “ainda que eu caminhe”. A condição eventual usa ἐάν com o subjuntivo.</p>` },
+        { t: 'O aoristo da 2ª pessoa', h: `<p><i>ἡτοίμα<b>σας</b>, ἐλίπα<b>νας</b></i>: “preparaste, ungiste”. O salmista passa de falar <b>sobre</b> Deus (vv. 1–3, 3ª pessoa) a falar <b>com</b> Deus (vv. 4–5, 2ª pessoa).</p>` },
+        { t: 'Τὸ κατοικεῖν με: infinitivo com sujeito', h: `<p><i>καὶ <b>τὸ κατοικεῖν με</b> ἐν οἴκῳ κυρίου</i>: “e o meu habitar na casa do Senhor”. O infinitivo com artigo funciona como substantivo, e o seu sujeito vai para o acusativo (με).</p>` },
+      ],
+      quaest: [
+        { q: 'Τίς ποιμαίνει με;', op: ['Κύριος', 'Δαυίδ', 'ὁ βασιλεύς'], r: 0 },
+        { q: 'Ποῦ με κατεσκήνωσεν;', op: ['εἰς τόπον χλόης', 'ἐν μέσῳ σκιᾶς θανάτου', 'ἐν τῇ ἐρήμῳ'], r: 0 },
+        { q: 'Διὰ τί οὐ φοβηθήσομαι κακά;', op: ['ὅτι σὺ μετ᾿ ἐμοῦ εἶ', 'ὅτι ἰσχυρός εἰμι', 'ὅτι οὐκ ἔστιν θάνατος'], r: 0 },
+        { q: 'Τί ἡτοίμασας ἐνώπιόν μου;', op: ['τράπεζαν', 'ῥάβδον', 'οἶκον'], r: 0 },
+        { q: 'Ποῦ τὸ κατοικεῖν με;', op: ['ἐν οἴκῳ κυρίου', 'εἰς τόπον χλόης', 'ἐπὶ ὕδατος ἀναπαύσεως'], r: 0 },
+      ],
+      trad: {
+        1: 'Salmo de Davi. O Senhor me apascenta, e nada me faltará.',
+        2: 'Num lugar de relva, ali me fez habitar; junto à água do repouso me nutriu;',
+        3: 'fez voltar a minha alma. Guiou-me pelas sendas da justiça, por causa do seu nome.',
+        4: 'Pois, ainda que eu caminhe no meio da sombra da morte, não temerei males, porque tu estás comigo: a tua vara e o teu cajado, eles me consolaram.',
+        5: 'Preparaste diante de mim uma mesa, em face dos que me oprimem; ungiste com óleo a minha cabeça, e o teu cálice, que embriaga, como é excelente!',
+        6: 'E a tua misericórdia me seguirá todos os dias da minha vida, e o meu habitar na casa do Senhor será por longos dias.',
+      },
+      notas: {
+        1: 'Ψαλμὸς τῷ Δαυιδ: o dativo traduz o hebraico lᵉdāwid, “de Davi” ou “para Davi”.',
+        4: 'Rahlfs imprime αὐταί, “elas” (a vara e o cajado, ambos femininos). Edições mais antigas, como a de Brenton, leem αὗται, “estas”. O latim tem ipsa.',
+        5: 'Rahlfs imprime σου, “o teu cálice”; o hebraico (kôsî) e o latim (calix meus) dizem “o meu cálice”.',
+        6: 'O hebraico diz “e habitarei” (ou “voltarei”); o grego transforma o verbo em infinitivo substantivado.',
+      },
+    },
+    {
+      id: 'lc2g', n: 'ΙΓ', trecho: 'lc2', ref: 'Lc 2,1–14', titulo: 'Ἡ γέννησις', sub: 'O nascimento em Belém',
       intro: `<p>Lucas escreve o grego mais elegante dos Evangelhos, mas aqui imita de propósito o estilo da Septuaginta (ἐγένετο δέ…). Duas construções novas: o <b>genitivo absoluto</b> e o <b>infinitivo com artigo</b>.</p>`,
       gram: [
         { t: 'Genitivo absoluto', h: `<p><i>ἡγεμονεύοντος τῆς Συρίας Κυρηνίου</i>: “governando Quirino a Síria”, isto é, “quando Quirino governava a Síria”. Um particípio e seu sujeito no genitivo formam uma oração circunstancial independente — como o ablativo absoluto latino.</p>` },
@@ -438,7 +863,50 @@ SC.CURSO = {
       },
     },
     {
-      id: 'lc15g', n: 'Η', trecho: 'lc15', ref: 'Lc 15,11–24', titulo: 'Ὁ υἱὸς ὁ ἀπολωλώς', sub: 'O filho perdido',
+      id: 'nic', n: 'ΙΔ', trecho: 'nic', ref: 'Διήγημα Δ′', titulo: 'Ὁ ἅγιος Νικόλαος', sub: 'O dote das três filhas', narr: true,
+      intro: `<p>Da vida de <b>S. Nicolau</b>, bispo de Mira na Lícia (séc. IV), quase nada se sabe com segurança. O episódio do dote aparece por escrito na <i>Vida</i> composta por <b>Miguel Arquimandrita</b> no séc. IX (BHG 1348) e se espalhou pelo Ocidente com a <i>Legenda aurea</i>. Daí nasceu o costume dos presentes secretos no dia do santo (6 de dezembro), origem distante do “Papai Noel” (Sinterklaas, Santa Claus). Nossa narrativa resume a <i>Vida</i> e termina com a palavra do Evangelho que a história ilustra (Mt 6,3).</p>
+        <p>Este é o capítulo dos <b>particípios</b>, a construção mais característica da narração grega.</p>`,
+      gram: [
+        { t: 'Particípio aoristo: ação anterior', h: `<p><i><b>ἐλθὼν</b> νυκτὸς καὶ <b>ῥίψας</b> χρυσίον… ἀνεχώρησεν</i>: “<b>tendo vindo</b> de noite e <b>tendo lançado</b> ouro…, retirou-se”. <i><b>δραμὼν</b> ἐκράτησεν αὐτόν</i>: “<b>correndo</b>, agarrou-o”.</p>{{gr:participio}}` },
+        { t: 'Particípio presente: ação simultânea', h: `<p><i>ἔπεσεν παρὰ τοὺς πόδας αὐτοῦ <b>εὐχαριστῶν</b> αὐτῷ</i>: “caiu aos seus pés, <b>agradecendo-lhe</b>”.</p>` },
+        { t: 'O genitivo absoluto', h: `<p><i><b>Σοῦ ποιοῦντος</b> ἐλεημοσύνην</i>: “<b>quando tu dás</b> esmola”. Um pronome ou nome com particípio, ambos no <b>genitivo</b>, soltos da oração principal: é o equivalente grego do ablativo absoluto latino (<i>gladiō arreptō</i>).</p>` },
+        { t: 'O dativo de posse', h: `<p><i>ἦσαν <b>αὐτῷ</b> τρεῖς θυγατέρες</i>: “havia <b>para ele</b> três filhas”, isto é, “ele tinha três filhas”. O latim diz igualmente <i>est mihi liber</i>.</p>` },
+        { t: 'Proibições: μὴ + aoristo', h: `<p><i>Ὅρα <b>μηδενὶ εἴπῃς</b></i>: “vê, não digas a ninguém”. Uma ordem negativa pontual usa μή com o <b>subjuntivo aoristo</b> na 2ª pessoa, e com o <b>imperativo aoristo</b> na 3ª: <i>μὴ <b>γνώτω</b> ἡ ἀριστερά σου</i>, “não saiba a tua esquerda”.</p>` },
+      ],
+      quaest: [
+        { q: 'Ποῦ ἦν ὁ Νικόλαος νεανίας;', op: ['ἐν Πατάροις', 'ἐν Ῥώμῃ', 'ἐν Ἱεροσολύμοις'], r: 0 },
+        { q: 'Πόσας θυγατέρας εἶχεν ὁ πτωχός;', op: ['τρεῖς', 'δύο', 'μίαν'], r: 0 },
+        { q: 'Πότε ἦλθεν ὁ Νικόλαος;', op: ['νυκτός', 'πρωΐ', 'ἐν μέσῃ ἡμέρᾳ'], r: 0 },
+        { q: 'Διὰ τίνος ἔρριψεν τὸ χρυσίον;', op: ['διὰ τῆς θυρίδος', 'διὰ τῆς θύρας', 'διὰ τοῦ δώματος'], r: 0 },
+        { q: 'Τί εἶπεν ὁ Νικόλαος τῷ πατρί;', op: ['Ὅρα μηδενὶ εἴπῃς', 'Δεῦτε ὀπίσω μου', 'Μὴ φοβοῦ'], r: 0 },
+      ],
+      trad: {
+        1: 'Havia em Pátara, cidade da Lícia, um jovem chamado Nicolau.',
+        2: 'Seus pais morreram, e ele era rico.',
+        3: 'Os seus bens, ele os dava aos pobres.',
+        4: 'Na cidade havia um homem pobre, que tinha três filhas.',
+        5: 'O pai não tinha dinheiro, e as filhas não podiam ser dadas em casamento.',
+        6: 'Nicolau ouviu estas coisas.',
+        7: 'E, vindo de noite e lançando ouro pela janela, retirou-se.',
+        8: 'De manhã, o pai encontrou o ouro e alegrou-se.',
+        9: 'E a primeira filha casou-se.',
+        10: 'De novo, vindo de noite, fez o mesmo, e a segunda casou-se.',
+        11: 'Mas, da terceira vez, o pai ficou de vigia e, correndo, agarrou-o.',
+        12: 'E caiu aos pés dele, agradecendo-lhe.',
+        13: 'Mas Nicolau lhe disse: Vê, não digas a ninguém.',
+        14: 'Assim fez Nicolau o que diz o Senhor: Quando dás esmola, não saiba a tua esquerda o que faz a tua direita.',
+        15: 'Mais tarde tornou-se bispo em Mira, na Lícia.',
+      },
+      notas: {
+        1: 'Πάταρα e Μύρα são neutros plurais (como Ἱεροσόλυμα): ἐν Πατάροις, ἐν Μύροις. Paulo passou pelas duas cidades (At 21,1; 27,5).',
+        5: 'Sem dote, as moças não achavam marido. Segundo a Vida, o pai, desesperado, pensava em prostituí-las.',
+        9: 'Ἐγένετο ἀνδρί, literalmente “tornou-se de um marido”: “casou-se”. É uma expressão bíblica (Rm 7,3; Dt 24,2).',
+        13: 'Ὅρα μηδενὶ εἴπῃς: as mesmas palavras de Jesus ao leproso curado (Mt 8,4).',
+        14: 'Mt 6,3. No original: σοῦ δὲ ποιοῦντος…; o δέ, que opõe o discípulo aos hipócritas, foi omitido na citação.',
+      },
+    },
+    {
+      id: 'lc15g', n: 'ΙΕ', trecho: 'lc15', ref: 'Lc 15,11–24', titulo: 'Ὁ υἱὸς ὁ ἀπολωλώς', sub: 'O filho perdido',
       intro: `<p>A parábola em grego mostra a arte narrativa de Lucas: uma cadeia de <b>particípios</b> que encadeia as ações (συναγαγών, πορευθείς, ἐλθών, ἀναστάς, δραμών) até o abraço do pai.</p>`,
       gram: [
         { t: 'Particípio aoristo: “tendo feito…”', h: `<p><i>συναγαγὼν πάντα… ἀπεδήμησεν</i>: “tendo juntado tudo, partiu”. <i>ἀναστὰς πορεύσομαι</i>: “levantando-me, irei”. <i>δραμὼν ἐπέπεσεν</i>: “correndo, lançou-se”. O particípio aoristo indica, em geral, uma ação anterior ou concomitante à do verbo principal.</p>` },
@@ -489,6 +957,15 @@ SC.TAB_GR = {
     ['nós', 'λύομεν', 'ἐλύομεν', 'λύσομεν', 'ἐλύσαμεν'], ['vós', 'λύετε', 'ἐλύετε', 'λύσετε', 'ἐλύσατε'], ['eles', 'λύουσι(ν)', 'ἔλυον', 'λύσουσι(ν)', 'ἔλυσαν']] },
   eimi: { cab: ['', 'presente', 'imperfeito'], lin: [
     ['eu', 'εἰμί', 'ἤμην'], ['tu', 'εἶ', 'ἦς'], ['ele', 'ἐστί(ν)', 'ἦν'], ['nós', 'ἐσμέν', 'ἦμεν'], ['vós', 'ἐστέ', 'ἦτε'], ['eles', 'εἰσί(ν)', 'ἦσαν']] },
+  halieus: { cab: ['', 'singular', 'plural'], lin: [
+    ['nom.', 'ὁ ἁλιεύς', 'οἱ ἁλιεῖς'], ['gen.', 'τοῦ ἁλιέως', 'τῶν ἁλιέων'], ['dat.', 'τῷ ἁλιεῖ', 'τοῖς ἁλιεῦσι(ν)'], ['acc.', 'τὸν ἁλιέα', 'τοὺς ἁλιεῖς'], ['voc.', 'ἁλιεῦ', 'ἁλιεῖς']] },
+  participio: { cab: ['', 'masc.', 'fem.', 'neutro'], lin: [
+    ['pres. nom.', 'λύων', 'λύουσα', 'λῦον'], ['pres. gen.', 'λύοντος', 'λυούσης', 'λύοντος'],
+    ['aor. nom.', 'λύσας', 'λύσασα', 'λῦσαν'], ['aor. gen.', 'λύσαντος', 'λυσάσης', 'λύσαντος'],
+    ['aor. 2 nom.', 'ἐλθών', 'ἐλθοῦσα', 'ἐλθόν'], ['aor. 2 gen.', 'ἐλθόντος', 'ἐλθούσης', 'ἐλθόντος']] },
+  imperativo: { cab: ['', 'pres. ativo', 'aor. ativo', 'aor. passivo'], lin: [
+    ['2ª sg.', 'λῦε', 'λῦσον', 'λύθητι'], ['3ª sg.', 'λυέτω', 'λυσάτω', 'λυθήτω'],
+    ['2ª pl.', 'λύετε', 'λύσατε', 'λύθητε'], ['3ª pl.', 'λυέτωσαν', 'λυσάτωσαν', 'λυθήτωσαν']] },
   pronomes: { cab: ['', 'eu / nós', 'tu / vós'], lin: [
     ['nom. sg.', 'ἐγώ', 'σύ'], ['gen. sg.', 'ἐμοῦ, μου', 'σοῦ, σου'], ['dat. sg.', 'ἐμοί, μοι', 'σοί, σοι'], ['acc. sg.', 'ἐμέ, με', 'σέ, σε'],
     ['nom. pl.', 'ἡμεῖς', 'ὑμεῖς'], ['gen. pl.', 'ἡμῶν', 'ὑμῶν'], ['dat. pl.', 'ἡμῖν', 'ὑμῖν'], ['acc. pl.', 'ἡμᾶς', 'ὑμᾶς']] },

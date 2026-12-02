@@ -230,11 +230,12 @@ SC.LA = (() => {
       putPN(res, 'XAS', ['erim', 'erīs', 'erit', 'erīmus', 'erītis', 'erint'].map(x => perf + x));
       putPN(res, 'YAS', ['issem', 'issēs', 'isset', 'issēmus', 'issētis', 'issent'].map(x => perf + x));
       res['-XAN----'] = perf + 'isse';
-      if (/[āēī]v$/.test(perf)) { // formas sincopadas, como variantes: -āvistī > -āstī, -āvissem > -āssem, -āvisse > -āsse
+      if (/[āēī]v$/.test(perf) && !e.semSincope) { // formas sincopadas, como variantes: -āvistī > -āstī, -āvissem > -āssem, -āvisse > -āsse
         const s = perf.slice(0, -1);
         res['2XAI-S--'] += '|' + s + 'stī'; res['2XAI-P--'] += '|' + s + 'stis'; res['3XAI-P--'] += '|' + s + 'runt';
         ['ssem', 'ssēs', 'sset', 'ssēmus', 'ssētis', 'ssent'].forEach((x, i) => { const k = PN[i][0] + 'YAS-' + PN[i][1] + '--'; res[k] += '|' + s + x; });
         res['-XAN----'] += '|' + s + 'sse';
+        if (/īv$/.test(perf)) res['3XAI-S--'] += '|' + perf.slice(0, -2) + 'iit';
       }
     }
     // particípios, gerúndio, gerundivo
@@ -349,6 +350,11 @@ SC.LA = (() => {
       putPN(res, 'PAS', ['dem', 'dēs', 'det', 'dēmus', 'dētis', 'dent'].map(x => p + x));
       putPN(res, 'IAS', ['darem', 'darēs', 'daret', 'darēmus', 'darētis', 'darent'].map(x => p + x));
       putPN(res, 'XAI', ['dedī', 'dedistī', 'dedit', 'dedimus', 'dedistis', 'dedērunt'].map(x => p + x));
+      putPN(res, 'YAI', ['eram', 'erās', 'erat', 'erāmus', 'erātis', 'erant'].map(x => p + 'ded' + x));
+      putPN(res, 'ZAI', ['erō', 'eris', 'erit', 'erimus', 'eritis', 'erint'].map(x => p + 'ded' + x));
+      putPN(res, 'XAS', ['erim', 'erīs', 'erit', 'erīmus', 'erītis', 'erint'].map(x => p + 'ded' + x));
+      putPN(res, 'YAS', ['issem', 'issēs', 'isset', 'issēmus', 'issētis', 'issent'].map(x => p + 'ded' + x));
+      res['-XAN----'] = p + 'dedisse';
       putPN(res, 'PPI', ['dor', 'daris', 'datur', 'damur', 'daminī', 'dantur'].map(x => p + x));
       res['-PAN----'] = p + 'dare'; res['-PPN----'] = p + 'darī';
       res['2PAD-S--'] = p + 'dā'; res['2PAD-P--'] = p + 'date';
@@ -393,6 +399,9 @@ SC.LA = (() => {
     unusquisque: { NS: ['ūnusquisque', 'ūnaquaeque', 'ūnumquodque'], AS: ['ūnumquemque', 'ūnamquamque', 'ūnumquodque'], GS: ['ūnīuscuiusque', 'ūnīuscuiusque', 'ūnīuscuiusque'], DS: ['ūnīcuique', 'ūnīcuique', 'ūnīcuique'], BS: ['ūnōquōque', 'ūnāquāque', 'ūnōquōque'] },
     duo: { NP: ['duo', 'duae', 'duo'], GP: ['duōrum', 'duārum', 'duōrum'], DP: ['duōbus', 'duābus', 'duōbus'], AP: ['duōs', 'duās', 'duo'], BP: ['duōbus', 'duābus', 'duōbus'] },
     semetipse: { BS: ['sēmetipsō', 'sēmetipsā', 'sēmetipsō'], BP: ['sēmetipsīs', 'sēmetipsīs', 'sēmetipsīs'], AS: ['sēmetipsum', 'sēmetipsam', 'sēmetipsum'] },
+    tres: { NP: ['trēs', 'trēs', 'tria'], GP: ['trium', 'trium', 'trium'], DP: ['tribus', 'tribus', 'tribus'], AP: ['trēs', 'trēs', 'tria'], BP: ['tribus', 'tribus', 'tribus'] },
+    quis: { NS: ['quis', 'quis', 'quid'], GS: ['cuius', 'cuius', 'cuius'], DS: ['cui', 'cui', 'cui'], AS: ['quem', 'quem', 'quid'], BS: ['quō', 'quō', 'quō'],
+      NP: ['quī', 'quae', 'quae'], GP: ['quōrum', 'quārum', 'quōrum'], DP: ['quibus', 'quibus', 'quibus'], AP: ['quōs', 'quās', 'quae'], BP: ['quibus', 'quibus', 'quibus'] },
   };
 
   function formas(e) {
@@ -448,9 +457,9 @@ SC.LA = (() => {
 
   // Abreviação legível -> código de 8 posições. Ex.: "3s.pf.ind.act", "acc.s.f", "ptc.pr.act.nom.p.m", "ger.abl"
   const AB = {
-    tempo: { pr: 'P', impf: 'I', fut: 'F', pf: 'X', plpf: 'Y', fpf: 'Z' },
-    modo: { ind: 'I', subj: 'S', imp: 'D', inf: 'N', ptc: 'P', ger: 'G', gdv: 'V', sup: 'U' },
-    voz: { act: 'A', pass: 'P' },
+    tempo: { pr: 'P', impf: 'I', fut: 'F', pf: 'X', plpf: 'Y', fpf: 'Z', aor: 'A' },
+    modo: { ind: 'I', subj: 'S', imp: 'D', inf: 'N', ptc: 'P', ger: 'G', gdv: 'V', sup: 'U', opt: 'O' },
+    voz: { act: 'A', pass: 'P', mid: 'M', mp: 'E' },
     caso: { nom: 'N', gen: 'G', dat: 'D', acc: 'A', abl: 'B', voc: 'V' },
   };
   function codigo(ab, entrada) {

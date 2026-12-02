@@ -1,0 +1,148 @@
+# Narrativas latinas escritas para o Scriptorium, no estilo de H. Ørberg (Lingua Latina per se illustrata):
+# vocabulário que cresce de capítulo em capítulo, explicado na margem em latim.
+# "=trecho n: texto" (sem quantidades: o gerador as acrescenta) e "@trecho n: análises", no mesmo formato
+# de anotacoes_la.txt. Cada forma é conferida pelo gerador de paradigmas (node ferramentas/construir.js).
+# Fontes das histórias: Jerônimo, Ep. 22,30 e Ep. 84,3; Comm. in Isaiam, prol.; Legenda aurea, cap. de S. Jerônimo
+# (a lenda do leão); Sulpício Severo, Vita Martini 3; Mt 25,40.
+
+# I. Bethlehem
+=hier1 1: Bethlehem oppidum est. Bethlehem in Iudaea est.
+@hier1 1: bethlehem oppidum:nom.s sum:3s.pr.ind.act bethlehem in iudaea:abl.s sum:3s.pr.ind.act
+=hier1 2: Iudaea in Asia est, non in Europa.
+@hier1 2: iudaea:nom.s in asia:abl.s sum:3s.pr.ind.act non in europa:abl.s
+=hier1 3: Bethlehem oppidum magnum non est, sed parvum.
+@hier1 3: bethlehem oppidum:nom.s magnus:nom.s.n non sum:3s.pr.ind.act sed parvus:nom.s.n
+=hier1 4: In oppido est spelunca. In spelunca natus est Iesus Christus.
+@hier1 4: in oppidum:abl.s sum:3s.pr.ind.act spelunca:nom.s in spelunca:abl.s nascor:ptc.pf.pass.nom.s.m sum:3s.pr.ind.act iesus:nom.s christus:nom.s
+=hier1 5: Prope speluncam est monasterium. In monasterio sunt monachi.
+@hier1 5: prope spelunca:acc.s sum:3s.pr.ind.act monasterium:nom.s in monasterium:abl.s sum:3p.pr.ind.act monachus:nom.p
+=hier1 6: Hieronymus monachus est. Hieronymus non Iudaeus est, sed Romanus.
+@hier1 6: hieronymus:nom.s monachus:nom.s sum:3s.pr.ind.act hieronymus:nom.s non iudaeus:nom.s.m sum:3s.pr.ind.act sed romanus:nom.s.m
+=hier1 7: Prope monasterium virorum est etiam monasterium feminarum.
+@hier1 7: prope monasterium:acc.s vir:gen.p sum:3s.pr.ind.act etiam monasterium:nom.s femina:gen.p
+=hier1 8: Paula et Eustochium feminae Romanae sunt. Paula mater est, Eustochium filia.
+@hier1 8: paula:nom.s et eustochium femina:nom.p romanus:nom.p.f sum:3p.pr.ind.act paula:nom.s mater:nom.s sum:3s.pr.ind.act eustochium filia:nom.s
+=hier1 9: Ubi est Hieronymus? Hieronymus in cella est.
+@hier1 9: ubi sum:3s.pr.ind.act hieronymus:nom.s hieronymus:nom.s in cella:abl.s sum:3s.pr.ind.act
+=hier1 10: Cella parva est, sed in cella multi libri sunt.
+@hier1 10: cella:nom.s parvus:nom.s.f sum:3s.pr.ind.act sed in cella:abl.s multus:nom.p.m liber:nom.p sum:3p.pr.ind.act
+=hier1 11: Libri Hieronymi Latini, Graeci et Hebraici sunt.
+@hier1 11: liber:nom.p hieronymus:gen.s latinus:nom.p.m graecus:nom.p.m et hebraicus:nom.p.m sum:3p.pr.ind.act
+=hier1 12: Estne Hieronymus solus? Non solus est: cum Hieronymo sunt libri et Deus.
+@hier1 12: sum:3s.pr.ind.act+ne hieronymus:nom.s solus:nom.s.m non solus:nom.s.m sum:3s.pr.ind.act cum hieronymus:abl.s sum:3p.pr.ind.act liber:nom.p et deus:nom.s
+=hier1 13: Hieronymus dicit: Ignoratio Scripturarum ignoratio Christi est.
+@hier1 13: hieronymus:nom.s dico:3s.pr.ind.act ignoratio:nom.s scriptura:gen.p ignoratio:nom.s christus:gen.s sum:3s.pr.ind.act
+
+# II. Cella Hieronymi
+=hier2 1: Nox est. Hieronymus in cella sedet et scribit.
+@hier2 1: nox:nom.s sum:3s.pr.ind.act hieronymus:nom.s in cella:abl.s sedeo:3s.pr.ind.act et scribo:3s.pr.ind.act
+=hier2 2: In mensa est lucerna. Lucerna lucet et cellam illuminat.
+@hier2 2: in mensa:abl.s sum:3s.pr.ind.act lucerna:nom.s lucerna:nom.s luceo:3s.pr.ind.act et cella:acc.s illumino:3s.pr.ind.act
+=hier2 3: Quid scribit Hieronymus? Hieronymus Scripturas Sanctas ex lingua Hebraica in linguam Latinam vertit.
+@hier2 3: quis:acc.s.n scribo:3s.pr.ind.act hieronymus:nom.s hieronymus:nom.s scriptura:acc.p sanctus:acc.p.f ex lingua:abl.s hebraicus:abl.s.f in lingua:acc.s latinus:acc.s.f verto:3s.pr.ind.act
+=hier2 4: Hieronymus linguam Hebraicam bene scit, nam magistrum Iudaeum habet.
+@hier2 4: hieronymus:nom.s lingua:acc.s hebraicus:acc.s.f bene scio:3s.pr.ind.act nam magister:acc.s iudaeus:acc.s.m habeo:3s.pr.ind.act
+=hier2 5: Magister Baraninas vocatur. Baraninas non die venit, sed nocte.
+@hier2 5: magister:nom.s baraninas:nom.s voco:3s.pr.ind.pass baraninas:nom.s non dies:abl.s venio:3s.pr.ind.act sed nox:abl.s
+=hier2 6: Cur nocte venit? Quia Iudaeos timet.
+@hier2 6: cur nox:abl.s venio:3s.pr.ind.act quia iudaeus:acc.p.m timeo:3s.pr.ind.act
+=hier2 7: Hieronymus eum nocturnum praeceptorem appellat.
+@hier2 7: hieronymus:nom.s is:acc.s.m nocturnus:acc.s.m praeceptor:acc.s appello:3s.pr.ind.act
+=hier2 8: Hieronymus etiam libros Ciceronis amat. Cicero orator Romanus est.
+@hier2 8: hieronymus:nom.s etiam liber:acc.p cicero:gen.s amo:3s.pr.ind.act cicero:nom.s orator:nom.s romanus:nom.s.m sum:3s.pr.ind.act
+=hier2 9: Olim, in somnio, Hieronymus ante iudicem stat.
+@hier2 9: olim in somnium:abl.s hieronymus:nom.s ante iudex:acc.s sto:3s.pr.ind.act
+=hier2 10: Iudex interrogat: Quis es? Hieronymus respondet: Christianus sum.
+@hier2 10: iudex:nom.s interrogo:3s.pr.ind.act quis:nom.s.m sum:2s.pr.ind.act hieronymus:nom.s respondeo:3s.pr.ind.act christianus:nom.s.m sum:1s.pr.ind.act
+=hier2 11: Iudex dicit: Mentiris, Ciceronianus es, non Christianus: ubi thesaurus tuus, ibi et cor tuum.
+@hier2 11: iudex:nom.s dico:3s.pr.ind.act mentior:2s.pr.ind.pass ciceronianus:nom.s.m sum:2s.pr.ind.act non christianus:nom.s.m ubi thesaurus:nom.s tuus:nom.s.m ibi et cor:nom.s tuus:nom.s.n
+=hier2 12: Hieronymus promittit: Numquam iam libros saeculares legam.
+@hier2 12: hieronymus:nom.s promitto:3s.pr.ind.act numquam iam liber:acc.p saecularis:acc.p.m lego:1s.fut.ind.act
+=hier2 13: Nunc Hieronymus Scripturas Sanctas legit, et nocte et die.
+@hier2 13: nunc hieronymus:nom.s scriptura:acc.p sanctus:acc.p.f lego:3s.pr.ind.act et nox:abl.s et dies:abl.s
+
+# III. Leo claudus
+=hier3 1: Quodam die, vespere, Hieronymus cum fratribus in monasterio sedebat.
+@hier3 1: quidam:abl.s.m dies:abl.s vesper:abl.s hieronymus:nom.s cum frater:abl.p in monasterium:abl.s sedeo:3s.impf.ind.act
+=hier3 2: Subito leo magnus in monasterium intravit.
+@hier3 2: subito leo:nom.s magnus:nom.s.m in monasterium:acc.s intro:3s.pf.ind.act
+=hier3 3: Leo claudicabat, nam pes eius dolebat.
+@hier3 3: leo:nom.s claudico:3s.impf.ind.act nam pes:nom.s is:gen.s.m doleo:3s.impf.ind.act
+=hier3 4: Fratres leonem viderunt, timuerunt, fugerunt.
+@hier3 4: frater:nom.p leo:acc.s video:3p.pf.ind.act timeo:3p.pf.ind.act fugio:3p.pf.ind.act
+=hier3 5: Hieronymus autem non fugit, sed leoni quasi hospiti obviam processit.
+@hier3 5: hieronymus:nom.s autem non fugio:3s.pf.ind.act sed leo:dat.s quasi hospes:dat.s obviam procedo:3s.pf.ind.act
+=hier3 6: Leo pedem laesum Hieronymo ostendit.
+@hier3 6: leo:nom.s pes:acc.s laedo:ptc.pf.pass.acc.s.m hieronymus:dat.s ostendo:3s.pf.ind.act
+=hier3 7: Hieronymus fratres vocavit et dixit: Lavate pedes leonis!
+@hier3 7: hieronymus:nom.s frater:acc.p voco:3s.pf.ind.act et dico:3s.pf.ind.act lavo:2p.pr.imp.act pes:acc.p leo:gen.s
+=hier3 8: Fratres pedes laverunt et in planta pedis spinas invenerunt.
+@hier3 8: frater:nom.p pes:acc.p lavo:3p.pf.ind.act et in planta:abl.s pes:gen.s spina:acc.p invenio:3p.pf.ind.act
+=hier3 9: Hieronymus spinas e pede extraxit et vulnus diligenter curavit.
+@hier3 9: hieronymus:nom.s spina:acc.p ex pes:abl.s extraho:3s.pf.ind.act et vulnus:acc.s diligenter curo:3s.pf.ind.act
+=hier3 10: Mox leo sanus fuit et omnem feritatem deposuit.
+@hier3 10: mox leo:nom.s sanus:nom.s.m sum:3s.pf.ind.act et omnis:acc.s.f feritas:acc.s depono:3s.pf.ind.act
+=hier3 11: Leo in monasterio cum fratribus habitavit quasi animal domesticum.
+@hier3 11: leo:nom.s in monasterium:abl.s cum frater:abl.p habito:3s.pf.ind.act quasi animal:nom.s domesticus:nom.s.n
+=hier3 12: Hieronymus dixit: Leo noster otiosus non erit: asinum nostrum custodiet.
+@hier3 12: hieronymus:nom.s dico:3s.pf.ind.act leo:nom.s noster:nom.s.m otiosus:nom.s.m non sum:3s.fut.ind.act asinus:acc.s noster:acc.s.m custodio:3s.fut.ind.act
+=hier3 13: Cotidie asinus ligna e silva portabat, et leo asinum ad pascua ducebat et custodiebat.
+@hier3 13: cotidie asinus:nom.s lignum:acc.p ex silva:abl.s porto:3s.impf.ind.act et leo:nom.s asinus:acc.s ad pascuum:acc.p duco:3s.impf.ind.act et custodio:3s.impf.ind.act
+
+# IV. Asinus amissus
+=hier4 1: Quodam die leo in pascuis dormiebat, et asinus solus herbam edebat.
+@hier4 1: quidam:abl.s.m dies:abl.s leo:nom.s in pascuum:abl.p dormio:3s.impf.ind.act et asinus:nom.s solus:nom.s.m herba:acc.s edo:3s.impf.ind.act
+=hier4 2: Tum mercatores cum camelis transibant et asinum solum viderunt.
+@hier4 2: tum mercator:nom.p cum camelus:abl.p transeo:3p.impf.ind.act et asinus:acc.s solus:acc.s.m video:3p.pf.ind.act
+=hier4 3: Mercatores asinum ceperunt et secum duxerunt.
+@hier4 3: mercator:nom.p asinus:acc.s capio:3p.pf.ind.act et sui:abl.p+cum duco:3p.pf.ind.act
+=hier4 4: Leo e somno excitatus asinum quaesivit, sed non invenit.
+@hier4 4: leo:nom.s ex somnus:abl.s excito:ptc.pf.pass.nom.s.m asinus:acc.s quaero:3s.pf.ind.act sed non invenio:3s.pf.ind.act
+=hier4 5: Tristis leo ad monasterium rediit et ante portam stetit.
+@hier4 5: tristis:nom.s.m leo:nom.s ad monasterium:acc.s redeo:3s.pf.ind.act et ante porta:acc.s sto:3s.pf.ind.act
+=hier4 6: Fratres dixerunt: Leo asinum nostrum comedit!
+@hier4 6: frater:nom.p dico:3p.pf.ind.act leo:nom.s asinus:acc.s noster:acc.s.m comedo:3s.pf.ind.act
+=hier4 7: Hieronymus autem dixit: Nolite leonem accusare. Sed quia asinum non custodivit, nunc officium asini faciet.
+@hier4 7: hieronymus:nom.s autem dico:3s.pf.ind.act nolo:2p.pr.imp.act leo:acc.s accuso:pr.act.inf sed quia asinus:acc.s non custodio:3s.pf.ind.act nunc officium:acc.s asinus:gen.s facio:3s.fut.ind.act
+=hier4 8: Itaque leo ligna e silva portabat, sicut asinus antea portaverat.
+@hier4 8: itaque leo:nom.s lignum:acc.p ex silva:abl.s porto:3s.impf.ind.act sicut asinus:nom.s antea porto:3s.plpf.ind.act
+=hier4 9: Post multos dies mercatores cum camelis et cum asino redibant.
+@hier4 9: post multus:acc.p.m dies:acc.p mercator:nom.p cum camelus:abl.p et cum asinus:abl.s redeo:3p.impf.ind.act
+=hier4 10: Leo asinum agnovit et vehementer rugiit.
+@hier4 10: leo:nom.s asinus:acc.s agnosco:3s.pf.ind.act et vehementer rugio:3s.pf.ind.act
+=hier4 11: Mercatores territi fugerunt, et leo asinum et camelos ad monasterium egit.
+@hier4 11: mercator:nom.p terreo:ptc.pf.pass.nom.p.m fugio:3p.pf.ind.act et leo:nom.s asinus:acc.s et camelus:acc.p ad monasterium:acc.s ago:3s.pf.ind.act
+=hier4 12: Fratres viderunt et intellexerunt: leo innocens erat.
+@hier4 12: frater:nom.p video:3p.pf.ind.act et intellego:3p.pf.ind.act leo:nom.s innocens:nom.s.m sum:3s.impf.ind.act
+=hier4 13: Mercatores ad Hieronymum venerunt et veniam petiverunt, et Hieronymus eis libenter ignovit.
+@hier4 13: mercator:nom.p ad hieronymus:acc.s venio:3p.pf.ind.act et venia:acc.s peto:3p.pf.ind.act et hieronymus:nom.s is:dat.p.m libenter ignosco:3s.pf.ind.act
+
+# V. Martinus et pauper
+=mart 1: Martinus, adhuc catechumenus, miles Romanus erat.
+@mart 1: martinus:nom.s adhuc catechumenus:nom.s miles:nom.s romanus:nom.s.m sum:3s.impf.ind.act
+=mart 2: Media hieme, cum frigus magnum esset, Martinus ad portam Ambianensium civitatis venit.
+@mart 2: medius:abl.s.f hiems:abl.s cum2 frigus:nom.s magnus:nom.s.n sum:3s.impf.subj.act martinus:nom.s ad porta:acc.s ambianensis:gen.p.m civitas:gen.s venio:3s.pf.ind.act
+=mart 3: Ibi pauperem nudum vidit, qui frigore tremebat et a praetereuntibus misericordiam petebat.
+@mart 3: ibi pauper:acc.s.m nudus:acc.s.m video:3s.pf.ind.act qui:nom.s.m frigus:abl.s tremo:3s.impf.ind.act et a praetereo:ptc.pr.act.abl.p.m misericordia:acc.s peto:3s.impf.ind.act
+=mart 4: Sed omnes miserum praeteribant.
+@mart 4: sed omnis:nom.p.m miser:acc.s.m praetereo:3p.impf.ind.act
+=mart 5: Martinus autem nihil praeter arma et chlamydem habebat: cetera enim iam pauperibus dederat.
+@mart 5: martinus:nom.s autem nihil praeter arma:acc.p et chlamys:acc.s habeo:3s.impf.ind.act ceterus:acc.p.n enim iam pauper:dat.p.m do:3s.plpf.ind.act
+=mart 6: Quid ageret?
+@mart 6: quis:acc.s.n ago:3s.impf.subj.act
+=mart 7: Gladio arrepto chlamydem mediam divisit et partem pauperi dedit.
+@mart 7: gladius:abl.s arripio:ptc.pf.pass.abl.s.m chlamys:acc.s medius:acc.s.f divido:3s.pf.ind.act et pars:acc.s pauper:dat.s.m do:3s.pf.ind.act
+=mart 8: Reliqua parte rursus indutus est.
+@mart 8: reliquus:abl.s.f pars:abl.s rursus induo:ptc.pf.pass.nom.s.m sum:3s.pr.ind.act
+=mart 9: Quidam ex circumstantibus ridebant, quia Martinus truncato habitu deformis videbatur.
+@mart 9: quidam:nom.p.m ex circumsto:ptc.pr.act.abl.p.m rideo:3p.impf.ind.act quia martinus:nom.s trunco:ptc.pf.pass.abl.s.m habitus:abl.s deformis:nom.s.m video:3s.impf.ind.pass
+=mart 10: Nocte insecuta, cum Martinus dormiret, Christum vidit chlamydis parte vestitum.
+@mart 10: nox:abl.s insequor:ptc.pf.pass.abl.s.f cum2 martinus:nom.s dormio:3s.impf.subj.act christus:acc.s video:3s.pf.ind.act chlamys:gen.s pars:abl.s vestio:ptc.pf.pass.acc.s.m
+=mart 11: Et audivit Iesum ad angelos circumstantes clara voce dicentem:
+@mart 11: et audio:3s.pf.ind.act iesus:acc.s ad angelus:acc.p circumsto:ptc.pr.act.acc.p.m clarus:abl.s.f vox:abl.s dico:ptc.pr.act.acc.s.m
+=mart 12: Martinus adhuc catechumenus hac me veste contexit.
+@mart 12: martinus:nom.s adhuc catechumenus:nom.s hic:abl.s.f ego:acc.s vestis:abl.s contego:3s.pf.ind.act
+=mart 13: Post haec Martinus baptizatus est.
+@mart 13: post hic:acc.p.n martinus:nom.s baptizo:ptc.pf.pass.nom.s.m sum:3s.pr.ind.act
+=mart 14: Dominus enim in Evangelio dixit: Quamdiu fecistis uni ex his fratribus meis minimis, mihi fecistis.
+@mart 14: dominus:nom.s enim in evangelium:abl.s dico:3s.pf.ind.act quamdiu facio:2p.pf.ind.act unus:dat.s.m ex hic:abl.p.m frater:abl.p meus:abl.p.m parvus:abl.p.m.superl ego:dat.s facio:2p.pf.ind.act

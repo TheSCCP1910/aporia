@@ -4,7 +4,7 @@ window.SC = window.SC || {};
 
 SC.PROG = (() => {
   const CHAVE = 'sc-progresso-v1';
-  const vazio = () => ({ xp: 0, dias: [], lidos: {}, quaest: {}, pensum: {}, srs: { la: {}, gr: {} }, prefs: {} });
+  const vazio = () => ({ xp: 0, dias: [], lidos: {}, quaest: {}, pensum: {}, srs: { la: {}, gr: {} }, prefs: {}, stats: {} });
   let d;
   try { d = Object.assign(vazio(), JSON.parse(localStorage.getItem(CHAVE) || 'null') || {}); } catch (e) { d = vazio(); }
   const salvar = () => { try { localStorage.setItem(CHAVE, JSON.stringify(d)); } catch (e) { /* armazenamento indisponível: segue só na memória */ } };
@@ -41,7 +41,14 @@ SC.PROG = (() => {
   function adicionar(lingua, lema) { if (!d.srs[lingua][lema]) { d.srs[lingua][lema] = { b: 0, p: hoje() }; salvar(); avisar(); return true; } return false; }
   function devidos(lingua) { return Object.entries(d.srs[lingua]).filter(([, c]) => c.p <= hoje()).map(([l]) => l); }
   function conhecidas(lingua) { return Object.entries(d.srs[lingua]).filter(([, c]) => c.b >= 3).map(([l]) => l); }
+  // acertos por categoria (ex.: casus-la → { N: { a, t } }), para as barras de domínio
+  function registrar(tipo, chave, certo) {
+    const s = d.stats[tipo] || (d.stats[tipo] = {});
+    const x = s[chave] || (s[chave] = { a: 0, t: 0 });
+    x.t++; if (certo) x.a++;
+    salvar();
+  }
   const pref = (k, v) => { if (v === undefined) return d.prefs[k]; d.prefs[k] = v; salvar(); };
 
-  return { get dados() { return d; }, ganhar, sequencia, marcar, responder, adicionar, devidos, conhecidas, cartao, pref, ouvir: f => ouvintes.push(f) };
+  return { get dados() { return d; }, registrar, ganhar, sequencia, marcar, responder, adicionar, devidos, conhecidas, cartao, pref, ouvir: f => ouvintes.push(f) };
 })();
