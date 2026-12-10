@@ -513,6 +513,27 @@ export const elenco = {
     chapeu: { tipo: "solideu", cor: "#ffffff" },
     sandalia: "#7a1418",
   },
+  // Giordano Bruno: frade dominicano (hábito branco, capa preta), barba curta escura, como na
+  // estátua do Campo de' Fiori (Ettore Ferrari, 1889).
+  bruno: {
+    pele: "#d9a47c",
+    cabelo: "#2a1e18",
+    estiloCabelo: "calvo-lados",
+    barba: "curta",
+    roupa: "#f1ece0",
+    traje: "batina",
+    capa: "#1b1a1e",
+    sandalia: "#2a2018",
+  },
+  // Sócrates: calvo, barba cheia grisalha e manto gasto (bustos romanos do tipo B, Museu Nacional de Nápoles).
+  socrates: {
+    pele: "#d8a27a",
+    cabelo: "#d6d0c6",
+    estiloCabelo: "calvo-lados",
+    barba: "longa",
+    roupa: "#cfc3aa",
+    manto: "#7c6a50",
+  },
   estudante: {
     pele: "#a86f4c",
     cabelo: "#2b1d16",

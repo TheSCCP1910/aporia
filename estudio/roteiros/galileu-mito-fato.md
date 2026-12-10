@@ -8,6 +8,8 @@ velocidade: 1.0
 pausa: 0.35
 pausa_frase: 0.2
 duracao_minima_cena: 2.5
+duracao_cena:
+  fontes: 9
 volume_musica: 0.10
 pronuncia:
   nobre: nóbri
@@ -388,8 +390,8 @@ E o caso ainda queima. Em 2008, o papa Bento XVI cancelou uma visita à universi
 No fim, o caso Galileu não é a guerra da ciência contra a fé, nem a história de um gênio arrogante que mereceu castigo. É a história de um tribunal que leu a Bíblia como manual de astronomia. De um cientista genial que prometeu uma prova que não tinha. E de um papa que se sentiu traído por um amigo. A lenda é mais simples. Os documentos são mais interessantes.
 
 ## chamada | Chamada
-> CTA do canal: caixa de comentário digitando "Bruno"; etiqueta "Compartilha!"; Galileu acena.
-Quer a parte dois, sobre Giordano Bruno, o homem que de fato foi para a fogueira, e por quê? Comenta Bruno aqui embaixo e compartilha com aquele amigo que ainda acha que Galileu foi queimado. Até a próxima, meu nobre.
+> CTA em forma de enquete: "Parte 2: vocês decidem". Dois cartões, 1 · BRUNO (frade dominicano, fogo pequeno, "foi mesmo para a fogueira, 1600") e 2 · SÓCRATES (cálice de cicuta, "condenado por Atenas, 399 a.C."), com "OU" no meio. A caixa de comentário digita "Bruno", apaga, digita "Sócrates" (indecisão de quem lê). Etiqueta "Compartilha!"; Galileu acena.
+Agora, quem escolhe a parte dois são vocês. Opção um: Giordano Bruno, o homem que foi mesmo para a fogueira. Opção dois: Sócrates, o filósofo que Atenas condenou à morte. Comenta Bruno ou Sócrates aqui embaixo. O mais votado vira o próximo vídeo. E compartilha com aquele amigo que ainda acha que Galileu foi queimado. Até a próxima, meu nobre.
 
 ## fontes | Fontes
 > Cartela de fontes, sem narração.

@@ -293,8 +293,9 @@ def main() -> None:
             faixa.append(np.zeros(int(pausa_frase * TAXA), dtype=np.float32))
             t += dur + pausa_frase
             print(f"  [{cena['id']}] {dur:5.2f}s  {legenda_de(frase)[:70]}")
-        # Cena sem narração (ex.: cartela de fontes) dura o que o roteiro pedir.
-        minimo = float(meta.get("duracao_minima_cena", 2.5))
+        # Cena sem narração (ex.: cartela de fontes) dura o que o roteiro pedir: o mínimo geral
+        # (duracao_minima_cena) ou o da própria cena (duracao_cena: {fontes: 9}).
+        minimo = float((meta.get("duracao_cena") or {}).get(cena["id"], meta.get("duracao_minima_cena", 2.5)))
         if t - inicio < minimo:
             extra = minimo - (t - inicio)
             faixa.append(np.zeros(int(extra * TAXA), dtype=np.float32))

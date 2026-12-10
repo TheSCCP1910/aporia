@@ -402,7 +402,7 @@ export const Alegacao: React.FC<{ texto: string; tipo: TipoVeredito; em: number;
         <span style={{ position: "relative" }}>“{texto}”</span>
       </div>
     </Item>
-    <Veredito tipo={tipo} em={emCarimbo} x={x + largura * 0.32} y={y + 4} giro={-12} />
+    <Veredito tipo={tipo} em={emCarimbo} x={x + largura * 0.4} y={y + 64} giro={-12} />
   </>
 );
 
