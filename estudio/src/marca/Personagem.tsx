@@ -280,6 +280,14 @@ export const elenco = {
     roupa: "#efe6d2",
     manto: "#3d6e9e",
   },
+  cleantes: {
+    pele: "#d39a72",
+    cabelo: "#3a2a20",
+    estiloCabelo: "curto",
+    barba: "longa",
+    roupa: "#8a5a3c",
+    manto: "#4f3426",
+  },
   estudante: {
     pele: "#a86f4c",
     cabelo: "#2b1d16",

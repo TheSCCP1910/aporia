@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Gera a narração de um roteiro com o Kokoro TTS e a linha do tempo das cenas.
+"""Gera a narração de um roteiro (Qwen3-TTS, Kokoro ou ElevenLabs) e a linha do tempo das cenas.
 
 Uso:
-    python ferramentas/narrar.py roteiros/<slug>.md [--voz pm_alex] [--velocidade 1.0]
+    python ferramentas/narrar.py roteiros/<slug>.md [--motor chatterbox|qwen|kokoro|elevenlabs] [--voz padrao] [--velocidade 1.0]
+    python ferramentas/narrar.py roteiros/<slug>.md --sem-voz   # só apartes/notas/fontes, sem refazer a voz
 
 Lê o roteiro (formato descrito em roteiros/MODELO.md) e escreve:
     public/videos/<slug>/narracao.wav   áudio completo, 24 kHz mono
@@ -14,8 +15,11 @@ mostrar cada legenda. Nada de tempo é digitado à mão.
 from __future__ import annotations
 
 import argparse
+import importlib.util
 import json
+import os
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -24,9 +28,10 @@ import soundfile as sf
 import yaml
 from num2words import num2words
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from motores_voz import TAXA  # noqa: E402
+
 RAIZ = Path(__file__).resolve().parent.parent
-TAXA = 24_000  # Kokoro gera áudio a 24 kHz
-VOZES_PT = {"pm_alex", "pm_santa", "pf_dora"}
 
 
 def ler_roteiro(caminho: Path) -> dict:
@@ -103,13 +108,26 @@ def para_fala(frase: str) -> str:
     return f
 
 
+def no_ambiente_do_chatterbox() -> None:
+    """O Chatterbox fixa versões de torch/numpy que brigam com o Kokoro e o Qwen,
+    então mora em .venv-chatterbox. Se este Python não tem o chatterbox, roda de novo lá."""
+    if importlib.util.find_spec("chatterbox") is not None:
+        return
+    for py in (RAIZ / ".venv-chatterbox" / "bin" / "python", RAIZ / ".venv-chatterbox" / "Scripts" / "python.exe"):
+        if py.exists():
+            sys.exit(subprocess.run([str(py), *sys.argv]).returncode)
+    sys.exit("O Chatterbox não está instalado. Rode o instalador de novo (ele cria o .venv-chatterbox).")
+
+
 def corrigir_espeak_caminho_com_acento() -> None:
     """O espeak-ng (DLL) não abre pastas com acento (ex.: C:\\Users\\Fulano de Bênças).
     Nesse caso copia os dados dele para uma pasta só com ASCII e aponta para lá."""
-    import os
     import shutil
 
-    import espeakng_loader
+    try:
+        import espeakng_loader
+    except ImportError:  # ambiente sem Kokoro (ex.: .venv-chatterbox)
+        return
 
     origem = espeakng_loader.get_data_path()
     if origem.isascii():
@@ -124,36 +142,85 @@ def corrigir_espeak_caminho_com_acento() -> None:
     espeakng_loader.get_data_path = lambda: destino
 
 
+def tempos_dos_apartes(apartes: list[dict], frases: list[dict], inicio: float, fim: float) -> list[dict]:
+    """Início de cada aparte: o da frase indicada ([n], contando de 1) ou 45% da cena."""
+    saida = []
+    for a in apartes:
+        if a["frase"] and 1 <= a["frase"] <= len(frases):
+            t = frases[a["frase"] - 1]["inicio"]
+        else:
+            if a["frase"]:
+                print(f"  aviso: aparte '{a['texto'][:30]}' aponta para a frase {a['frase']}, mas a cena tem {len(frases)}.")
+            t = inicio + (fim - inicio) * 0.45
+        saida.append({"texto": a["texto"], "inicio": round(t, 3)})
+    return saida
+
+
+def atualizar_sem_voz(roteiro: dict, slug: str) -> None:
+    """Atualiza apartes, notas, título e fontes no cenas.json sem gerar a voz de novo."""
+    meta = roteiro["meta"]
+    arq = RAIZ / "public" / "videos" / slug / "cenas.json"
+    if not arq.exists():
+        sys.exit("Ainda não há narração deste vídeo: rode sem --sem-voz primeiro.")
+    dados = json.loads(arq.read_text(encoding="utf-8"))
+    if [c["id"] for c in roteiro["cenas"]] != [c["id"] for c in dados["cenas"]]:
+        sys.exit("As cenas mudaram (ids ou ordem): narre de novo, sem --sem-voz.")
+    for nova, velha in zip(roteiro["cenas"], dados["cenas"]):
+        if [f["texto"] for f in velha["frases"]] != frases_de(nova["texto"]):
+            sys.exit(f"A fala da cena '{nova['id']}' mudou: narre de novo, sem --sem-voz.")
+        velha["notas"] = nova["notas"]
+        velha["apartes"] = tempos_dos_apartes(nova["apartes"], velha["frases"], velha["inicio"], velha["inicio"] + velha["duracao"])
+    dados["titulo"] = meta.get("titulo", slug)
+    dados["subtitulo"] = meta.get("subtitulo", "")
+    dados["fontes"] = meta.get("fontes", []) or []
+    dados["volume_musica"] = float(meta.get("volume_musica", dados.get("volume_musica", 0.12)))
+    arq.write_text(json.dumps(dados, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"OK: apartes, notas e fontes atualizados em {arq.relative_to(RAIZ)} (voz mantida).")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("roteiro", type=Path)
-    ap.add_argument("--voz", help="voz Kokoro (pm_alex, pm_santa, pf_dora)")
+    ap.add_argument("--motor", choices=["chatterbox", "qwen", "kokoro", "elevenlabs"], help="motor de voz (padrão: o do roteiro, ou chatterbox)")
+    ap.add_argument("--voz", help="chatterbox: padrao ou pasta em vozes/; qwen: pasta em vozes/; kokoro: pm_alex, pf_dora; elevenlabs: voice_id")
     ap.add_argument("--velocidade", type=float)
     ap.add_argument("--pausa", type=float, help="silêncio entre cenas, em segundos")
+    ap.add_argument("--rapido", action="store_true", help="qwen: modelo menor (0.6B), mais rápido e um pouco pior")
+    ap.add_argument("--sem-voz", action="store_true", help="só atualiza apartes, notas e fontes (a fala precisa ser a mesma)")
     args = ap.parse_args()
 
     roteiro = ler_roteiro(args.roteiro)
     meta = roteiro["meta"]
     slug = meta.get("slug") or args.roteiro.stem
-    voz = args.voz or meta.get("voz", "pm_alex")
+    if args.sem_voz:
+        atualizar_sem_voz(roteiro, slug)
+        return
+    motor_nome = args.motor or meta.get("motor", "chatterbox")
+    voz = args.voz or meta.get("voz") or {"chatterbox": "padrao", "qwen": "narrador", "kokoro": "pm_alex"}.get(motor_nome, "")
+    if motor_nome == "qwen" and voz.startswith(("pm_", "pf_")):
+        voz = "narrador"
+    if motor_nome == "chatterbox":
+        if voz.startswith(("pm_", "pf_")):
+            voz = "padrao"
+        no_ambiente_do_chatterbox()
     velocidade = args.velocidade or float(meta.get("velocidade", 1.0))
     pausa = args.pausa if args.pausa is not None else float(meta.get("pausa", 0.6))
     pausa_frase = float(meta.get("pausa_frase", 0.25))
-    if voz not in VOZES_PT:
-        print(f"Aviso: '{voz}' não é uma das vozes pt-BR conhecidas {sorted(VOZES_PT)}.")
 
     corrigir_espeak_caminho_com_acento()
-    from kokoro import KPipeline  # import tardio: o --help funciona sem o modelo
+    from motores_voz import criar_motor  # import tardio: o --help funciona sem os modelos
 
-    pipeline = KPipeline(lang_code="p", repo_id="hexgrad/Kokoro-82M")
+    motor = criar_motor(motor_nome, voz, velocidade, rapido=args.rapido)
+    print(f"Motor: {motor_nome} · voz: {voz} · velocidade {velocidade}")
 
     def sintetizar(frase: str) -> np.ndarray:
-        pedacos = [
-            np.asarray(audio, dtype=np.float32)
-            for _, _, audio in pipeline(para_fala(frase), voice=voz, speed=velocidade, split_pattern=None)
-            if audio is not None
-        ]
-        return np.concatenate(pedacos) if pedacos else np.zeros(0, dtype=np.float32)
+        audio = motor.sintetizar(para_fala(frase))
+        # apara silêncio nas pontas: o ritmo fica por conta das pausas do roteiro
+        nivel = np.abs(audio)
+        ativo = np.where(nivel > 0.01)[0]
+        if len(ativo):
+            audio = audio[max(0, ativo[0] - int(0.03 * TAXA)) : ativo[-1] + int(0.08 * TAXA)]
+        return audio
 
     faixa: list[np.ndarray] = []
     t = 0.0
@@ -178,14 +245,7 @@ def main() -> None:
         if i < len(roteiro["cenas"]) - 1:
             faixa.append(np.zeros(int(pausa * TAXA), dtype=np.float32))
             t += pausa
-        # Tempo de cada aparte: início da frase indicada, ou o meio da cena.
-        apartes_saida = []
-        for a in cena["apartes"]:
-            if a["frase"] and 1 <= a["frase"] <= len(frases_saida):
-                inicio_ap = frases_saida[a["frase"] - 1]["inicio"]
-            else:
-                inicio_ap = inicio + (t - inicio) * 0.45
-            apartes_saida.append({"texto": a["texto"], "inicio": round(inicio_ap, 3)})
+        apartes_saida = tempos_dos_apartes(cena["apartes"], frases_saida, inicio, t)
         cenas_saida.append(
             {
                 "id": cena["id"],
@@ -207,11 +267,14 @@ def main() -> None:
     destino.mkdir(parents=True, exist_ok=True)
     sf.write(destino / "narracao.wav", np.concatenate(faixa), TAXA, subtype="PCM_16")
 
+    anterior = destino / "cenas.json"
+    trilha = json.loads(anterior.read_text(encoding="utf-8")).get("trilha") if anterior.exists() else None
     musica = next((f"videos/{slug}/{p.name}" for p in sorted(destino.glob("musica.*"))), None)
     dados = {
         "slug": slug,
         "titulo": meta.get("titulo", slug),
         "subtitulo": meta.get("subtitulo", ""),
+        "motor": motor_nome,
         "voz": voz,
         "velocidade": velocidade,
         "duracao": round(t, 3),
@@ -221,10 +284,14 @@ def main() -> None:
         "fontes": meta.get("fontes", []) or [],
         "cenas": cenas_saida,
     }
+    if trilha:
+        dados["trilha"] = trilha
     (destino / "cenas.json").write_text(json.dumps(dados, ensure_ascii=False, indent=2), encoding="utf-8")
+    if trilha:  # a duração mudou: recompõe a trilha com os mesmos parâmetros
+        subprocess.run([sys.executable, str(RAIZ / "ferramentas" / "trilha.py"), slug], check=False)
     print(f"\nOK: {t:.1f}s de vídeo → {destino.relative_to(RAIZ)}/narracao.wav + cenas.json")
     if not musica:
-        print("(sem trilha: coloque public/videos/%s/musica.mp3 e rode de novo para incluí-la)" % slug)
+        print(f"(sem trilha: rode  npm run trilha -- {slug}  ou coloque public/videos/{slug}/musica.mp3)")
 
 
 if __name__ == "__main__":

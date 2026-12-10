@@ -3,6 +3,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import type { Cena } from "../tipos";
+import { Som } from "./efeitos";
 import { cores, fontes, useLayout } from "./tema";
 
 const DURACAO = 3.4; // segundos na tela
@@ -11,7 +12,10 @@ export const Apartes: React.FC<{ cena: Cena }> = ({ cena }) => {
   return (
     <>
       {cena.apartes.map((a, i) => (
-        <UmAparte key={i} texto={a.texto} inicio={a.inicio - cena.inicio} indice={i} />
+        <React.Fragment key={i}>
+          <UmAparte texto={a.texto} inicio={a.inicio - cena.inicio} indice={i} />
+          <Som nome="pop" em={a.inicio - cena.inicio} volume={0.4} />
+        </React.Fragment>
       ))}
     </>
   );
@@ -40,7 +44,7 @@ const UmAparte: React.FC<{ texto: string; inicio: number; indice: number }> = ({
           maxWidth: (vertical ? 860 : 620) * u,
           transform: `scale(${pop}) rotate(${giro}deg)`,
           opacity: saida,
-          background: cores.ouro,
+          background: cores.destaque,
           color: "#1a1424",
           fontFamily: fontes.texto,
           fontWeight: 600,

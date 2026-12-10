@@ -1,47 +1,46 @@
 # Estúdio: linha de produção de vídeos
 
-Roteiro em Markdown → narração com **Kokoro TTS** (pt-BR, local e grátis) → animação em **Remotion** (React → MP4) → vídeo em **16:9** (YouTube) e **9:16** (Shorts, TikTok, Reels), com legendas queimadas e cartela de fontes.
+Roteiro em Markdown → narração com **Chatterbox** (voz do canal, local e grátis, conferida pelo Whisper) → trilha própria composta por código → animação em **Remotion** (React → MP4) → vídeo em **16:9** (YouTube) e **9:16** (Shorts, TikTok, Reels), com legenda palavra por palavra, efeitos sonoros, cartela de fontes e volume no padrão das plataformas.
 
-O estilo do canal está em [`GUIA-DE-ESTILO.md`](GUIA-DE-ESTILO.md): base no Ampulheta (documentário, humanos em vetor plano, narração que segura), com técnicas de outros sete canais.
+O estilo do canal está em [`GUIA-DE-ESTILO.md`](GUIA-DE-ESTILO.md): base no Ampulheta (documentário, humanos em vetor plano, narração que segura), humor "calvosférico" moderado e visual de impacto.
 
-O piloto já está pronto: `roteiros/aristarco-lua-piloto.md` (83 s, "Como um grego mediu a Lua usando só uma sombra").
+Piloto pronto: `roteiros/aristarco-lua-piloto.md` ("Como um grego mediu a Lua usando só uma sombra").
 
 ```
-roteiro.md ──npm run narrar──▶ narracao.wav + cenas.json ──npm run render──▶ out/<slug>-16x9.mp4
-                                                                           └▶ out/<slug>-9x16.mp4
+roteiro.md ─narrar─▶ narracao.wav + cenas.json ─trilha─▶ musica.wav ─conferir─▶ folha de contato ─render─▶ out/<slug>-16x9.mp4
+                                                                                                        └▶ out/<slug>-9x16.mp4
 ```
 
 ## Instalação (uma vez)
 
-**Atalho:** na pasta `estudio/`, rode `instalar.ps1` (Windows) ou `instalar.sh` (macOS/Linux). Eles instalam Node.js 22 e Python 3.12 se faltarem, criam o `.venv`, baixam o Kokoro e fazem um teste de narração. Passo a passo manual abaixo.
+Na pasta `estudio/`, rode `instalar.ps1` (Windows: botão direito > "Executar com o PowerShell") ou `bash instalar.sh` (macOS/Linux). Ele instala o que faltar (Node.js 22, uv e Python 3.12) e cria dois ambientes Python:
 
-Precisa de **Node.js 20+**, **Python 3.10 a 3.12** (no 3.13 a dependência `spacy` do Kokoro não instala) e, de preferência, **Claude Code**. O FFmpeg não é necessário: o Remotion traz o seu.
+| Ambiente | Para quê | Pacotes |
+|---|---|---|
+| `.venv` | Kokoro (rascunho), trilha, efeitos, folha de contato | `requirements.txt` |
+| `.venv-chatterbox` | voz do canal (Chatterbox) e conferente (Whisper) | `requirements-chatterbox.txt` |
 
-```bash
-cd estudio
-npm install
+São dois porque o Chatterbox fixa versões de `torch` e `numpy` que brigam com o Kokoro. O `narrar` escolhe sozinho o ambiente certo pelo `motor:` do roteiro. Python 3.10 a 3.12 (no 3.13 o `spacy` não instala). O FFmpeg não é necessário: o Remotion traz o seu.
 
-# Kokoro num ambiente Python próprio (pasta .venv, fora do git)
-python3.12 -m venv .venv            # Windows: py -3.12 -m venv .venv
-.venv/bin/pip install -r requirements.txt     # Windows: .venv\Scripts\pip install -r requirements.txt
-```
+Na primeira narração com o Chatterbox são baixados ~3,5 GB de modelos (Chatterbox Multilingual ~3 GB, Whisper small ~0,5 GB), que ficam em cache. Sem placa de vídeo NVIDIA, roda na CPU: conte uns 4 a 6 minutos de máquina por minuto de narração.
 
-No Linux sem placa de vídeo, acrescente `--extra-index-url https://download.pytorch.org/whl/cpu` ao `pip install` para baixar o PyTorch leve (sem CUDA). No Windows e no macOS o padrão já serve.
-
-Na primeira narração o modelo Kokoro-82M (~330 MB, licença Apache 2.0) é baixado do Hugging Face e fica em cache.
+Opcional: motor Qwen3-TTS com `uv pip install --python .venv -r requirements-qwen.txt`.
 
 ## Uso no dia a dia
 
 ```bash
-npm run narrar -- roteiros/<slug>.md     # gera public/videos/<slug>/narracao.wav e cenas.json
-npm run dev                              # Remotion Studio no navegador: pré-visualizar e ajustar
-npm run render -- <slug>                 # renderiza 16:9 e 9:16 em out/
-npm run render -- <slug> 9x16            # só o vertical
+npm run narrar -- roteiros/<slug>.md          # voz: public/videos/<slug>/narracao.wav + cenas.json
+npm run narrar -- roteiros/<slug>.md --sem-voz  # só apartes, notas e fontes (sem gravar de novo)
+npm run trilha -- <slug>                      # música própria na duração exata (--estilo curioso|misterio)
+npm run dev                                   # Remotion Studio: pré-visualizar e ajustar
+npm run conferir -- <slug>                    # folhas de contato em out/qc/ (dois formatos)
+npm run render -- <slug>                      # 16:9 e 9:16 em out/, volume em -14 LUFS
+npm run render -- <slug> 9x16                 # só o vertical
 ```
 
-Opções da narração: `--voz pm_alex|pm_santa|pf_dora`, `--velocidade 0.9`, `--pausa 0.8` (ou no cabeçalho do roteiro).
+Opções da narração (ou no cabeçalho do roteiro): `--motor chatterbox|kokoro|qwen|elevenlabs`, `--voz`, `--velocidade 0.95`, `--pausa 0.4`. Cada frase do Chatterbox é ouvida pelo Whisper e refeita (até 4 vezes) se faltar ou sobrar palavra; o que restar aparece como `ATENÇÃO` no terminal.
 
-Trilha: coloque `public/videos/<slug>/musica.mp3` e rode a narração de novo. O volume fica em `volume_musica` no roteiro (padrão 0,12).
+`npm run sons` copia os 16 efeitos sonoros do kit CC0 para `public/sons/` (o instalador já faz).
 
 ## Com o Claude Code (os "agentes")
 
@@ -63,30 +62,39 @@ Observação: `.claude/skills` é um link simbólico para `.agents/skills` (padr
 
 ```
 estudio/
-├── roteiros/            um .md por vídeo (formato em roteiros/MODELO.md)
+├── roteiros/              um .md por vídeo (formato em roteiros/MODELO.md)
 ├── ferramentas/
-│   ├── narrar.py        roteiro → Kokoro → narracao.wav + cenas.json
-│   └── renderizar.mjs   render dos dois formatos
+│   ├── narrar.py          roteiro → voz → narracao.wav + cenas.json
+│   ├── motores_voz.py     Chatterbox (+ conferente Whisper), Kokoro, Qwen3-TTS, ElevenLabs
+│   ├── trilha.py          compõe a música do vídeo
+│   ├── sons.py            separa os efeitos sonoros do kit CC0
+│   ├── conferir.mjs       folha de contato antes do render
+│   └── renderizar.mjs     render dos dois formatos + volume -14 LUFS
+├── vozes/                 vozes extras (a do canal vem no modelo); veja vozes/LEIA-ME.md
 ├── public/
-│   ├── fontes/          EB Garamond e Inter (OFL), locais: render sem internet
-│   └── videos/<slug>/   narração, cenas.json e trilha de cada vídeo
+│   ├── fontes/            EB Garamond e Inter (OFL), locais: render sem internet
+│   ├── sons/              efeitos sonoros (CC0) e CREDITOS.txt
+│   └── videos/<slug>/     narração, cenas.json e trilha de cada vídeo
 ├── src/
-│   ├── marca/           identidade do canal: personagens (elenco), cenários, apartes, legendas, fontes
-│   ├── videos/<slug>/   cenas animadas próprias de cada vídeo
-│   ├── videos/index.ts  registro dos vídeos
-│   ├── Video.tsx        composição genérica (lê o cenas.json)
-│   └── Root.tsx         gera <slug>-16x9 e <slug>-9x16 para cada vídeo
-└── out/                 vídeos renderizados (fora do git)
+│   ├── marca/             identidade do canal: elenco, cenários, efeitos de impacto, apartes, legendas
+│   ├── videos/<slug>/     cenas animadas próprias de cada vídeo
+│   ├── videos/index.ts    registro dos vídeos
+│   ├── Video.tsx          composição genérica: câmera viva, transições, trilha com ducking, legenda
+│   └── Root.tsx           gera <slug>-16x9 e <slug>-9x16 para cada vídeo
+└── out/                   vídeos e folhas de contato (fora do git)
 ```
 
 ## Como o tempo funciona
 
-Ninguém digita tempo à mão. O `narrar.py` sintetiza frase por frase, mede cada áudio e grava no `cenas.json` quando cada cena e cada frase começam. O Remotion usa esse arquivo para a duração do vídeo, para a troca de cenas, para as legendas e para disparar animações na palavra certa. Mudou o texto? Rode a narração de novo e tudo se realinha.
+Ninguém digita tempo à mão. O `narrar.py` sintetiza frase por frase, apara o silêncio das pontas, mede cada áudio e grava no `cenas.json` quando cada cena e cada frase começam. O Remotion usa esse arquivo para a duração do vídeo, a troca de cenas, as legendas e para disparar animações na palavra certa (`quando(cena, i, "trecho")`). Mudou o texto? Rode a narração de novo e tudo se realinha.
 
-Limite conhecido: o Kokoro não informa o tempo de cada palavra em português, então a legenda é dividida em blocos curtos com tempo proporcional ao número de letras. Fica bom para leitura; não é karaokê palavra a palavra. Se for preciso, dá para alinhar com Whisper depois (skill oficial `remotion-captions`).
+A legenda acende palavra por palavra com tempo estimado pelo tamanho de cada palavra dentro da frase (erro típico de 0,1–0,2 s): bom para leitura, não é alinhamento fonético.
 
 ## Licenças
 
 - Remotion: grátis para pessoa física e empresas de até 3 funcionários ([termos](https://www.remotion.dev/docs/license)).
-- Kokoro-82M: Apache 2.0.
+- Chatterbox (Resemble AI): MIT. Cada áudio leva a marca d'água inaudível Perth da Resemble.
+- Whisper / faster-whisper: MIT. Kokoro-82M e Qwen3-TTS: Apache 2.0.
+- Efeitos sonoros: SFX Kit by Wyzowl, CC0 1.0 (domínio público), via `@fastmotion/sfx`.
+- Trilha: composta pelo `trilha.py`, do canal.
 - Fontes EB Garamond e Inter: SIL Open Font License 1.1 (arquivos em `public/fontes/`).

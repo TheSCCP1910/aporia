@@ -55,7 +55,8 @@ export const useEntrada = (atrasoFrames = 0) => {
 };
 
 // Desvanece no fim da cena para emendar com a próxima.
-export const useSaida = (duracaoSegundos: number, fadeSegundos = 0.4) => {
+// Com as transições do Video.tsx, a saída é quase um corte: o fade é curtíssimo.
+export const useSaida = (duracaoSegundos: number, fadeSegundos = 0.05) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const fim = duracaoSegundos * fps;

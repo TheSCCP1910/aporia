@@ -19,15 +19,19 @@ Saída: um arquivo `roteiros/<slug>.md` no formato de `roteiros/MODELO.md`. Leia
 ## Tom do canal (resumo do guia de estilo)
 
 - Documentário bem pesquisado, narrado com firmeza e curiosidade. Humor seco: **o fato é a piada**.
+- Humor "calvosférico": ácido, humor negro sutil e moderado, bordão "Então, meu nobre" (no máximo duas vezes por vídeo), anacronismo cômico com moderação (Wi-Fi, GPS). Nunca com tragédia, vítimas ou grupos.
+- Escreva para ser falado e sem cara de texto de IA: veja a lista de proibidos no guia ("Neste vídeo vamos ver", "Vale lembrar", "Fascinante, não é?" etc.).
+- Poucas contas na voz: a voz diz o resultado em linguagem comum; a fração ou o intervalo exato vai num aparte.
 - Didático: concreto antes do abstrato; todo número traduzido em linguagem comum; separar "supôs", "observou", "concluiu" e "sabemos hoje".
 - Apartes (linhas `!`) para a piada ou o comentário na tela, no máximo um a cada 15–20 s. Eles também precisam ser verdadeiros.
 - Uma virada a cada 20–30 s: número surpreendente, pergunta, piada ou mudança de cena.
 
 ## Forma
 
-- Gancho nos primeiros 15 s: uma pergunta ou um paradoxo concreto, sem "neste vídeo vamos ver".
+- **A primeira frase já é o gancho:** a promessa ou o paradoxo em até ~10 palavras ("Um grego mediu a Lua usando só uma sombra."). Ela vai virar texto gigante na tela.
+- **Fecho com CTA do canal:** pedir para comentar uma palavra do vídeo e compartilhar, com o motivo (parte dois), e despedida "Até a próxima, meu nobre." Só prometa parte dois se ela existe e tem fonte.
 - Frases curtas e faladas (até ~25 palavras). Uma ideia por cena.
-- ~150 palavras por minuto de narração com a voz `pm_alex` a 1.0.
+- ~150 palavras por minuto de narração (a voz do canal, Chatterbox, fica entre 140 e 170).
 - Para cada cena, escreva a nota `>` dizendo o que a animação deve mostrar. Isso guia a skill `animar-video`.
 - Diga nas notas `>` o que o personagem faz (pose e expressão): ele atua a cada virada do texto.
 - Escolha o componente: `Titulo` na abertura, `Fontes` no fim, um nome novo em PascalCase para cada cena que merece animação própria, ou nada (vira `Cartela`).
@@ -37,5 +41,5 @@ Saída: um arquivo `roteiros/<slug>.md` no formato de `roteiros/MODELO.md`. Leia
 
 - [ ] Cada número e data do texto tem fonte no cabeçalho.
 - [ ] Nenhum nome de pessoa, obra ou lugar com grafia duvidosa (confira a forma portuguesa usual).
-- [ ] Rode `python ferramentas/narrar.py roteiros/<slug>.md` e confira a duração total impressa.
+- [ ] Rode `npm run narrar -- roteiros/<slug>.md`, confira a duração total impressa e ouça as frases marcadas com `ATENÇÃO`.
 - [ ] Liste para o Pedro, em 3–5 linhas, o que é **fato** (com fonte) e o que é **interpretação**.

@@ -17,7 +17,10 @@
     "remotion": "4.0.549"
   },
   "devDependencies": {
+    "@fastmotion/sfx": "^0.6.0",
+    "@remotion/bundler": "4.0.549",
     "@remotion/eslint-config-flat": "4.0.549",
+    "@remotion/renderer": "4.0.549",
     "@types/react": "19.3.0",
     "@types/web": "0.0.166",
     "eslint": "10.15.0",
@@ -30,7 +33,10 @@
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc",
     "narrar": "node ferramentas/python.mjs ferramentas/narrar.py",
+    "trilha": "node ferramentas/python.mjs ferramentas/trilha.py",
+    "sons": "node ferramentas/python.mjs ferramentas/sons.py",
     "render": "node ferramentas/renderizar.mjs",
+    "conferir": "node ferramentas/conferir.mjs",
     "still": "remotion still"
   },
   "allowScripts": {

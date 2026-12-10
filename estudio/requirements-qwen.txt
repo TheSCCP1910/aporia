@@ -1,0 +1,4 @@
+# Opcional: motor Qwen3-TTS (voz desenhada por texto). Instala no .venv principal:
+#   uv pip install --python .venv -r requirements-qwen.txt
+qwen-tts
+librosa

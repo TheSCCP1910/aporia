@@ -49,16 +49,29 @@ if (-not (Test-Path ".venv\Scripts\python.exe")) {
 Info "Instalando Kokoro e dependencias (pode levar alguns minutos)..."
 $env:VIRTUAL_ENV = "$PWD\.venv"
 uv pip install -r requirements.txt
-Ok "Python + Kokoro"
+Ok "Python + Kokoro (rascunho)"
 
-# 4. Dependências do Remotion
+# 4. Voz do canal: Chatterbox + conferente Whisper, num ambiente proprio
+if (-not (Test-Path ".venv-chatterbox\Scripts\python.exe")) {
+  Info "Criando .venv-chatterbox com Python 3.12..."
+  uv venv -p 3.12 .venv-chatterbox
+}
+Info "Instalando Chatterbox (pode levar alguns minutos)..."
+$env:VIRTUAL_ENV = "$PWD\.venv-chatterbox"
+uv pip install -r requirements-chatterbox.txt
+$env:VIRTUAL_ENV = "$PWD\.venv"
+Ok "Chatterbox instalado"
+
+# 5. Dependencias do Remotion e banco de efeitos sonoros (CC0)
 Info "npm install..."
 npm install --loglevel=error
-Ok "Remotion instalado"
+npm run -s sons
+Ok "Remotion e efeitos sonoros instalados"
 
-# 5. Teste: narra o piloto e renderiza um quadro
-Info "Teste: narracao do piloto (na 1a vez baixa o modelo, ~330 MB)..."
-npm run -s narrar -- roteiros/aristarco-lua-piloto.md
+# 6. Teste rapido: trilha e um quadro do piloto (a narracao ja vem pronta no repositorio)
+Info "Teste: trilha e um quadro do piloto..."
+npm run -s trilha -- aristarco-lua-piloto
 npx remotion still aristarco-lua-piloto-16x9 out/teste.png --frame=200 --log=error
 Ok "Tudo pronto. Veja out\teste.png. Proximo passo: npm run dev  ou  npm run render -- aristarco-lua-piloto"
+Info "A 1a narracao com o Chatterbox baixa ~3,5 GB de modelos (voz + conferente). Depois fica tudo local."
 Read-Host "Pressione Enter para fechar"

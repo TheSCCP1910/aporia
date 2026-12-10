@@ -23,6 +23,8 @@ export const cores = {
   terra: "#3f7fbf",
   sol: "#ffcf5a",
   textoSuave: "rgba(236, 220, 180, 0.7)",
+  destaque: "#ffd23f", // amarelo marca-texto: a palavra-chave
+  caneta: "#e8343a", // vermelho de caneta: círculo, carimbo, alerta
 };
 
 export const fontes = {

@@ -40,15 +40,26 @@ info "Instalando Kokoro e dependências (pode levar alguns minutos)…"
 extra=()
 [ "$(uname)" = "Linux" ] && extra=(--extra-index-url https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match)
 VIRTUAL_ENV="$PWD/.venv" uv pip install "${extra[@]}" -r requirements.txt
-ok "Python $(.venv/bin/python -V | cut -d' ' -f2) + Kokoro"
+ok "Python $(.venv/bin/python -V | cut -d' ' -f2) + Kokoro (rascunho)"
 
-# 4. Dependências do Remotion
+# 4. Voz do canal: Chatterbox + conferente Whisper, num ambiente próprio
+if [ ! -x .venv-chatterbox/bin/python ]; then
+  info "Criando .venv-chatterbox com Python 3.12…"
+  uv venv -p 3.12 .venv-chatterbox
+fi
+info "Instalando Chatterbox (pode levar alguns minutos)…"
+VIRTUAL_ENV="$PWD/.venv-chatterbox" uv pip install "${extra[@]}" -r requirements-chatterbox.txt
+ok "Chatterbox instalado"
+
+# 5. Dependências do Remotion e banco de efeitos sonoros (CC0)
 info "npm install…"
 npm install --loglevel=error
-ok "Remotion instalado"
+npm run -s sons
+ok "Remotion e efeitos sonoros instalados"
 
-# 5. Teste: narra o piloto e renderiza um quadro
-info "Teste: narração do piloto (na 1ª vez baixa o modelo, ~330 MB)…"
-npm run -s narrar -- roteiros/aristarco-lua-piloto.md
+# 6. Teste rápido: trilha e um quadro do piloto (a narração já vem pronta no repositório)
+info "Teste: trilha e um quadro do piloto…"
+npm run -s trilha -- aristarco-lua-piloto
 npx remotion still aristarco-lua-piloto-16x9 out/teste.png --frame=200 --log=error
 ok "Tudo pronto. Veja out/teste.png. Próximo passo: npm run dev (pré-visualizar) ou npm run render -- aristarco-lua-piloto"
+info "A 1ª narração com o Chatterbox baixa ~3,5 GB de modelos (voz + conferente). Depois fica tudo local."

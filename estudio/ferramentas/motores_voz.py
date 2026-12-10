@@ -1,0 +1,299 @@
+"""Motores de voz do estúdio. Todos devolvem áudio mono float32 numa taxa fixa (TAXA).
+
+- chatterbox  Chatterbox Multilingual (Resemble AI, licença MIT), local. Voz do canal
+              (escolha do Pedro, 10/12/2026). Roda num ambiente Python próprio
+              (.venv-chatterbox), porque fixa versões de torch e numpy diferentes.
+              Cada áudio leva a marca d'água inaudível Perth da Resemble.
+- qwen        Qwen3-TTS (Apache 2.0), local. A voz é "desenhada" uma vez a partir de
+              uma descrição em texto e depois clonada em todas as frases.
+- kokoro      Kokoro-82M (Apache 2.0), local e rápido. Bom para rascunho.
+- elevenlabs  ElevenLabs (pago, a melhor voz pronta). Precisa de ELEVENLABS_API_KEY.
+              Para monetizar, o plano gratuito não serve: o Starter já dá direito comercial.
+"""
+from __future__ import annotations
+
+import json
+import os
+import urllib.request
+from pathlib import Path
+
+import numpy as np
+
+RAIZ = Path(__file__).resolve().parent.parent
+TAXA = 24_000
+
+
+def _reamostrar(audio: np.ndarray, de: int) -> np.ndarray:
+    if de == TAXA:
+        return audio.astype(np.float32)
+    from scipy.signal import resample_poly
+
+    return resample_poly(audio, TAXA, de).astype(np.float32)
+
+
+class Kokoro:
+    nome = "kokoro"
+
+    def __init__(self, voz: str, velocidade: float):
+        from kokoro import KPipeline
+
+        self.voz = voz if voz.startswith(("pm_", "pf_")) else "pm_alex"
+        self.velocidade = velocidade
+        self.pipeline = KPipeline(lang_code="p", repo_id="hexgrad/Kokoro-82M")
+
+    def sintetizar(self, texto: str) -> np.ndarray:
+        pedacos = [
+            np.asarray(a, dtype=np.float32)
+            for _, _, a in self.pipeline(texto, voice=self.voz, speed=self.velocidade, split_pattern=None)
+            if a is not None
+        ]
+        return np.concatenate(pedacos) if pedacos else np.zeros(0, dtype=np.float32)
+
+
+class Qwen:
+    """Voz desenhada + clonada. A pasta vozes/<voz>/ guarda:
+    instrucao.txt (descrição da voz), ref.txt (texto de referência) e ref.wav (gerado uma vez)."""
+
+    nome = "qwen"
+
+    def __init__(self, voz: str, velocidade: float, rapido: bool = False):
+        import torch
+        from qwen_tts import Qwen3TTSModel
+
+        self.torch = torch
+        self.pasta = RAIZ / "vozes" / voz
+        if not (self.pasta / "instrucao.txt").exists():
+            raise SystemExit(f"Voz '{voz}' não existe: crie vozes/{voz}/instrucao.txt e ref.txt (veja vozes/narrador/).")
+        gpu = torch.cuda.is_available()
+        self.kw = {"device_map": "cuda:0" if gpu else "cpu", "dtype": torch.bfloat16 if gpu else torch.float32}
+        self.velocidade = velocidade
+        ref_wav = self.pasta / "ref.wav"
+        ref_txt = (self.pasta / "ref.txt").read_text(encoding="utf-8").strip()
+        if not ref_wav.exists():
+            self._desenhar(ref_txt, ref_wav)
+        base = "Qwen/Qwen3-TTS-12Hz-0.6B-Base" if rapido else "Qwen/Qwen3-TTS-12Hz-1.7B-Base"
+        print(f"Carregando {base} ({'GPU' if gpu else 'CPU'})…")
+        self.modelo = Qwen3TTSModel.from_pretrained(base, **self.kw)
+        self.prompt = self.modelo.create_voice_clone_prompt(ref_audio=str(ref_wav), ref_text=ref_txt)
+
+    def _desenhar(self, ref_txt: str, destino: Path) -> None:
+        import soundfile as sf
+        from qwen_tts import Qwen3TTSModel
+
+        instrucao = (self.pasta / "instrucao.txt").read_text(encoding="utf-8").strip()
+        semente = int((self.pasta / "semente.txt").read_text().strip()) if (self.pasta / "semente.txt").exists() else 11
+        print("Desenhando a voz do narrador (só na primeira vez)…")
+        self.torch.manual_seed(semente)
+        m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign", **self.kw)
+        w, sr = m.generate_voice_design(text=ref_txt, language="Portuguese", instruct=instrucao)
+        sf.write(destino, w[0], sr)
+        del m
+
+    def sintetizar(self, texto: str) -> np.ndarray:
+        w, sr = self.modelo.generate_voice_clone(text=texto, language="Portuguese", voice_clone_prompt=self.prompt)
+        audio = _reamostrar(np.asarray(w[0], dtype=np.float32), sr)
+        if abs(self.velocidade - 1.0) > 0.01:
+            # muda o andamento sem mudar o tom (phase vocoder do librosa)
+            import librosa
+
+            audio = librosa.effects.time_stretch(audio, rate=self.velocidade).astype(np.float32)
+        return audio
+
+
+class Ouvinte:
+    """Confere cada frase gerada com o Whisper (faster-whisper, local): o Chatterbox às vezes
+    corta o fim da frase ou inventa um pedaço. Se faltar palavra, gera de novo com outra semente."""
+
+    def __init__(self):
+        try:
+            from faster_whisper import WhisperModel
+        except ImportError:
+            print("Aviso: faster-whisper não instalado; a narração não será conferida.")
+            self.modelo = None
+            return
+        print("Carregando o conferente (Whisper small)…")
+        self.modelo = WhisperModel("small", device="cpu", compute_type="int8")
+
+    @staticmethod
+    def _palavras(texto: str) -> list[str]:
+        import re
+        import unicodedata
+
+        t = unicodedata.normalize("NFKD", texto.lower())
+        t = "".join(c for c in t if not unicodedata.combining(c))
+        return re.findall(r"[a-z0-9]+", t)
+
+    def erros(self, audio: np.ndarray, esperado: str) -> tuple[int, str, np.ndarray]:
+        """Compara o que o Whisper ouviu com o texto. Devolve (erros, transcrição, áudio).
+        Erro = palavra faltando, trocada ou sobrando. Se a frase saiu certa e depois o modelo
+        "inventou" um pedaço, o áudio volta aparado no fim da última palavra certa."""
+        if self.modelo is None:
+            return 0, "", audio
+        from difflib import SequenceMatcher
+
+        som = _reamostrar_para(audio, TAXA, 16_000)
+        partes, _ = self.modelo.transcribe(som, language="pt", beam_size=5, vad_filter=False, word_timestamps=True)
+        import re
+
+        brutas: list[list] = []  # [texto, fim]; o Whisper parte "3,7" em "3" + ",7": junta de volta
+        for p in partes:
+            for w in p.words or []:
+                t = w.word.strip()
+                if brutas and re.match(r"^[.,]\d", t) and re.search(r"\d$", brutas[-1][0]):
+                    brutas[-1] = [brutas[-1][0] + t, w.end]
+                else:
+                    brutas.append([t, w.end])
+        ouvidas = []  # (palavra normalizada, fim em segundos)
+        for t, fim in brutas:
+            for n in self._palavras(_numeros_por_extenso(t)):
+                ouvidas.append((n, fim))
+        ouvido = " ".join(n for n, _ in ouvidas)
+        alvo = self._palavras(esperado)
+
+        def igual(x: str, y: str) -> bool:
+            return x == y or SequenceMatcher(None, x, y).ratio() >= 0.9
+
+        # alinha em ordem: cada palavra esperada procura a próxima ouvida parecida (janela curta)
+        pos, faltando, fim_ultima, ultimo_idx = 0, 0, None, -1
+        for w in alvo:
+            achou = next((k for k in range(pos, min(pos + 3, len(ouvidas))) if igual(w, ouvidas[k][0])), None)
+            if achou is None:
+                faltando += 1
+                continue
+            pos = achou + 1
+            fim_ultima, ultimo_idx = ouvidas[achou][1], achou
+        trocadas = max(0, (ultimo_idx + 1) - (len(alvo) - faltando))  # palavras estranhas no meio
+        sobra_fim = len(ouvidas) - (ultimo_idx + 1)
+        if sobra_fim and fim_ultima is not None and faltando == 0 and trocadas == 0:
+            corte = min(len(audio), int((fim_ultima + 0.12) * TAXA))
+            audio = audio[:corte]  # apara a "invenção" depois da última palavra certa
+            sobra_fim = 0
+        return faltando + trocadas + sobra_fim, ouvido, audio
+
+
+def _numeros_por_extenso(texto: str) -> str:
+    import re
+
+    from num2words import num2words
+
+    def troca(m):
+        n = m.group(0).replace(".", "").replace(",", ".")
+        try:
+            return num2words(float(n) if "." in n else int(n), lang="pt_BR")
+        except (ValueError, NotImplementedError):
+            return m.group(0)
+
+    return re.sub(r"\d[\d.]*(?:,\d+)?", troca, texto)
+
+
+def _reamostrar_para(audio: np.ndarray, de: int, para: int) -> np.ndarray:
+    from scipy.signal import resample_poly
+
+    return resample_poly(audio, para, de).astype(np.float32)
+
+
+class Chatterbox:
+    """Voz "padrao" = a voz embutida do modelo (a do canal). Outra voz = vozes/<voz>/ref.wav (clonagem)."""
+
+    nome = "chatterbox"
+    # Ajuste aprovado na amostra: mais expressivo que o padrão (0.5) e um pouco mais solto no ritmo.
+    EXPRESSAO = 0.6
+    CFG = 0.4
+
+    def __init__(self, voz: str, velocidade: float):
+        import torch
+
+        try:  # a marca d'água precisa do pkg_resources (setuptools < 81); sem ela, segue sem marca
+            import perth
+
+            if perth.PerthImplicitWatermarker is None:
+                print("Aviso: marca d'água Perth indisponível (instale setuptools<81 no .venv-chatterbox).")
+                perth.PerthImplicitWatermarker = perth.DummyWatermarker
+        except ImportError:
+            pass
+        from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+
+        self.torch = torch
+        dispositivo = "cuda" if torch.cuda.is_available() else "cpu"
+        print(f"Carregando Chatterbox Multilingual ({dispositivo.upper()})…")
+        self.modelo = ChatterboxMultilingualTTS.from_pretrained(device=dispositivo)
+        self.velocidade = velocidade
+        ref = RAIZ / "vozes" / voz / "ref.wav"
+        self.ref = str(ref) if voz not in ("", "padrao") and ref.exists() else None
+        if voz not in ("", "padrao") and not self.ref:
+            print(f"Aviso: vozes/{voz}/ref.wav não existe; usando a voz padrão do Chatterbox.")
+        self.semente = 7
+        self.ouvinte = Ouvinte()
+
+    TENTATIVAS = 4
+
+    def _gerar(self, texto: str, semente: int) -> np.ndarray:
+        self.torch.manual_seed(semente)  # mesma frase → mesmo áudio (refazer uma frase não muda as outras)
+        kw = {"language_id": "pt", "exaggeration": self.EXPRESSAO, "cfg_weight": self.CFG}
+        if self.ref:
+            kw["audio_prompt_path"] = self.ref
+        w = self.modelo.generate(texto, **kw)
+        return _reamostrar(w.squeeze(0).cpu().numpy().astype(np.float32), self.modelo.sr)
+
+    def sintetizar(self, texto: str) -> np.ndarray:
+        melhor = None
+        for n in range(self.TENTATIVAS):
+            bruto = self._gerar(texto, self.semente + n)
+            erros, ouvido, audio = self.ouvinte.erros(bruto, texto)
+            if melhor is None or (erros, len(audio)) < (melhor[0], len(melhor[1])):
+                melhor = (erros, audio, ouvido)
+            if erros == 0:
+                break
+            print(f"    refazendo ({erros} erro(s)); ouvi: {ouvido}")
+        erros, audio, ouvido = melhor
+        if erros:
+            print(f"    ATENÇÃO: ficou com {erros} erro(s) depois de {self.TENTATIVAS} tentativas. Ouça esta frase.")
+        if abs(self.velocidade - 1.0) > 0.01:
+            import librosa
+
+            audio = librosa.effects.time_stretch(audio, rate=self.velocidade).astype(np.float32)
+        return audio
+
+
+class ElevenLabs:
+    nome = "elevenlabs"
+
+    def __init__(self, voz: str, velocidade: float):
+        self.chave = os.environ.get("ELEVENLABS_API_KEY")
+        if not self.chave:
+            raise SystemExit("Defina ELEVENLABS_API_KEY (Configurações > API Keys no site da ElevenLabs).")
+        self.voz = voz  # voice_id da biblioteca da ElevenLabs
+        self.velocidade = velocidade
+        self.modelo = os.environ.get("ELEVENLABS_MODEL", "eleven_multilingual_v2")
+        self.anterior = ""
+
+    def sintetizar(self, texto: str) -> np.ndarray:
+        url = f"https://api.elevenlabs.io/v1/text-to-speech/{self.voz}?output_format=pcm_24000"
+        corpo = {
+            "text": texto,
+            "model_id": self.modelo,
+            "language_code": "pt",
+            "previous_text": self.anterior[-500:],  # mantém a entonação contínua entre frases
+            "voice_settings": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.35, "speed": self.velocidade},
+        }
+        req = urllib.request.Request(
+            url,
+            data=json.dumps(corpo).encode(),
+            headers={"xi-api-key": self.chave, "Content-Type": "application/json"},
+        )
+        with urllib.request.urlopen(req, timeout=120) as r:
+            pcm = np.frombuffer(r.read(), dtype=np.int16)
+        self.anterior += " " + texto
+        return (pcm.astype(np.float32) / 32768.0)
+
+
+def criar_motor(nome: str, voz: str, velocidade: float, rapido: bool = False):
+    if nome == "chatterbox":
+        return Chatterbox(voz, velocidade)
+    if nome == "kokoro":
+        return Kokoro(voz, velocidade)
+    if nome == "qwen":
+        return Qwen(voz, velocidade, rapido)
+    if nome == "elevenlabs":
+        return ElevenLabs(voz, velocidade)
+    raise SystemExit(f"Motor de voz desconhecido: {nome} (use chatterbox, qwen, kokoro ou elevenlabs)")

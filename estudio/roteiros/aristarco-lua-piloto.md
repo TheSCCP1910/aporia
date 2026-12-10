@@ -2,51 +2,53 @@
 slug: aristarco-lua-piloto
 titulo: Como um grego mediu a Lua usando só uma sombra
 subtitulo: Aristarco de Samos · século III a.C.
-voz: pm_alex
-velocidade: 1.05
-pausa: 0.45
-duracao_minima_cena: 5
+motor: chatterbox
+voz: padrao
+velocidade: 1.0
+pausa: 0.35
+pausa_frase: 0.2
+duracao_minima_cena: 2.5
 fontes:
   - "Aristarco de Samos, Sobre os tamanhos e distâncias do Sol e da Lua, hipótese 5 e proposição 17."
-  - "T. L. Heath, Aristarchus of Samos, the Ancient Copernicus. Oxford: Clarendon Press, 1913, pp. 353 e 409 (texto grego e tradução inglesa)."
-  - "Arquimedes, O Contador de Areia (Psammites), cap. 1: relato da hipótese heliocêntrica de Aristarco."
+  - "T. L. Heath, Aristarchus of Samos, the Ancient Copernicus. Oxford: Clarendon Press, 1913, pp. 353 e 409."
+  - "Arquimedes, O Contador de Areia (Psammites), cap. 1: a hipótese heliocêntrica de Aristarco."
+  - "Plutarco, Sobre a face que aparece no orbe da Lua, 6 (Moralia 923A): Cleantes e a acusação de impiedade."
   - "Diâmetros atuais: Terra 12.742 km, Lua 3.474,8 km (NASA, Moon Fact Sheet)."
 ---
 
-<!-- Piloto no estilo do canal (~70 s). A pesquisa completa do vídeo longo continua em outra frente. -->
+<!-- Piloto 2.0 (~1min40). Gancho em 1 frase, sem frações na narração (o número exato vai no aparte), humor ácido moderado, CTA "Lua". -->
 
 ## gancho | Gancho
-> Noite no mar Egeu, Lua enorme. Aristarco olha para cima, desconfiado.
-Há mais de dois mil anos, um grego resolveu medir a Lua. Sem telescópio, sem calculadora e sem sair do chão. A ferramenta dele? Uma sombra.
-! [2] Telescópio? Só em 1608. Faltavam quase dois mil anos.
+> Frase em letras gigantes batendo na tela, palavra por palavra. Lua enorme. Impacto grave no "sombra".
+Um grego mediu a Lua usando só uma sombra. Sem telescópio, sem calculadora e sem Wi-Fi.
+! [2] Telescópio? Só em 1608.
 
 ## apresentacao | Apresentacao
-> Aristarco acena; plaquinha com nome e datas.
-Este é Aristarco, nascido na ilha de Samos. Matemático, astrônomo e, pelo jeito, um homem com muito tempo livre à noite.
-! Datas aproximadas. Ninguém registrou o aniversário dele.
+> Aristarco acena; placa com nome e datas.
+Então, meu nobre, esse é Aristarco, de Samos. Astrônomo. Ou seja: um homem que passava a noite olhando para cima e chamava isso de trabalho.
+! [3] c. 310 – c. 230 a.C. Ninguém guardou a certidão.
 
 ## eclipse | Eclipse
-> Sol, Terra e o cone de sombra. A Lua entra na sombra; colchete "≈ 2 Luas".
-A pista veio dos eclipses. Num eclipse lunar, a Lua passa por dentro da sombra da Terra. Essa sombra é um cone: quanto mais longe, mais fina. Aristarco supôs que, na altura da Lua, ela tem a largura de duas Luas.
-! [4] Hipótese 5 do livro dele. Sim, ele numerava as hipóteses.
+> Sol, Terra e o cone de sombra; a Lua entra na sombra; caneta vermelha circula "duas Luas".
+A pista veio dos eclipses. Quando a Terra fica entre o Sol e a Lua, a sombra da Terra cai em cima da Lua. Aristarco olhou para essa sombra e fez uma suposição ousada: lá na altura da Lua, ela tem a largura de duas Luas.
+! [3] Hipótese 5 do livro dele. Sim, ele numerava as hipóteses.
 
-## geometria | Geometria
-> Aristarco no estúdio, pensando, com as frações na lousa.
-Aí entra a parte que assusta qualquer aluno: geometria. Juntando essa sombra com outras observações, ele concluiu que o diâmetro da Terra fica entre 108/43 e 60/19 do diâmetro da Lua.
-! [1] Calma. Ninguém vai fazer prova.
-
-## razao | Razao
-> Terra e Lua lado a lado; Aristarco aponta.
-Traduzindo para o português: a Terra seria de duas vezes e meia a pouco mais de três vezes mais larga que a Lua.
+## conclusao | Conclusao
+> Luas se enfileiram atravessando o diâmetro da Terra: 1, 2, 3. Número gigante com marca-texto.
+Juntando isso com outras observações e um pouco de geometria, ele chegou a uma conclusão enorme: a Terra é umas três vezes mais larga que a Lua.
 
 ## hoje | Hoje
-> Régua: intervalo de Aristarco contra o valor atual. Aristarco fica convencido.
-E hoje? Com medições modernas, a resposta é cerca de 3,7. Ele errou o número, mas acertou o principal: a Lua é bem menor que a Terra.
-! [2] Nota do professor: 8 de 10. Faltou o telescópio.
+> Contador sobe até 3,7. Aristarco fica convencido.
+E hoje, com sondas espaciais? O número é 3,7. Ou seja: o homem errou por pouco, usando uma sombra. Tem gente que erra mais usando GPS.
 
-## gancho-final | Final
-> Aristarco aponta para o Sol no centro; o estudante fica chocado.
-E essa nem foi a ideia mais ousada dele. Segundo Arquimedes, Aristarco também propôs que a Terra gira em torno do Sol. Mas essa história fica para o próximo vídeo.
+## heresia | Heresia
+> O Sol no centro, a Terra em órbita. Cleantes aponta, furioso; carimbo vermelho "IMPIEDADE?".
+E essa nem foi a ideia mais ousada dele. Segundo Arquimedes, Aristarco também propôs que a Terra gira em torno do Sol, uns dezoito séculos antes de Copérnico. A recepção foi calorosa: o filósofo Cleantes achava que ele devia ser processado por impiedade.
+! [3] Fonte: Plutarco. Sim, a treta é antiga.
+
+## chamada | Chamada
+> Balão de comentário com "Lua" sendo digitado; ícone de compartilhar; Aristarco acenando.
+Quer a parte dois, com a treta do Sol? Comenta Lua aqui embaixo e compartilha com aquele amigo que ainda duvida que a Terra é redonda. Até a próxima, meu nobre.
 
 ## fontes | Fontes
 > Cartela de fontes, sem narração.
