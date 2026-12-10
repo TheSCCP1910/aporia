@@ -24,11 +24,22 @@ Ok "Node $(node -v)"
 # 2. uv (gerenciador de Python): baixa o Python 3.12 sem mexer no Python do sistema
 if (-not (Get-Command uv -ErrorAction SilentlyContinue)) {
   Info "Instalando uv..."
-  powershell -ExecutionPolicy Bypass -c "irm https://astral.sh/uv/install.ps1 | iex"
+  # winget primeiro: no PowerShell 5.1 o "irm ... | iex" pode receber bytes e não instalar nada
+  winget install -e --id astral-sh.uv --accept-source-agreements --accept-package-agreements
   Recarregar-Path
+  if (-not (Get-Command uv -ErrorAction SilentlyContinue)) {
+    powershell -ExecutionPolicy Bypass -c "iex ([Text.Encoding]::UTF8.GetString((iwr https://astral.sh/uv/install.ps1 -UseBasicParsing).Content))"
+    Recarregar-Path
+  }
   $env:Path = "$env:USERPROFILE\.local\bin;$env:Path"
 }
 Ok "uv instalado"
+
+# O uv falha ao instalar o Python se a pasta do usuário tiver acento (ex.: "Bênças").
+# Nesse caso, guarda os Pythons do uv numa pasta só com ASCII.
+if (-not $env:UV_PYTHON_INSTALL_DIR -and $env:APPDATA -match '[^\x00-\x7F]') {
+  $env:UV_PYTHON_INSTALL_DIR = "$env:SystemDrive\uv\python"
+}
 
 # 3. Ambiente Python 3.12 com o Kokoro
 if (-not (Test-Path ".venv\Scripts\python.exe")) {

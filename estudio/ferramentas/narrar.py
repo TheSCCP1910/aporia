@@ -103,6 +103,27 @@ def para_fala(frase: str) -> str:
     return f
 
 
+def corrigir_espeak_caminho_com_acento() -> None:
+    """O espeak-ng (DLL) não abre pastas com acento (ex.: C:\\Users\\Fulano de Bênças).
+    Nesse caso copia os dados dele para uma pasta só com ASCII e aponta para lá."""
+    import os
+    import shutil
+
+    import espeakng_loader
+
+    origem = espeakng_loader.get_data_path()
+    if origem.isascii():
+        return
+    destino = os.environ.get("ESPEAK_DATA_ASCII") or (
+        os.path.join(os.environ.get("SystemDrive", "C:") + "\\", "uv", "espeak-ng-data")
+        if os.name == "nt"
+        else "/tmp/espeak-ng-data"
+    )
+    if not os.path.exists(os.path.join(destino, "phontab")):
+        shutil.copytree(origem, destino, dirs_exist_ok=True)
+    espeakng_loader.get_data_path = lambda: destino
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("roteiro", type=Path)
@@ -121,6 +142,7 @@ def main() -> None:
     if voz not in VOZES_PT:
         print(f"Aviso: '{voz}' não é uma das vozes pt-BR conhecidas {sorted(VOZES_PT)}.")
 
+    corrigir_espeak_caminho_com_acento()
     from kokoro import KPipeline  # import tardio: o --help funciona sem o modelo
 
     pipeline = KPipeline(lang_code="p", repo_id="hexgrad/Kokoro-82M")
