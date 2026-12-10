@@ -1,0 +1,112 @@
+{
+  "slug": "aristarco-lua-piloto",
+  "titulo": "Como um grego mediu a Lua usando só uma sombra",
+  "subtitulo": "Aristarco de Samos · século III a.C.",
+  "voz": "pm_alex",
+  "velocidade": 1.0,
+  "duracao": 45.2,
+  "audio": "videos/aristarco-lua-piloto/narracao.wav",
+  "musica": null,
+  "volume_musica": 0.12,
+  "fontes": [
+    "Aristarco de Samos, Sobre os tamanhos e distâncias do Sol e da Lua, hipótese 5 e proposição 17.",
+    "T. L. Heath, Aristarchus of Samos, the Ancient Copernicus. Oxford: Clarendon Press, 1913 (texto grego e tradução inglesa).",
+    "Diâmetros atuais: Terra 12.742 km, Lua 3.474,8 km (NASA, Moon Fact Sheet)."
+  ],
+  "cenas": [
+    {
+      "id": "gancho",
+      "componente": "Titulo",
+      "inicio": 0.0,
+      "duracao": 6.475,
+      "texto": "Há mais de dois mil anos, sem telescópio, um grego estimou o tamanho da Lua olhando para uma sombra.",
+      "notas": [
+        "Lua cheia sobre céu noturno; título entra devagar."
+      ],
+      "frases": [
+        {
+          "texto": "Há mais de dois mil anos, sem telescópio, um grego estimou o tamanho da Lua olhando para uma sombra.",
+          "inicio": 0.0,
+          "fim": 5.725
+        }
+      ]
+    },
+    {
+      "id": "eclipse",
+      "componente": "Eclipse",
+      "inicio": 6.475,
+      "duracao": 9.525,
+      "texto": "Num eclipse lunar, a Lua atravessa a sombra da Terra. Aristarco de Samos supôs que essa sombra, na altura da Lua, tem a largura de duas Luas.",
+      "notas": [
+        "Sol, Terra e o cone de sombra. A Lua atravessa a sombra; colchete mostra \"≈ 2 Luas\"."
+      ],
+      "frases": [
+        {
+          "texto": "Num eclipse lunar, a Lua atravessa a sombra da Terra.",
+          "inicio": 6.475,
+          "fim": 9.75
+        },
+        {
+          "texto": "Aristarco de Samos supôs que essa sombra, na altura da Lua, tem a largura de duas Luas.",
+          "inicio": 10.0,
+          "fim": 15.25
+        }
+      ]
+    },
+    {
+      "id": "razao",
+      "componente": "Razao",
+      "inicio": 16.0,
+      "duracao": 17.075,
+      "texto": "Combinando essa sombra com outras observações e muita geometria, ele concluiu que o diâmetro da Terra é mais de 108/43 e menos de 60/19 do diâmetro da Lua. Ou seja, entre duas vezes e meia e pouco mais de três vezes.",
+      "notas": [
+        "Terra e Lua lado a lado; as frações aparecem."
+      ],
+      "frases": [
+        {
+          "texto": "Combinando essa sombra com outras observações e muita geometria, ele concluiu que o diâmetro da Terra é mais de 108/43 e menos de 60/19 do diâmetro da Lua.",
+          "inicio": 16.0,
+          "fim": 28.075
+        },
+        {
+          "texto": "Ou seja, entre duas vezes e meia e pouco mais de três vezes.",
+          "inicio": 28.325,
+          "fim": 32.325
+        }
+      ]
+    },
+    {
+      "id": "hoje",
+      "componente": "Hoje",
+      "inicio": 33.075,
+      "duracao": 8.625,
+      "texto": "Hoje sabemos que a razão é de cerca de 3,7. Nada mal para quem só tinha os olhos, a geometria e uma sombra.",
+      "notas": [
+        "Barra do intervalo de Aristarco contra o valor atual."
+      ],
+      "frases": [
+        {
+          "texto": "Hoje sabemos que a razão é de cerca de 3,7.",
+          "inicio": 33.075,
+          "fim": 36.85
+        },
+        {
+          "texto": "Nada mal para quem só tinha os olhos, a geometria e uma sombra.",
+          "inicio": 37.1,
+          "fim": 40.95
+        }
+      ]
+    },
+    {
+      "id": "fontes",
+      "componente": "Fontes",
+      "inicio": 41.7,
+      "duracao": 2.5,
+      "texto": "",
+      "notas": [
+        "Cartela de fontes, sem narração."
+      ],
+      "frases": []
+    }
+  ]
+}

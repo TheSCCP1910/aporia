@@ -1,0 +1,5 @@
+# Narração (Kokoro TTS, pt-BR). Python 3.10 a 3.12.
+kokoro>=0.9.4
+soundfile
+pyyaml
+num2words
