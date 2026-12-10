@@ -1,7 +1,7 @@
 // Personagem humano em vetor plano, montado por parâmetros.
 // Pisca sozinho, mexe a boca quando fala e muda de pose com transição suave.
 // Os braços usam cinemática inversa: a pose diz só onde fica cada mão.
-import React from "react";
+import React, { useId } from "react";
 import { random, spring, useCurrentFrame, useVideoConfig } from "remotion";
 
 export type Pose = "neutro" | "apontando" | "pensando" | "bracosAbertos" | "explicando" | "surpreso" | "acenando";
@@ -10,7 +10,7 @@ export type Expressao = "neutro" | "feliz" | "surpreso" | "cetico" | "convencido
 export type Visual = {
   pele: string;
   cabelo: string;
-  estiloCabelo: "careca" | "curto" | "cacheado" | "longo" | "calvo-lados";
+  estiloCabelo: "careca" | "curto" | "cacheado" | "longo" | "calvo-lados" | "franja";
   barba: "nenhuma" | "curta" | "longa";
   roupa: string; // cor principal (túnica, quíton, camisa)
   manto?: string; // faixa diagonal (himátio) ou casaco
@@ -99,6 +99,7 @@ export const Personagem: React.FC<PropsPersonagem> = ({
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const idCabeca = `cabeca-${useId().replace(/:/g, "")}`;
   const t = frame / fps;
   const escala = altura / 920;
 
@@ -170,7 +171,11 @@ export const Personagem: React.FC<PropsPersonagem> = ({
           <ellipse cx={138} cy={150} rx={12} ry={18} fill={peleSombra} />
           <ellipse cx={262} cy={150} rx={12} ry={18} fill={peleSombra} />
           <ellipse cx={200} cy={145} rx={62} ry={76} fill={pele} />
-          <ellipse cx={236} cy={150} rx={44} ry={64} fill={peleSombra} opacity={0.35} />
+          <clipPath id={idCabeca}>
+            <ellipse cx={200} cy={145} rx={62} ry={76} />
+          </clipPath>
+          {/* sombra lateral presa ao rosto (antes vazava para fora da cabeça) */}
+          <ellipse cx={236} cy={150} rx={44} ry={64} fill={peleSombra} opacity={0.35} clipPath={`url(#${idCabeca})`} />
           <circle cx={166} cy={168} r={11} fill="#e0806a" opacity={0.25} />
           <circle cx={234} cy={168} r={11} fill="#e0806a" opacity={0.25} />
           <Cabelo estilo={visual.estiloCabelo} cor={visual.cabelo} />
@@ -230,6 +235,14 @@ const Cabelo: React.FC<{ estilo: Visual["estiloCabelo"]; cor: string }> = ({ est
       );
     case "curto":
       return <path d="M138 140 Q132 62 200 62 Q268 62 262 140 Q252 96 200 94 Q148 96 138 140Z" fill={cor} />;
+    case "franja":
+      // Cabelo ondulado penteado para a frente, em mechas sobre a testa (retrato de Platão por Silânion).
+      return (
+        <g fill={cor}>
+          <path d="M134 168 Q118 60 200 54 Q282 60 266 168 L256 160 Q258 120 248 104 Q242 122 228 108 Q218 124 206 108 Q194 124 182 108 Q170 122 160 104 Q144 118 144 160Z" />
+          <path d="M210 62 Q252 66 266 120 L266 168 L256 160 Q258 112 240 90 Q228 72 210 62Z" fill="#000" opacity={0.15} />
+        </g>
+      );
     case "longo":
       return <path d="M134 230 Q118 60 200 60 Q282 60 266 230 L250 230 Q256 100 200 96 Q144 100 150 230Z" fill={cor} />;
     case "cacheado":
@@ -287,6 +300,15 @@ export const elenco = {
     barba: "longa",
     roupa: "#8a5a3c",
     manto: "#4f3426",
+  },
+  // Platão: rosto e roupa iguais aos do selo do canal (ferramentas/logo.mjs).
+  platao: {
+    pele: "#dba57d",
+    cabelo: "#5b4b41",
+    estiloCabelo: "franja",
+    barba: "longa",
+    roupa: "#efe6d2",
+    manto: "#b8432f",
   },
   estudante: {
     pele: "#a86f4c",

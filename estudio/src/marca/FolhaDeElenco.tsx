@@ -14,7 +14,7 @@ export const FolhaDeElenco: React.FC = () => (
       {poses.map((p, i) => (
         <Personagem
           key={p}
-          visual={i % 2 ? elenco.estudante : elenco.aristarco}
+          visual={[elenco.aristarco, elenco.estudante, elenco.platao, elenco.cleantes][i % 4]}
           altura={420}
           x={150 + i * 270}
           y={1000}
