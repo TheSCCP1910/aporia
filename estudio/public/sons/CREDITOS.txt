@@ -1,0 +1,27 @@
+Efeitos sonoros: SFX Kit by Wyzowl (https://github.com/wyzowl/sfx-kit), CC0 1.0.
+Uso livre, inclusive comercial, sem obrigação de crédito.
+whoosh.wav <- whoosh-fast-medium
+whoosh-forte.wav <- whoosh-medium-hard
+zoom.wav <- move-zoom-in
+pop.wav <- pop-medium-in
+batida.wav <- impact-medium-firm
+impacto.wav <- boom-hit-strong
+carimbo.wav <- impact-heavy-hard
+marca-texto.wav <- writing-highlighter
+caneta.wav <- writing-marker-draw
+contador.wav <- data-countup-medium
+numero.wav <- data-number-land
+brilho.wav <- shimmer-medium-soft
+digitar.wav <- keyboard-typing-quick-short
+festa.wav <- celebration-popper
+subida.wav <- riser-1s-soft
+fiasco.wav <- notification-failure-deflate
+relogio.wav <- time-clock-fast
+acerto.wav <- notification-success-ding-ding
+ding.wav <- tone-ding-mid
+glitch.wav <- digital-glitch-clear
+swipe.wav <- swipe-fast-firm
+tambor.wav <- cinematic-drum-big
+faisca.wav <- shimmer-short-sparkle
+clique.wav <- click-button-medium
+alerta.wav <- notification-attention-clear

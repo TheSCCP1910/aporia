@@ -1,0 +1,7 @@
+# Ambiente principal (.venv): Kokoro (rascunho rápido), trilha e ferramentas. Python 3.10 a 3.12.
+kokoro>=0.9.4
+soundfile
+pyyaml
+num2words
+scipy
+pillow

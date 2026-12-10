@@ -1,0 +1,244 @@
+{
+  "slug": "aristarco-lua-piloto",
+  "titulo": "Como um grego mediu a Lua usando só uma sombra",
+  "subtitulo": "Aristarco de Samos · século III a.C.",
+  "motor": "chatterbox",
+  "voz": "padrao",
+  "velocidade": 1.0,
+  "duracao": 83.756,
+  "audio": "videos/aristarco-lua-piloto/narracao.wav",
+  "musica": "videos/aristarco-lua-piloto/musica.wav",
+  "volume_musica": 0.12,
+  "fontes": [
+    "Aristarco de Samos, Sobre os tamanhos e distâncias do Sol e da Lua, hipótese 5 e proposição 17.",
+    "T. L. Heath, Aristarchus of Samos, the Ancient Copernicus. Oxford: Clarendon Press, 1913, pp. 353 e 409.",
+    "Arquimedes, O Contador de Areia (Psammites), cap. 1: a hipótese heliocêntrica de Aristarco.",
+    "Plutarco, Sobre a face que aparece no orbe da Lua, 6 (Moralia 923A): Cleantes e a acusação de impiedade.",
+    "Diâmetros atuais: Terra 12.742 km, Lua 3.474,8 km (NASA, Moon Fact Sheet)."
+  ],
+  "cenas": [
+    {
+      "id": "gancho",
+      "componente": "Gancho",
+      "inicio": 0.0,
+      "duracao": 8.396,
+      "texto": "Um grego mediu a Lua usando só uma sombra. Sem telescópio, sem calculadora e sem Wi-Fi.",
+      "notas": [
+        "Frase em letras gigantes batendo na tela, palavra por palavra. Lua enorme. Impacto grave no \"sombra\"."
+      ],
+      "frases": [
+        {
+          "texto": "Um grego mediu a Lua usando só uma sombra.",
+          "inicio": 0.0,
+          "fim": 4.731
+        },
+        {
+          "texto": "Sem telescópio, sem calculadora e sem Wi-Fi.",
+          "inicio": 4.931,
+          "fim": 7.846
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Telescópio? Só em 1608.",
+          "inicio": 4.931
+        }
+      ]
+    },
+    {
+      "id": "apresentacao",
+      "componente": "Apresentacao",
+      "inicio": 8.396,
+      "duracao": 11.015,
+      "texto": "Então, meu nobre, esse é Aristarco, de Samos. Astrônomo. Ou seja: um homem que passava a noite olhando para cima e chamava isso de trabalho.",
+      "notas": [
+        "Aristarco acena; placa com nome e datas."
+      ],
+      "frases": [
+        {
+          "texto": "Então, meu nobre, esse é Aristarco, de Samos.",
+          "inicio": 8.396,
+          "fim": 10.664
+        },
+        {
+          "texto": "Astrônomo.",
+          "inicio": 10.864,
+          "fim": 13.575
+        },
+        {
+          "texto": "Ou seja: um homem que passava a noite olhando para cima e chamava isso de trabalho.",
+          "inicio": 13.775,
+          "fim": 18.861
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "c. 310 – c. 230 a.C. Ninguém guardou a certidão.",
+          "inicio": 13.775
+        }
+      ]
+    },
+    {
+      "id": "eclipse",
+      "componente": "Eclipse",
+      "inicio": 19.411,
+      "duracao": 12.48,
+      "texto": "A pista veio dos eclipses. Quando a Terra fica entre o Sol e a Lua, a sombra da Terra cai em cima da Lua. Aristarco olhou para essa sombra e fez uma suposição ousada: lá na altura da Lua, ela tem a largura de duas Luas.",
+      "notas": [
+        "Sol, Terra e o cone de sombra; a Lua entra na sombra; caneta vermelha circula \"duas Luas\"."
+      ],
+      "frases": [
+        {
+          "texto": "A pista veio dos eclipses.",
+          "inicio": 19.411,
+          "fim": 21.4
+        },
+        {
+          "texto": "Quando a Terra fica entre o Sol e a Lua, a sombra da Terra cai em cima da Lua.",
+          "inicio": 21.6,
+          "fim": 25.064
+        },
+        {
+          "texto": "Aristarco olhou para essa sombra e fez uma suposição ousada: lá na altura da Lua, ela tem a largura de duas Luas.",
+          "inicio": 25.264,
+          "fim": 31.341
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Hipótese 5 do livro dele. Sim, ele numerava as hipóteses.",
+          "inicio": 25.264
+        }
+      ]
+    },
+    {
+      "id": "conclusao",
+      "componente": "Conclusao",
+      "inicio": 31.891,
+      "duracao": 9.125,
+      "texto": "Juntando isso com outras observações e um pouco de geometria, ele chegou a uma conclusão enorme: a Terra é umas três vezes mais larga que a Lua.",
+      "notas": [
+        "Luas se enfileiram atravessando o diâmetro da Terra: 1, 2, 3. Número gigante com marca-texto."
+      ],
+      "frases": [
+        {
+          "texto": "Juntando isso com outras observações e um pouco de geometria, ele chegou a uma conclusão enorme: a Terra é umas três vezes mais larga que a Lua.",
+          "inicio": 31.891,
+          "fim": 40.466
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "hoje",
+      "componente": "Hoje",
+      "inicio": 41.016,
+      "duracao": 12.353,
+      "texto": "E hoje, com sondas espaciais? O número é 3,7. Ou seja: o homem errou por pouco, usando uma sombra. Tem gente que erra mais usando GPS.",
+      "notas": [
+        "Contador sobe até 3,7. Aristarco fica convencido."
+      ],
+      "frases": [
+        {
+          "texto": "E hoje, com sondas espaciais?",
+          "inicio": 41.016,
+          "fim": 44.029
+        },
+        {
+          "texto": "O número é 3,7.",
+          "inicio": 44.229,
+          "fim": 45.972
+        },
+        {
+          "texto": "Ou seja: o homem errou por pouco, usando uma sombra.",
+          "inicio": 46.172,
+          "fim": 50.581
+        },
+        {
+          "texto": "Tem gente que erra mais usando GPS.",
+          "inicio": 50.781,
+          "fim": 52.819
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "heresia",
+      "componente": "Heresia",
+      "inicio": 53.369,
+      "duracao": 17.342,
+      "texto": "E essa nem foi a ideia mais ousada dele. Segundo Arquimedes, Aristarco também propôs que a Terra gira em torno do Sol, uns dezoito séculos antes de Copérnico. A recepção foi calorosa: o filósofo Cleantes achava que ele devia ser processado por impiedade.",
+      "notas": [
+        "O Sol no centro, a Terra em órbita. Cleantes aponta, furioso; carimbo vermelho \"IMPIEDADE?\"."
+      ],
+      "frases": [
+        {
+          "texto": "E essa nem foi a ideia mais ousada dele.",
+          "inicio": 53.369,
+          "fim": 57.98
+        },
+        {
+          "texto": "Segundo Arquimedes, Aristarco também propôs que a Terra gira em torno do Sol, uns dezoito séculos antes de Copérnico.",
+          "inicio": 58.18,
+          "fim": 65.082
+        },
+        {
+          "texto": "A recepção foi calorosa: o filósofo Cleantes achava que ele devia ser processado por impiedade.",
+          "inicio": 65.282,
+          "fim": 70.162
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Fonte: Plutarco. Sim, a treta é antiga.",
+          "inicio": 65.282
+        }
+      ]
+    },
+    {
+      "id": "chamada",
+      "componente": "Chamada",
+      "inicio": 70.712,
+      "duracao": 9.544,
+      "texto": "Quer a parte dois, com a treta do Sol? Comenta Lua aqui embaixo e compartilha com aquele amigo que ainda duvida que a Terra é redonda. Até a próxima, meu nobre.",
+      "notas": [
+        "Balão de comentário com \"Lua\" sendo digitado; ícone de compartilhar; Aristarco acenando."
+      ],
+      "frases": [
+        {
+          "texto": "Quer a parte dois, com a treta do Sol?",
+          "inicio": 70.712,
+          "fim": 73.518
+        },
+        {
+          "texto": "Comenta Lua aqui embaixo e compartilha com aquele amigo que ainda duvida que a Terra é redonda.",
+          "inicio": 73.718,
+          "fim": 77.772
+        },
+        {
+          "texto": "Até a próxima, meu nobre.",
+          "inicio": 77.972,
+          "fim": 79.706
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "fontes",
+      "componente": "Fontes",
+      "inicio": 80.256,
+      "duracao": 2.5,
+      "texto": "",
+      "notas": [
+        "Cartela de fontes, sem narração."
+      ],
+      "frases": [],
+      "apartes": []
+    }
+  ],
+  "trilha": {
+    "estilo": "curioso",
+    "bpm": 104.0,
+    "semente": 7
+  }
+}
