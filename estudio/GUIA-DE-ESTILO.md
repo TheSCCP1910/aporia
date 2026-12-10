@@ -95,6 +95,16 @@ Peças prontas em `src/marca/efeitos.tsx`. Regra: **nada entra com fade lento**;
 
 **CTA do canal:** no fim, pedir para **comentar uma palavra do vídeo** (no piloto, "Lua") e **compartilhar**, com o motivo: receber a parte dois. Na tela: caixa de comentário digitando a palavra e etiqueta "Compartilha!". Só prometa parte dois se ela existe e tem fonte.
 
+## Short "dopaminérgico" (9:16, ~1 min)
+
+Versão própria para Shorts/TikTok/Reels, escrita para o formato (não é o longo cortado). Exemplo: `roteiros/aristarco-lua-short.md`.
+
+- **Duração:** 61–70 s (passar de 1 minuto conta para monetização no TikTok). O ritmo vem de frases curtas e pausas curtas (`pausa: 0.15`, `pausa_frase: 0.1`), não de acelerar a voz: esticar o áudio do Chatterbox deixa a voz metálica (testado em 10/12/2026: a 1,05 o conferente passou a errar 13 de 19 frases).
+- **Falar com você:** "repara", "chuta aí", "faz a conta comigo", "manda pra quem duvida". Uma pergunta ao público no meio (com contagem regressiva na tela) e outra no fim.
+- **Virada a cada 3–4 s**, visual ou sonora: etiqueta, figurinha (`Figurinha`), soco de câmera (`Soco`/`useSoco`) na palavra de impacto, troca de cena. Cada uma com som.
+- **Loop:** a última frase fica em suspenso e emenda na primeira ("Porque há mais de dois mil anos…" → "Um grego mediu a Lua…"); o último quadro volta para o cenário do gancho. Sem cartela de fontes no fim: as fontes vão na descrição.
+- O conteúdo e o rigor são os mesmos do longo: muda o ritmo, não o fato.
+
 ## Do roteiro para a tela
 
 Toda frase narrada tem uma imagem que a mostra. Ao animar, monte a tabela **frase → o que entra na tela → em que palavra → som** e só depois escreva a cena. Exemplo do piloto:

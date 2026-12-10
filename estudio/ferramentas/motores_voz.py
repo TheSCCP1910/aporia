@@ -116,12 +116,28 @@ class Ouvinte:
 
     @staticmethod
     def _palavras(texto: str) -> list[str]:
+        """Palavras em forma "fonética" simples do pt-BR, para o conferente não acusar
+        grafia diferente do mesmo som (céu/seu, Samos/Samus, pro/para o)."""
         import re
         import unicodedata
 
         t = unicodedata.normalize("NFKD", texto.lower())
         t = "".join(c for c in t if not unicodedata.combining(c))
-        return re.findall(r"[a-z0-9]+", t)
+        t = re.sub(r"\bpara o\b", "pro", t)
+        t = re.sub(r"\bpara a\b", "pra", t)
+        t = re.sub(r"\bpara\b", "pra", t)
+        saida = []
+        for w in re.findall(r"[a-z0-9]+", t):
+            w = re.sub(r"c(?=[ei])", "s", w)
+            w = w.replace("ss", "s").replace("ç", "s")
+            w = re.sub(r"(?<=[aeiou])z(?=[aeiou])", "s", w)
+            w = re.sub(r"h(?![a-z]*$)", "", w) if not re.search(r"[lnc]h", w) else w
+            w = re.sub(r"os$", "us", w)
+            w = re.sub(r"o$", "u", w)
+            w = re.sub(r"es$", "is", w)
+            w = re.sub(r"(?<=.)e$", "i", w)
+            saida.append(w)
+        return saida
 
     def erros(self, audio: np.ndarray, esperado: str) -> tuple[int, str, np.ndarray]:
         """Compara o que o Whisper ouviu com o texto. Devolve (erros, transcrição, áudio).
@@ -146,9 +162,10 @@ class Ouvinte:
         ouvidas = []  # (palavra normalizada, fim em segundos)
         for t, fim in brutas:
             for n in self._palavras(_numeros_por_extenso(t)):
-                ouvidas.append((n, fim))
+                if len(n) > 1:  # "a", "e", "o" somem na fala corrida; não contam
+                    ouvidas.append((n, fim))
         ouvido = " ".join(n for n, _ in ouvidas)
-        alvo = self._palavras(esperado)
+        alvo = [w for w in self._palavras(esperado) if len(w) > 1]
 
         def igual(x: str, y: str) -> bool:
             return x == y or SequenceMatcher(None, x, y).ratio() >= 0.9
@@ -168,6 +185,8 @@ class Ouvinte:
             corte = min(len(audio), int((fim_ultima + 0.12) * TAXA))
             audio = audio[:corte]  # apara a "invenção" depois da última palavra certa
             sobra_fim = 0
+        elif fim_ultima is not None and faltando == 0 and len(audio) / TAXA > fim_ultima + 0.7:
+            audio = audio[: int((fim_ultima + 0.3) * TAXA)]  # ruído ou silêncio longo depois da fala
         return faltando + trocadas + sobra_fim, ouvido, audio
 
 
@@ -218,6 +237,9 @@ class Chatterbox:
         print(f"Carregando Chatterbox Multilingual ({dispositivo.upper()})…")
         self.modelo = ChatterboxMultilingualTTS.from_pretrained(device=dispositivo)
         self.velocidade = velocidade
+        if abs(velocidade - 1.0) > 0.01:
+            print("Aviso: mudar a velocidade do Chatterbox estica o áudio e deixa a voz metálica e menos clara."
+                  " Prefira velocidade 1.0 e pausas mais curtas no roteiro.")
         ref = RAIZ / "vozes" / voz / "ref.wav"
         self.ref = str(ref) if voz not in ("", "padrao") and ref.exists() else None
         if voz not in ("", "padrao") and not self.ref:
@@ -226,6 +248,7 @@ class Chatterbox:
         self.ouvinte = Ouvinte()
 
     TENTATIVAS = 4
+    ASSINATURA = f"cb-e{EXPRESSAO}-c{CFG}-v2"  # muda o cache se o ajuste da voz mudar
 
     def _gerar(self, texto: str, semente: int) -> np.ndarray:
         self.torch.manual_seed(semente)  # mesma frase → mesmo áudio (refazer uma frase não muda as outras)

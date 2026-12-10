@@ -5,7 +5,9 @@
 import type React from "react";
 import type { PropsCena } from "../tipos";
 import { cenas as aristarcoLuaPiloto } from "./aristarco-lua-piloto/cenas";
+import { cenas as aristarcoLuaShort } from "./aristarco-lua-short/cenas";
 
 export const cenasPorVideo: Record<string, Record<string, React.FC<PropsCena>>> = {
   "aristarco-lua-piloto": aristarcoLuaPiloto,
+  "aristarco-lua-short": aristarcoLuaShort,
 };

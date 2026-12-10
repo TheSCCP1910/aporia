@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""Gera a narração de um roteiro (Qwen3-TTS, Kokoro ou ElevenLabs) e a linha do tempo das cenas.
+"""Gera a narração de um roteiro (Chatterbox, Qwen3-TTS, Kokoro ou ElevenLabs) e a linha do tempo das cenas.
 
 Uso:
     python ferramentas/narrar.py roteiros/<slug>.md [--motor chatterbox|qwen|kokoro|elevenlabs] [--voz padrao] [--velocidade 1.0]
     python ferramentas/narrar.py roteiros/<slug>.md --sem-voz   # só apartes/notas/fontes, sem refazer a voz
+    python ferramentas/narrar.py roteiros/<slug>.md --refazer "O prêmio"   # regrava só essa frase
+
+Cada frase gerada fica em cache/voz/: rodar de novo só grava as frases que mudaram.
 
 Lê o roteiro (formato descrito em roteiros/MODELO.md) e escreve:
     public/videos/<slug>/narracao.wav   áudio completo, 24 kHz mono
@@ -187,6 +190,8 @@ def main() -> None:
     ap.add_argument("--pausa", type=float, help="silêncio entre cenas, em segundos")
     ap.add_argument("--rapido", action="store_true", help="qwen: modelo menor (0.6B), mais rápido e um pouco pior")
     ap.add_argument("--sem-voz", action="store_true", help="só atualiza apartes, notas e fontes (a fala precisa ser a mesma)")
+    ap.add_argument("--refazer", action="append", default=[], metavar="TRECHO",
+                    help="grava de novo as frases que contêm este trecho (as outras vêm do cache)")
     args = ap.parse_args()
 
     roteiro = ler_roteiro(args.roteiro)
@@ -213,13 +218,33 @@ def main() -> None:
     motor = criar_motor(motor_nome, voz, velocidade, rapido=args.rapido)
     print(f"Motor: {motor_nome} · voz: {voz} · velocidade {velocidade}")
 
+    # Cache por frase: rodar de novo só gera as frases que mudaram (ou as pedidas em --refazer).
+    import hashlib
+
+    cache = RAIZ / "cache" / "voz"
+    cache.mkdir(parents=True, exist_ok=True)
+    ajuste = getattr(motor, "ASSINATURA", "")
+
     def sintetizar(frase: str) -> np.ndarray:
-        audio = motor.sintetizar(para_fala(frase))
+        falado = para_fala(frase)
+        chave = hashlib.sha1(f"{motor_nome}|{voz}|{velocidade}|{ajuste}|{falado}".encode()).hexdigest()[:16]
+        arq = cache / f"{chave}.wav"
+        refazer = any(r.lower() in frase.lower() for r in args.refazer)
+        if arq.exists() and not refazer:
+            audio, _ = sf.read(arq, dtype="float32")
+            return audio
+        semente_antes = getattr(motor, "semente", None)
+        if refazer and semente_antes is not None:
+            motor.semente = semente_antes + 100  # outras sementes: refazer não pode dar o mesmo áudio
+        audio = motor.sintetizar(falado)
+        if semente_antes is not None:
+            motor.semente = semente_antes
         # apara silêncio nas pontas: o ritmo fica por conta das pausas do roteiro
         nivel = np.abs(audio)
         ativo = np.where(nivel > 0.01)[0]
         if len(ativo):
             audio = audio[max(0, ativo[0] - int(0.03 * TAXA)) : ativo[-1] + int(0.08 * TAXA)]
+        sf.write(arq, audio, TAXA, subtype="FLOAT")
         return audio
 
     faixa: list[np.ndarray] = []

@@ -17,7 +17,8 @@ Entrada: um tema (e, se houver, notas ou fontes do Pedro). Trabalhe dentro de `e
    ```
    Gera `public/videos/<slug>/narracao.wav` e `cenas.json` com a voz do canal (Chatterbox, no `.venv-chatterbox`). Cada frase é conferida pelo Whisper e refeita se faltar palavra; linhas `ATENÇÃO` no terminal são frases para ouvir. Na primeira vez baixa ~3,5 GB de modelos.
    Ouça os nomes próprios (gregos, latinos, siglas). Se a pronúncia sair errada, ajuste a grafia **só para a fala** em `para_fala()` de `ferramentas/narrar.py` ou reescreva a frase. Rascunho rápido: `--motor kokoro`.
-   Mudou só aparte, nota ou fonte: `--sem-voz` (não grava de novo).
+   Mudou só aparte, nota ou fonte: `--sem-voz` (não grava de novo). Uma frase ruim: `--refazer "trecho"` (as outras vêm do cache).
+   Depois rode `npm run ouvir -- <slug>`: o Whisper ouve a narração pronta e marca `??` nas frases suspeitas. Falso alarme comum: nomes próprios ("Cleantes" → "clientes") e ligações ("quer a" → "quero"). Não use `velocidade` ≠ 1.0 com o Chatterbox.
 4. **Trilha.** `npm run trilha -- <slug>` compõe a música própria do canal na duração exata (`--estilo curioso|misterio`, `--bpm`, `--semente` para variar). Música de fora só com licença comprovada, como `public/videos/<slug>/musica.mp3`.
 5. **Cenas.** Siga a skill `animar-video`. Comece pelas cenas que mais explicam; o resto pode ficar como `Cartela` no primeiro corte.
 6. **Conferir.** `npm run conferir -- <slug>` e olhe as duas folhas de contato (skill `animar-video`, "Conferir"). Corrija antes de renderizar.

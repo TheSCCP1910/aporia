@@ -22,7 +22,16 @@ export type NomeSom =
   | "digitar"
   | "festa"
   | "subida"
-  | "fiasco";
+  | "fiasco"
+  | "relogio"
+  | "acerto"
+  | "ding"
+  | "glitch"
+  | "swipe"
+  | "tambor"
+  | "faisca"
+  | "clique"
+  | "alerta";
 
 // Um efeito sonoro em `em` segundos (relativo à cena). Volume baixo: fica sob a voz.
 export const Som: React.FC<{ nome: NomeSom; em: number; volume?: number }> = ({ nome, em, volume = 0.45 }) => {
@@ -265,4 +274,121 @@ export const useTremor = (em: number, intensidade = 14, duracao = 0.35) => {
   if (f < 0 || f > duracao * fps) return "none";
   const k = (1 - f / (duracao * fps)) * intensidade * u;
   return `translate(${Math.sin(f * 2.7) * k}px, ${Math.cos(f * 3.1) * k}px)`;
+};
+
+// "Soco" de câmera: zoom rápido de ~6% que volta em 0,3 s, nas palavras de impacto.
+export const useSoco = (tempos: number[], forca = 0.06) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  let escala = 1;
+  for (const t of tempos) {
+    const f = frame - t * fps;
+    if (f >= 0 && f < 0.3 * fps) escala += forca * Math.sin((f / (0.3 * fps)) * Math.PI);
+  }
+  return escala;
+};
+
+// Envolve a cena inteira com os socos de câmera.
+export const Soco: React.FC<{ tempos: number[]; forca?: number; children: React.ReactNode }> = ({ tempos, forca, children }) => {
+  const escala = useSoco(tempos, forca);
+  return <AbsoluteFill style={{ transform: `scale(${escala})` }}>{children}</AbsoluteFill>;
+};
+
+// Figurinha: um adesivo que salta na tela, gira de leve e fica balançando.
+export type TipoFigurinha = "estrela" | "interrogacao" | "exclamacao" | "raio" | "lua";
+export const Figurinha: React.FC<{ tipo: TipoFigurinha; em: number; x: number; y: number; tamanho?: number; giro?: number }> = ({
+  tipo,
+  em,
+  x,
+  y,
+  tamanho = 120,
+  giro = 0,
+}) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const { u } = useLayout();
+  const b = useBatida(em);
+  const balanco = Math.sin((frame - em * fps) / 7) * 6;
+  const t = tamanho * u;
+  const branco = "#fff";
+  const desenho: Record<TipoFigurinha, React.ReactNode> = {
+    estrela: <path d="M50 6 L62 38 L96 38 L68 58 L79 92 L50 71 L21 92 L32 58 L4 38 L38 38 Z" fill={cores.destaque} stroke={branco} strokeWidth={6} strokeLinejoin="round" />,
+    raio: <path d="M58 4 L18 56 H46 L38 96 L82 40 H54 Z" fill={cores.destaque} stroke={branco} strokeWidth={6} strokeLinejoin="round" />,
+    lua: (
+      <>
+        <circle cx={50} cy={50} r={42} fill={cores.lua} stroke={branco} strokeWidth={6} />
+        <circle cx={38} cy={40} r={8} fill="#bdb9ae" />
+        <circle cx={62} cy={62} r={11} fill="#bdb9ae" />
+      </>
+    ),
+    interrogacao: (
+      <>
+        <circle cx={50} cy={50} r={44} fill={cores.caneta} stroke={branco} strokeWidth={6} />
+        <text x={50} y={72} textAnchor="middle" fontFamily={fontes.texto} fontWeight={600} fontSize={64} fill={branco}>
+          ?
+        </text>
+      </>
+    ),
+    exclamacao: (
+      <>
+        <circle cx={50} cy={50} r={44} fill={cores.caneta} stroke={branco} strokeWidth={6} />
+        <text x={50} y={72} textAnchor="middle" fontFamily={fontes.texto} fontWeight={600} fontSize={64} fill={branco}>
+          !
+        </text>
+      </>
+    ),
+  };
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: x * u - t / 2,
+        top: y * u - t / 2,
+        width: t,
+        height: t,
+        opacity: b.opacidade,
+        transform: `scale(${b.escala}) rotate(${giro + balanco * b.p}deg)`,
+        filter: `drop-shadow(${4 * u}px ${6 * u}px 0 rgba(0,0,0,0.35))`,
+      }}
+    >
+      <svg width={t} height={t} viewBox="0 0 100 100" style={{ overflow: "visible" }}>
+        {desenho[tipo]}
+      </svg>
+    </div>
+  );
+};
+
+// Contagem regressiva 3-2-1 num anel que se esvazia (o "chuta aí").
+export const ContagemRegressiva: React.FC<{ de: number; ate: number; tamanho?: number }> = ({ de, ate, tamanho = 220 }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const { u } = useLayout();
+  const s = frame / fps;
+  if (s < de || s > ate + 0.15) return null;
+  const p = Math.min(1, (s - de) / (ate - de));
+  const n = Math.max(1, 3 - Math.floor(p * 3));
+  const t = tamanho * u;
+  const r = 42;
+  const volta = 2 * Math.PI * r;
+  const pulso = 1 + 0.08 * Math.max(0, 1 - ((p * 3) % 1) * 4);
+  return (
+    <svg width={t} height={t} viewBox="0 0 100 100" style={{ transform: `scale(${pulso})` }}>
+      <circle cx={50} cy={50} r={r} fill="rgba(10,8,24,0.85)" stroke="rgba(255,255,255,0.2)" strokeWidth={8} />
+      <circle
+        cx={50}
+        cy={50}
+        r={r}
+        fill="none"
+        stroke={cores.destaque}
+        strokeWidth={8}
+        strokeLinecap="round"
+        strokeDasharray={volta}
+        strokeDashoffset={volta * p}
+        transform="rotate(-90 50 50)"
+      />
+      <text x={50} y={66} textAnchor="middle" fontFamily={fontes.titulo} fontWeight={600} fontSize={48} fill={cores.pergaminho}>
+        {n}
+      </text>
+    </svg>
+  );
 };

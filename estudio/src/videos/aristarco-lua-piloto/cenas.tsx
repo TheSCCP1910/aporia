@@ -8,6 +8,7 @@ import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } fr
 import { Cenario } from "../../marca/Cenario";
 import { Fundo, Lua, useEntrada, useSaida } from "../../marca/componentes";
 import { Carimbo, CirculoCaneta, Contador, Etiqueta, Som, TextoImpacto, useBatida, useTremor } from "../../marca/efeitos";
+import { IconeCompartilhar, IconeGps } from "../../marca/icones";
 import { PersonagemNoCanto, Palco, Rotulo, useAparece } from "../../marca/palco";
 import { elenco, Personagem } from "../../marca/Personagem";
 import { cores, fontes, useLayout } from "../../marca/tema";
@@ -337,14 +338,6 @@ const Conclusao: React.FC<PropsCena> = ({ cena }) => {
   );
 };
 
-// Ícone de GPS (seta de navegação), desenhado: sem depender de emoji.
-const IconeGps: React.FC<{ tamanho: number }> = ({ tamanho }) => (
-  <svg width={tamanho} height={tamanho} viewBox="0 0 100 100">
-    <circle cx={50} cy={50} r={48} fill="#2f7de1" />
-    <path d="M50 18 L74 78 L50 64 L26 78 Z" fill="#fff" />
-  </svg>
-);
-
 // 5. Hoje: contador sobe até 3,7; a faixa de Aristarco; a piada do GPS.
 const Hoje: React.FC<PropsCena> = ({ cena }) => {
   const frame = useCurrentFrame();
@@ -526,21 +519,6 @@ const Heresia: React.FC<PropsCena> = ({ cena }) => {
     </AbsoluteFill>
   );
 };
-
-// Ícone de compartilhar (três nós ligados).
-const IconeCompartilhar: React.FC<{ tamanho: number; cor: string }> = ({ tamanho, cor }) => (
-  <svg width={tamanho} height={tamanho} viewBox="0 0 100 100">
-    <line x1={72} y1={22} x2={28} y2={50} stroke={cor} strokeWidth={9} />
-    <line x1={28} y1={50} x2={72} y2={78} stroke={cor} strokeWidth={9} />
-    {[
-      [72, 22],
-      [28, 50],
-      [72, 78],
-    ].map(([x, y]) => (
-      <circle key={`${x}-${y}`} cx={x} cy={y} r={15} fill={cor} />
-    ))}
-  </svg>
-);
 
 // 7. Chamada: "Lua" sendo digitado no comentário; compartilha; Aristarco se despede.
 const Chamada: React.FC<PropsCena> = ({ cena }) => {

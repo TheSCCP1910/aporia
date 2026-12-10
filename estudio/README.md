@@ -31,6 +31,8 @@ Opcional: motor Qwen3-TTS com `uv pip install --python .venv -r requirements-qwe
 ```bash
 npm run narrar -- roteiros/<slug>.md          # voz: public/videos/<slug>/narracao.wav + cenas.json
 npm run narrar -- roteiros/<slug>.md --sem-voz  # só apartes, notas e fontes (sem gravar de novo)
+npm run narrar -- roteiros/<slug>.md --refazer "trecho"  # regrava só as frases com esse trecho
+npm run ouvir -- <slug>                       # o Whisper ouve a narração pronta e aponta frases suspeitas
 npm run trilha -- <slug>                      # música própria na duração exata (--estilo curioso|misterio)
 npm run dev                                   # Remotion Studio: pré-visualizar e ajustar
 npm run conferir -- <slug>                    # folhas de contato em out/qc/ (dois formatos)
@@ -38,7 +40,7 @@ npm run render -- <slug>                      # 16:9 e 9:16 em out/, volume em -
 npm run render -- <slug> 9x16                 # só o vertical
 ```
 
-Opções da narração (ou no cabeçalho do roteiro): `--motor chatterbox|kokoro|qwen|elevenlabs`, `--voz`, `--velocidade 0.95`, `--pausa 0.4`. Cada frase do Chatterbox é ouvida pelo Whisper e refeita (até 4 vezes) se faltar ou sobrar palavra; o que restar aparece como `ATENÇÃO` no terminal.
+Opções da narração (ou no cabeçalho do roteiro): `--motor chatterbox|kokoro|qwen|elevenlabs`, `--voz`, `--velocidade 0.95`, `--pausa 0.4`. Cada frase do Chatterbox é ouvida pelo Whisper e refeita (até 4 vezes) se faltar ou sobrar palavra; o que restar aparece como `ATENÇÃO` no terminal. Cada frase gerada fica em `cache/voz/` (fora do git): rodar de novo só grava o que mudou. Não acelere o Chatterbox (`velocidade` diferente de 1.0 estica o áudio e a voz fica metálica); para ritmo, encurte frases e pausas.
 
 `npm run sons` copia os 16 efeitos sonoros do kit CC0 para `public/sons/` (o instalador já faz).
 

@@ -10,3 +10,4 @@ out
 .venv*
 __pycache__/
 public/videos/*/musica.wav
+cache/

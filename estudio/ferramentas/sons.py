@@ -39,6 +39,16 @@ SONS = {
     "festa": "celebration-popper",
     "subida": "riser-1s-soft",
     "fiasco": "notification-failure-deflate",
+    # ritmo de short: viradas a cada 3-4 s
+    "relogio": "time-clock-fast",  # contagem regressiva, "chuta aí"
+    "acerto": "notification-success-ding-ding",  # resposta revelada
+    "ding": "tone-ding-mid",  # destaque leve
+    "glitch": "digital-glitch-clear",  # corte seco, "pausa"
+    "swipe": "swipe-fast-firm",  # elemento passando rápido
+    "tambor": "cinematic-drum-big",  # revelação grande
+    "faisca": "shimmer-short-sparkle",  # figurinha aparecendo
+    "clique": "click-button-medium",  # botão, cursor
+    "alerta": "notification-attention-clear",  # atenção, plot twist
 }
 
 

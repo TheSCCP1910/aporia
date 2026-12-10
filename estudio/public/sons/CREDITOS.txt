@@ -16,3 +16,12 @@ digitar.wav <- keyboard-typing-quick-short
 festa.wav <- celebration-popper
 subida.wav <- riser-1s-soft
 fiasco.wav <- notification-failure-deflate
+relogio.wav <- time-clock-fast
+acerto.wav <- notification-success-ding-ding
+ding.wav <- tone-ding-mid
+glitch.wav <- digital-glitch-clear
+swipe.wav <- swipe-fast-firm
+tambor.wav <- cinematic-drum-big
+faisca.wav <- shimmer-short-sparkle
+clique.wav <- click-button-medium
+alerta.wav <- notification-attention-clear
