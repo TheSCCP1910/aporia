@@ -14,8 +14,8 @@ for (const f of arquivosDeFonte) {
 }
 
 export const cores = {
-  noite: "#0b1020", // fundo
-  noiteClara: "#18203a",
+  noite: "#0e1130", // fundo
+  noiteClara: "#26224f",
   pergaminho: "#ecdcb4", // texto principal e destaques
   ouro: "#d9a441", // acento
   sombra: "#05070f",

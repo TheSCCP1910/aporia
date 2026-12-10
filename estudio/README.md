@@ -2,7 +2,9 @@
 
 Roteiro em Markdown → narração com **Kokoro TTS** (pt-BR, local e grátis) → animação em **Remotion** (React → MP4) → vídeo em **16:9** (YouTube) e **9:16** (Shorts, TikTok, Reels), com legendas queimadas e cartela de fontes.
 
-O piloto já está pronto: `roteiros/aristarco-lua-piloto.md` (45 s, "Como um grego mediu a Lua usando só uma sombra").
+O estilo do canal está em [`GUIA-DE-ESTILO.md`](GUIA-DE-ESTILO.md): base no Ampulheta (documentário, humanos em vetor plano, narração que segura), com técnicas de outros sete canais.
+
+O piloto já está pronto: `roteiros/aristarco-lua-piloto.md` (83 s, "Como um grego mediu a Lua usando só uma sombra").
 
 ```
 roteiro.md ──npm run narrar──▶ narracao.wav + cenas.json ──npm run render──▶ out/<slug>-16x9.mp4
@@ -10,6 +12,8 @@ roteiro.md ──npm run narrar──▶ narracao.wav + cenas.json ──npm run
 ```
 
 ## Instalação (uma vez)
+
+**Atalho:** na pasta `estudio/`, rode `instalar.ps1` (Windows) ou `instalar.sh` (macOS/Linux). Eles instalam Node.js 22 e Python 3.12 se faltarem, criam o `.venv`, baixam o Kokoro e fazem um teste de narração. Passo a passo manual abaixo.
 
 Precisa de **Node.js 20+**, **Python 3.10 a 3.12** (no 3.13 a dependência `spacy` do Kokoro não instala) e, de preferência, **Claude Code**. O FFmpeg não é necessário: o Remotion traz o seu.
 
@@ -48,6 +52,7 @@ Abra o Claude Code **dentro da pasta `estudio/`**. Ele carrega as skills de `.cl
 | `/produzir-video <tema>` | Fluxo completo: roteiro → narração → cenas → render → entrega com fontes e títulos |
 | `/roteiro-video` | Escreve ou revisa o roteiro com o padrão editorial do canal (fonte primária, nada inventado) |
 | `/animar-video` | Cria as cenas animadas em Remotion, sincronizadas com a fala, nos dois formatos |
+| composição `Elenco` | No `npm run dev`: folha com todos os personagens em todas as poses |
 | `remotion-*` | Skills oficiais do Remotion (boas práticas, legendas, render etc.), instaladas por `create-video --skills` |
 
 Exemplo de pedido: *"/produzir-video Como Eratóstenes mediu a Terra com um poço e uma vara. 3 minutos. Fonte principal: Cleomedes, Caelestia I.7."*
@@ -66,7 +71,7 @@ estudio/
 │   ├── fontes/          EB Garamond e Inter (OFL), locais: render sem internet
 │   └── videos/<slug>/   narração, cenas.json e trilha de cada vídeo
 ├── src/
-│   ├── marca/           identidade do canal: cores, fundo, título, legendas, cartela de fontes
+│   ├── marca/           identidade do canal: personagens (elenco), cenários, apartes, legendas, fontes
 │   ├── videos/<slug>/   cenas animadas próprias de cada vídeo
 │   ├── videos/index.ts  registro dos vídeos
 │   ├── Video.tsx        composição genérica (lê o cenas.json)

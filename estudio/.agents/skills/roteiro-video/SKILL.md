@@ -5,7 +5,7 @@ description: Escreve ou revisa o roteiro de um vídeo do canal (roteiros/<slug>.
 
 # Roteiro de vídeo do canal
 
-Saída: um arquivo `roteiros/<slug>.md` no formato de `roteiros/MODELO.md`. Leia o MODELO antes de escrever.
+Saída: um arquivo `roteiros/<slug>.md` no formato de `roteiros/MODELO.md`. Leia antes o MODELO e o `GUIA-DE-ESTILO.md` (tom, humor, didática e estrutura do canal).
 
 ## Padrão editorial (não negociável)
 
@@ -16,12 +16,20 @@ Saída: um arquivo `roteiros/<slug>.md` no formato de `roteiros/MODELO.md`. Leia
 5. **Valores modernos** com a fonte (NASA, IAU etc.) na lista `fontes`.
 6. Toda fonte usada vai no campo `fontes` do cabeçalho; ela aparece na cartela final e vai para a descrição do vídeo.
 
+## Tom do canal (resumo do guia de estilo)
+
+- Documentário bem pesquisado, narrado com firmeza e curiosidade. Humor seco: **o fato é a piada**.
+- Didático: concreto antes do abstrato; todo número traduzido em linguagem comum; separar "supôs", "observou", "concluiu" e "sabemos hoje".
+- Apartes (linhas `!`) para a piada ou o comentário na tela, no máximo um a cada 15–20 s. Eles também precisam ser verdadeiros.
+- Uma virada a cada 20–30 s: número surpreendente, pergunta, piada ou mudança de cena.
+
 ## Forma
 
 - Gancho nos primeiros 15 s: uma pergunta ou um paradoxo concreto, sem "neste vídeo vamos ver".
 - Frases curtas e faladas (até ~25 palavras). Uma ideia por cena.
 - ~150 palavras por minuto de narração com a voz `pm_alex` a 1.0.
 - Para cada cena, escreva a nota `>` dizendo o que a animação deve mostrar. Isso guia a skill `animar-video`.
+- Diga nas notas `>` o que o personagem faz (pose e expressão): ele atua a cada virada do texto.
 - Escolha o componente: `Titulo` na abertura, `Fontes` no fim, um nome novo em PascalCase para cada cena que merece animação própria, ou nada (vira `Cartela`).
 - Formato duplo: o mesmo roteiro gera 16:9 e 9:16. Cortes verticais para TikTok precisam passar de 1 minuto para monetizar.
 

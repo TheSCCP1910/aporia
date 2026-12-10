@@ -47,12 +47,16 @@ def ler_roteiro(caminho: Path) -> dict:
         componente = partes[1] if len(partes) > 1 and partes[1] else "Cartela"
         if not re.fullmatch(r"[a-z0-9-]+", cena_id):
             sys.exit(f"id de cena inválido: '{cena_id}' (use minúsculas, números e hífen)")
-        notas, narracao = [], []
+        notas, narracao, apartes = [], [], []
         for linha in resto.splitlines():
             s = linha.strip()
             if not s or s.startswith("<!--"):
                 continue
-            if s.startswith(">"):
+            if s.startswith("!"):
+                # Aparte: piada ou nota na tela, não narrada. "! [2] texto" = entra na 2ª frase.
+                m = re.match(r"!\s*(?:\[(\d+)\])?\s*(.+)", s)
+                apartes.append({"frase": int(m.group(1)) if m.group(1) else None, "texto": m.group(2).strip()})
+            elif s.startswith(">"):
                 notas.append(s.lstrip("> ").strip())
             else:
                 narracao.append(s)
@@ -62,6 +66,7 @@ def ler_roteiro(caminho: Path) -> dict:
                 "componente": componente,
                 "texto": " ".join(narracao),
                 "notas": notas,
+                "apartes": apartes,
             }
         )
     if not cenas:
@@ -151,6 +156,14 @@ def main() -> None:
         if i < len(roteiro["cenas"]) - 1:
             faixa.append(np.zeros(int(pausa * TAXA), dtype=np.float32))
             t += pausa
+        # Tempo de cada aparte: início da frase indicada, ou o meio da cena.
+        apartes_saida = []
+        for a in cena["apartes"]:
+            if a["frase"] and 1 <= a["frase"] <= len(frases_saida):
+                inicio_ap = frases_saida[a["frase"] - 1]["inicio"]
+            else:
+                inicio_ap = inicio + (t - inicio) * 0.45
+            apartes_saida.append({"texto": a["texto"], "inicio": round(inicio_ap, 3)})
         cenas_saida.append(
             {
                 "id": cena["id"],
@@ -160,6 +173,7 @@ def main() -> None:
                 "texto": cena["texto"],
                 "notas": cena["notas"],
                 "frases": frases_saida,
+                "apartes": apartes_saida,
             }
         )
 

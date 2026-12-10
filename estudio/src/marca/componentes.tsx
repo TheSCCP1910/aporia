@@ -28,7 +28,7 @@ export const Fundo: React.FC<{ estrelas?: number }> = ({ estrelas = 140 }) => {
   return (
     <AbsoluteFill
       style={{
-        background: `radial-gradient(ellipse at 50% 40%, ${cores.noiteClara} 0%, ${cores.noite} 70%)`,
+        background: `linear-gradient(180deg, ${cores.noite} 0%, ${cores.noiteClara} 70%, #3a2a55 100%)`,
       }}
     >
       <svg width={width} height={height}>

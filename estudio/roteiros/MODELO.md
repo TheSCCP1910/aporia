@@ -20,6 +20,8 @@ fontes:
 > Nota de visual: o que aparece na tela. Não é narrado.
 Texto narrado. Pode ter várias frases; cada frase vira um bloco de legenda.
 
+! [2] Aparte: piada ou comentário que aparece na tela na 2ª frase. Não é narrado.
+
 ## explicacao | MinhaCena
 > Esta cena usa um componente próprio, em src/videos/<slug>/cenas.tsx.
 Mais narração.
@@ -32,6 +34,7 @@ Regras:
 
 - `## id | Componente`: o `id` é único no roteiro. O componente é opcional; sem ele a cena usa `Cartela` (a narração em destaque na tela), que serve de rascunho.
 - Componentes prontos para qualquer vídeo: `Titulo`, `Cartela`, `Fontes`.
+- Linhas que começam com `!` são **apartes**: texto curto que salta na tela (humor ou nota). `! [n]` entra no início da frase n da cena; sem número, no meio da cena.
 - Linhas que começam com `>` são notas de visual. Comentários `<!-- -->` são ignorados.
 - Escreva números como se lê na tela (`3,7`, `108/43`, `a.C.`). O `narrar.py` converte para fala (`três vírgula sete`, `cento e oito sobre quarenta e três`, `antes de Cristo`). A legenda mostra o texto como está escrito.
-- Uma cena sem narração dura 2,5 s (`duracao_minima_cena` no cabeçalho muda isso).
+- Toda cena dura pelo menos 2,5 s (`duracao_minima_cena` no cabeçalho muda isso; a cartela de fontes precisa de uns 5 s).

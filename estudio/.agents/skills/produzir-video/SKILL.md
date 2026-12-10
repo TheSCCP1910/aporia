@@ -5,7 +5,7 @@ description: Produz um vídeo do canal de ponta a ponta (roteiro → narração 
 
 # Produzir um vídeo do começo ao fim
 
-Entrada: um tema (e, se houver, notas ou fontes do Pedro). Trabalhe dentro de `estudio/`.
+Entrada: um tema (e, se houver, notas ou fontes do Pedro). Trabalhe dentro de `estudio/` e siga o `GUIA-DE-ESTILO.md`.
 
 ## Passos
 

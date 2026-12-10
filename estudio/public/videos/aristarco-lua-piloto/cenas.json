@@ -3,110 +3,240 @@
   "titulo": "Como um grego mediu a Lua usando só uma sombra",
   "subtitulo": "Aristarco de Samos · século III a.C.",
   "voz": "pm_alex",
-  "velocidade": 1.0,
-  "duracao": 45.2,
+  "velocidade": 1.05,
+  "duracao": 83.225,
   "audio": "videos/aristarco-lua-piloto/narracao.wav",
   "musica": null,
   "volume_musica": 0.12,
   "fontes": [
     "Aristarco de Samos, Sobre os tamanhos e distâncias do Sol e da Lua, hipótese 5 e proposição 17.",
-    "T. L. Heath, Aristarchus of Samos, the Ancient Copernicus. Oxford: Clarendon Press, 1913 (texto grego e tradução inglesa).",
+    "T. L. Heath, Aristarchus of Samos, the Ancient Copernicus. Oxford: Clarendon Press, 1913, pp. 353 e 409 (texto grego e tradução inglesa).",
+    "Arquimedes, O Contador de Areia (Psammites), cap. 1: relato da hipótese heliocêntrica de Aristarco.",
     "Diâmetros atuais: Terra 12.742 km, Lua 3.474,8 km (NASA, Moon Fact Sheet)."
   ],
   "cenas": [
     {
       "id": "gancho",
-      "componente": "Titulo",
+      "componente": "Gancho",
       "inicio": 0.0,
-      "duracao": 6.475,
-      "texto": "Há mais de dois mil anos, sem telescópio, um grego estimou o tamanho da Lua olhando para uma sombra.",
+      "duracao": 11.0,
+      "texto": "Há mais de dois mil anos, um grego resolveu medir a Lua. Sem telescópio, sem calculadora e sem sair do chão. A ferramenta dele? Uma sombra.",
       "notas": [
-        "Lua cheia sobre céu noturno; título entra devagar."
+        "Noite no mar Egeu, Lua enorme. Aristarco olha para cima, desconfiado."
       ],
       "frases": [
         {
-          "texto": "Há mais de dois mil anos, sem telescópio, um grego estimou o tamanho da Lua olhando para uma sombra.",
+          "texto": "Há mais de dois mil anos, um grego resolveu medir a Lua.",
           "inicio": 0.0,
-          "fim": 5.725
+          "fim": 3.525
+        },
+        {
+          "texto": "Sem telescópio, sem calculadora e sem sair do chão.",
+          "inicio": 3.775,
+          "fim": 7.025
+        },
+        {
+          "texto": "A ferramenta dele?",
+          "inicio": 7.275,
+          "fim": 8.9
+        },
+        {
+          "texto": "Uma sombra.",
+          "inicio": 9.15,
+          "fim": 10.3
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Telescópio? Só em 1608. Faltavam quase dois mil anos.",
+          "inicio": 3.775
+        }
+      ]
+    },
+    {
+      "id": "apresentacao",
+      "componente": "Apresentacao",
+      "inicio": 11.0,
+      "duracao": 8.175,
+      "texto": "Este é Aristarco, nascido na ilha de Samos. Matemático, astrônomo e, pelo jeito, um homem com muito tempo livre à noite.",
+      "notas": [
+        "Aristarco acena; plaquinha com nome e datas."
+      ],
+      "frases": [
+        {
+          "texto": "Este é Aristarco, nascido na ilha de Samos.",
+          "inicio": 11.0,
+          "fim": 13.7
+        },
+        {
+          "texto": "Matemático, astrônomo e, pelo jeito, um homem com muito tempo livre à noite.",
+          "inicio": 13.95,
+          "fim": 18.475
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Datas aproximadas. Ninguém registrou o aniversário dele.",
+          "inicio": 14.679
         }
       ]
     },
     {
       "id": "eclipse",
       "componente": "Eclipse",
-      "inicio": 6.475,
-      "duracao": 9.525,
-      "texto": "Num eclipse lunar, a Lua atravessa a sombra da Terra. Aristarco de Samos supôs que essa sombra, na altura da Lua, tem a largura de duas Luas.",
+      "inicio": 19.175,
+      "duracao": 14.375,
+      "texto": "A pista veio dos eclipses. Num eclipse lunar, a Lua passa por dentro da sombra da Terra. Essa sombra é um cone: quanto mais longe, mais fina. Aristarco supôs que, na altura da Lua, ela tem a largura de duas Luas.",
       "notas": [
-        "Sol, Terra e o cone de sombra. A Lua atravessa a sombra; colchete mostra \"≈ 2 Luas\"."
+        "Sol, Terra e o cone de sombra. A Lua entra na sombra; colchete \"≈ 2 Luas\"."
       ],
       "frases": [
         {
-          "texto": "Num eclipse lunar, a Lua atravessa a sombra da Terra.",
-          "inicio": 6.475,
-          "fim": 9.75
+          "texto": "A pista veio dos eclipses.",
+          "inicio": 19.175,
+          "fim": 21.1
         },
         {
-          "texto": "Aristarco de Samos supôs que essa sombra, na altura da Lua, tem a largura de duas Luas.",
-          "inicio": 10.0,
-          "fim": 15.25
+          "texto": "Num eclipse lunar, a Lua passa por dentro da sombra da Terra.",
+          "inicio": 21.35,
+          "fim": 24.95
+        },
+        {
+          "texto": "Essa sombra é um cone: quanto mais longe, mais fina.",
+          "inicio": 25.2,
+          "fim": 28.35
+        },
+        {
+          "texto": "Aristarco supôs que, na altura da Lua, ela tem a largura de duas Luas.",
+          "inicio": 28.6,
+          "fim": 32.85
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Hipótese 5 do livro dele. Sim, ele numerava as hipóteses.",
+          "inicio": 28.6
+        }
+      ]
+    },
+    {
+      "id": "geometria",
+      "componente": "Geometria",
+      "inicio": 33.55,
+      "duracao": 14.45,
+      "texto": "Aí entra a parte que assusta qualquer aluno: geometria. Juntando essa sombra com outras observações, ele concluiu que o diâmetro da Terra fica entre 108/43 e 60/19 do diâmetro da Lua.",
+      "notas": [
+        "Aristarco no estúdio, pensando, com as frações na lousa."
+      ],
+      "frases": [
+        {
+          "texto": "Aí entra a parte que assusta qualquer aluno: geometria.",
+          "inicio": 33.55,
+          "fim": 36.775
+        },
+        {
+          "texto": "Juntando essa sombra com outras observações, ele concluiu que o diâmetro da Terra fica entre 108/43 e 60/19 do diâmetro da Lua.",
+          "inicio": 37.025,
+          "fim": 47.3
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Calma. Ninguém vai fazer prova.",
+          "inicio": 33.55
         }
       ]
     },
     {
       "id": "razao",
       "componente": "Razao",
-      "inicio": 16.0,
-      "duracao": 17.075,
-      "texto": "Combinando essa sombra com outras observações e muita geometria, ele concluiu que o diâmetro da Terra é mais de 108/43 e menos de 60/19 do diâmetro da Lua. Ou seja, entre duas vezes e meia e pouco mais de três vezes.",
+      "inicio": 48.0,
+      "duracao": 7.35,
+      "texto": "Traduzindo para o português: a Terra seria de duas vezes e meia a pouco mais de três vezes mais larga que a Lua.",
       "notas": [
-        "Terra e Lua lado a lado; as frações aparecem."
+        "Terra e Lua lado a lado; Aristarco aponta."
       ],
       "frases": [
         {
-          "texto": "Combinando essa sombra com outras observações e muita geometria, ele concluiu que o diâmetro da Terra é mais de 108/43 e menos de 60/19 do diâmetro da Lua.",
-          "inicio": 16.0,
-          "fim": 28.075
-        },
-        {
-          "texto": "Ou seja, entre duas vezes e meia e pouco mais de três vezes.",
-          "inicio": 28.325,
-          "fim": 32.325
+          "texto": "Traduzindo para o português: a Terra seria de duas vezes e meia a pouco mais de três vezes mais larga que a Lua.",
+          "inicio": 48.0,
+          "fim": 54.65
         }
-      ]
+      ],
+      "apartes": []
     },
     {
       "id": "hoje",
       "componente": "Hoje",
-      "inicio": 33.075,
-      "duracao": 8.625,
-      "texto": "Hoje sabemos que a razão é de cerca de 3,7. Nada mal para quem só tinha os olhos, a geometria e uma sombra.",
+      "inicio": 55.35,
+      "duracao": 10.675,
+      "texto": "E hoje? Com medições modernas, a resposta é cerca de 3,7. Ele errou o número, mas acertou o principal: a Lua é bem menor que a Terra.",
       "notas": [
-        "Barra do intervalo de Aristarco contra o valor atual."
+        "Régua: intervalo de Aristarco contra o valor atual. Aristarco fica convencido."
       ],
       "frases": [
         {
-          "texto": "Hoje sabemos que a razão é de cerca de 3,7.",
-          "inicio": 33.075,
-          "fim": 36.85
+          "texto": "E hoje?",
+          "inicio": 55.35,
+          "fim": 56.325
         },
         {
-          "texto": "Nada mal para quem só tinha os olhos, a geometria e uma sombra.",
-          "inicio": 37.1,
-          "fim": 40.95
+          "texto": "Com medições modernas, a resposta é cerca de 3,7.",
+          "inicio": 56.575,
+          "fim": 60.775
+        },
+        {
+          "texto": "Ele errou o número, mas acertou o principal: a Lua é bem menor que a Terra.",
+          "inicio": 61.025,
+          "fim": 65.325
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Nota do professor: 8 de 10. Faltou o telescópio.",
+          "inicio": 56.575
         }
       ]
     },
     {
+      "id": "gancho-final",
+      "componente": "Final",
+      "inicio": 66.025,
+      "duracao": 11.2,
+      "texto": "E essa nem foi a ideia mais ousada dele. Segundo Arquimedes, Aristarco também propôs que a Terra gira em torno do Sol. Mas essa história fica para o próximo vídeo.",
+      "notas": [
+        "Aristarco aponta para o Sol no centro; o estudante fica chocado."
+      ],
+      "frases": [
+        {
+          "texto": "E essa nem foi a ideia mais ousada dele.",
+          "inicio": 66.025,
+          "fim": 68.725
+        },
+        {
+          "texto": "Segundo Arquimedes, Aristarco também propôs que a Terra gira em torno do Sol.",
+          "inicio": 68.975,
+          "fim": 73.425
+        },
+        {
+          "texto": "Mas essa história fica para o próximo vídeo.",
+          "inicio": 73.675,
+          "fim": 76.525
+        }
+      ],
+      "apartes": []
+    },
+    {
       "id": "fontes",
       "componente": "Fontes",
-      "inicio": 41.7,
-      "duracao": 2.5,
+      "inicio": 77.225,
+      "duracao": 5.0,
       "texto": "",
       "notas": [
         "Cartela de fontes, sem narração."
       ],
-      "frases": []
+      "frases": [],
+      "apartes": []
     }
   ]
 }

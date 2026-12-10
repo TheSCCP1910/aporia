@@ -2,6 +2,7 @@
 import { Audio } from "@remotion/media";
 import React from "react";
 import { AbsoluteFill, CalculateMetadataFunction, Sequence, staticFile, useVideoConfig } from "remotion";
+import { Apartes } from "./marca/Aparte";
 import { Cartela, Fontes, Titulo } from "./marca/componentes";
 import { Legenda } from "./marca/Legenda";
 import { dimensoes } from "./marca/tema";
@@ -44,6 +45,7 @@ export const Video: React.FC<PropsVideo> = ({ slug, formato, legendas, dados }) 
             durationInFrames={Math.max(1, Math.round(cena.duracao * fps))}
           >
             <Componente cena={cena} dados={dados} formato={formato} />
+            <Apartes cena={cena} />
           </Sequence>
         );
       })}
