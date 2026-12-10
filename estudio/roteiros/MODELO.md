@@ -7,7 +7,7 @@ Cada vídeo tem um arquivo `roteiros/<slug>.md`. O `slug` vira o nome das pastas
 slug: exemplo-de-video
 titulo: Título que aparece na abertura
 subtitulo: Linha menor sob o título (opcional)
-motor: chatterbox     # voz do canal. Rascunho rápido: kokoro. Opcionais: qwen, elevenlabs
+motor: chatterbox     # voz do canal. Rascunho rápido: kokoro. Opcionais: voicebox, qwen, elevenlabs
 voz: padrao           # chatterbox: padrao (a voz do canal). kokoro: pm_alex. qwen: pasta em vozes/
 velocidade: 1.0       # 0.9 = mais lento, 1.1 = mais rápido
 pausa: 0.35           # silêncio entre cenas, em segundos
@@ -43,5 +43,6 @@ Regras:
 - Linhas que começam com `!` são **apartes**: texto curto que salta na tela (humor ou nota). `! [n]` entra no início da frase n da cena; sem número, no meio da cena.
 - Linhas que começam com `>` são notas de visual. Comentários `<!-- -->` são ignorados.
 - Mudou só um aparte, uma nota ou as fontes? `npm run narrar -- roteiros/<slug>.md --sem-voz` atualiza o `cenas.json` sem gravar a voz de novo (a fala precisa estar igual).
+- Pronúncia guiada: se a voz erra uma palavra, escreva `{escrito|como se lê}` no texto (ex.: `{Cleantes|Cleântes}`) ou ponha no cabeçalho `pronuncia:` com `palavra: como se lê` (ex.: `nobre: nóbri`). A legenda mostra a grafia certa.
 - Escreva números como se lê na tela (`3,7`, `108/43`, `a.C.`). O `narrar.py` converte para fala (`três vírgula sete`, `cento e oito sobre quarenta e três`, `antes de Cristo`). A legenda mostra o texto como está escrito.
 - Toda cena dura pelo menos 2,5 s (`duracao_minima_cena` no cabeçalho muda isso; a cartela de fontes precisa de uns 5 s).

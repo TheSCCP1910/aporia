@@ -7,6 +7,10 @@
 - qwen        Qwen3-TTS (Apache 2.0), local. A voz é "desenhada" uma vez a partir de
               uma descrição em texto e depois clonada em todas as frases.
 - kokoro      Kokoro-82M (Apache 2.0), local e rápido. Bom para rascunho.
+- voicebox    Voicebox (github.com/jamiepine/voicebox, código MIT), estúdio local que roda
+              vários motores (Chatterbox, Qwen3-TTS, TADA, Kokoro…). O narrar.py fala com
+              o servidor dele pela API REST (o app aberto no PC, porta 17493). voz = nome do
+              perfil no Voicebox, ou "perfil@motor" (ex.: "Doses de Saber@chatterbox").
 - elevenlabs  ElevenLabs (pago, a melhor voz pronta). Precisa de ELEVENLABS_API_KEY.
               Para monetizar, o plano gratuito não serve: o Starter já dá direito comercial.
 """
@@ -14,6 +18,7 @@ from __future__ import annotations
 
 import json
 import os
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -211,6 +216,26 @@ def _reamostrar_para(audio: np.ndarray, de: int, para: int) -> np.ndarray:
     return resample_poly(audio, para, de).astype(np.float32)
 
 
+def _conferido(motor, texto: str, referencia: str | None) -> np.ndarray:
+    """Gera a frase e confere com o Whisper; se faltar ou sobrar palavra, tenta outra semente.
+    `texto` é o que o motor lê (pode ter pronúncia guiada, ex.: "nóbri"); `referencia` é a
+    frase com a grafia normal, que é o que o Whisper escreve quando a pronúncia está certa."""
+    alvo = referencia or texto
+    melhor = None
+    for n in range(motor.TENTATIVAS):
+        bruto = motor._gerar(texto, motor.semente + n)
+        erros, ouvido, audio = motor.ouvinte.erros(bruto, alvo)
+        if melhor is None or (erros, len(audio)) < (melhor[0], len(melhor[1])):
+            melhor = (erros, audio, ouvido)
+        if erros == 0:
+            break
+        print(f"    refazendo ({erros} erro(s)); ouvi: {ouvido}")
+    erros, audio, ouvido = melhor
+    if erros:
+        print(f"    ATENÇÃO: ficou com {erros} erro(s) depois de {motor.TENTATIVAS} tentativas. Ouça esta frase.")
+    return audio
+
+
 class Chatterbox:
     """Voz "padrao" = a voz embutida do modelo (a do canal). Outra voz = vozes/<voz>/ref.wav (clonagem)."""
 
@@ -258,24 +283,77 @@ class Chatterbox:
         w = self.modelo.generate(texto, **kw)
         return _reamostrar(w.squeeze(0).cpu().numpy().astype(np.float32), self.modelo.sr)
 
-    def sintetizar(self, texto: str) -> np.ndarray:
-        melhor = None
-        for n in range(self.TENTATIVAS):
-            bruto = self._gerar(texto, self.semente + n)
-            erros, ouvido, audio = self.ouvinte.erros(bruto, texto)
-            if melhor is None or (erros, len(audio)) < (melhor[0], len(melhor[1])):
-                melhor = (erros, audio, ouvido)
-            if erros == 0:
-                break
-            print(f"    refazendo ({erros} erro(s)); ouvi: {ouvido}")
-        erros, audio, ouvido = melhor
-        if erros:
-            print(f"    ATENÇÃO: ficou com {erros} erro(s) depois de {self.TENTATIVAS} tentativas. Ouça esta frase.")
+    def sintetizar(self, texto: str, referencia: str | None = None) -> np.ndarray:
+        audio = _conferido(self, texto, referencia)
         if abs(self.velocidade - 1.0) > 0.01:
             import librosa
 
             audio = librosa.effects.time_stretch(audio, rate=self.velocidade).astype(np.float32)
         return audio
+
+
+class Voicebox:
+    """Narra pelo Voicebox (app ou servidor local). Cada frase vai para POST /generate/stream
+    e volta como WAV; o Whisper confere e, se precisar, pede de novo com outra semente."""
+
+    nome = "voicebox"
+    TENTATIVAS = 4
+
+    def __init__(self, voz: str, velocidade: float):
+        self.url = os.environ.get("VOICEBOX_URL", "http://127.0.0.1:17493").rstrip("/")
+        perfil, _, motor = (voz or "Doses de Saber").partition("@")
+        self.motor = motor.strip() or None
+        try:
+            perfis = self._pedir("GET", "/profiles")
+        except OSError as e:
+            raise SystemExit(
+                f"Não achei o Voicebox em {self.url} ({e}). Abra o app Voicebox (ou o servidor) e rode de novo."
+            ) from None
+        alvo = perfil.strip().lower()
+        achado = next((p for p in perfis if p["id"] == perfil.strip() or p["name"].lower() == alvo), None)
+        if not achado:
+            nomes = ", ".join(p["name"] for p in perfis) or "nenhum"
+            raise SystemExit(
+                f"O Voicebox não tem o perfil '{perfil}'. Perfis: {nomes}. "
+                "Crie com: npm run voicebox-perfil (clona a voz do canal de vozes/canal/)."
+            )
+        self.perfil = achado["id"]
+        self.motor = self.motor or achado.get("default_engine") or "chatterbox"
+        self.ASSINATURA = f"vb-{self.perfil[:8]}-{self.motor}"
+        if abs(velocidade - 1.0) > 0.01:
+            print("Aviso: o Voicebox não muda a velocidade; o ritmo vem das pausas do roteiro.")
+        print(f"Voicebox em {self.url} · perfil {achado['name']} · motor {self.motor}")
+        self.semente = 7
+        self.ouvinte = Ouvinte()
+
+    def _pedir(self, metodo: str, caminho: str, corpo: dict | None = None, tempo: int = 30):
+        req = urllib.request.Request(
+            self.url + caminho,
+            data=json.dumps(corpo).encode() if corpo is not None else None,
+            headers={"Content-Type": "application/json", "X-Voicebox-Client-Id": "estudio-doses-de-saber"},
+            method=metodo,
+        )
+        with urllib.request.urlopen(req, timeout=tempo) as r:
+            dados = r.read()
+        return dados if caminho.startswith("/generate") else json.loads(dados)
+
+    def _gerar(self, texto: str, semente: int) -> np.ndarray:
+        import io
+
+        import soundfile as sf
+
+        corpo = {"profile_id": self.perfil, "text": texto, "language": "pt", "engine": self.motor, "seed": semente}
+        try:
+            dados = self._pedir("POST", "/generate/stream", corpo, tempo=900)
+        except urllib.error.HTTPError as e:
+            raise SystemExit(f"O Voicebox recusou a frase: {e.code} {e.read().decode(errors='replace')[:300]}") from None
+        audio, taxa = sf.read(io.BytesIO(dados), dtype="float32")
+        if audio.ndim > 1:
+            audio = audio.mean(axis=1)
+        return _reamostrar(audio, taxa)
+
+    def sintetizar(self, texto: str, referencia: str | None = None) -> np.ndarray:
+        return _conferido(self, texto, referencia)
 
 
 class ElevenLabs:
@@ -319,4 +397,6 @@ def criar_motor(nome: str, voz: str, velocidade: float, rapido: bool = False):
         return Qwen(voz, velocidade, rapido)
     if nome == "elevenlabs":
         return ElevenLabs(voz, velocidade)
-    raise SystemExit(f"Motor de voz desconhecido: {nome} (use chatterbox, qwen, kokoro ou elevenlabs)")
+    if nome == "voicebox":
+        return Voicebox(voz, velocidade)
+    raise SystemExit(f"Motor de voz desconhecido: {nome} (use chatterbox, voicebox, qwen, kokoro ou elevenlabs)")

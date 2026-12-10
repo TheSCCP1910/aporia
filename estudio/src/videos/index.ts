@@ -10,4 +10,5 @@ import { cenas as aristarcoLuaShort } from "./aristarco-lua-short/cenas";
 export const cenasPorVideo: Record<string, Record<string, React.FC<PropsCena>>> = {
   "aristarco-lua-piloto": aristarcoLuaPiloto,
   "aristarco-lua-short": aristarcoLuaShort,
+  "aristarco-lua-short-vb": aristarcoLuaShort, // mesmo short, narração de teste pelo Voicebox
 };

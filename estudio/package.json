@@ -34,6 +34,7 @@
     "lint": "eslint src && tsc",
     "narrar": "node ferramentas/python.mjs ferramentas/narrar.py",
     "ouvir": "node ferramentas/python.mjs ferramentas/ouvir.py",
+    "voicebox-perfil": "node ferramentas/python.mjs ferramentas/voicebox_perfil.py",
     "trilha": "node ferramentas/python.mjs ferramentas/trilha.py",
     "sons": "node ferramentas/python.mjs ferramentas/sons.py",
     "render": "node ferramentas/renderizar.mjs",

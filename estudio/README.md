@@ -40,9 +40,21 @@ npm run render -- <slug>                      # 16:9 e 9:16 em out/, volume em -
 npm run render -- <slug> 9x16                 # só o vertical
 ```
 
-Opções da narração (ou no cabeçalho do roteiro): `--motor chatterbox|kokoro|qwen|elevenlabs`, `--voz`, `--velocidade 0.95`, `--pausa 0.4`. Cada frase do Chatterbox é ouvida pelo Whisper e refeita (até 4 vezes) se faltar ou sobrar palavra; o que restar aparece como `ATENÇÃO` no terminal. Cada frase gerada fica em `cache/voz/` (fora do git): rodar de novo só grava o que mudou. Não acelere o Chatterbox (`velocidade` diferente de 1.0 estica o áudio e a voz fica metálica); para ritmo, encurte frases e pausas.
+Opções da narração (ou no cabeçalho do roteiro): `--motor chatterbox|voicebox|kokoro|qwen|elevenlabs`, `--voz`, `--velocidade 0.95`, `--pausa 0.4`. Cada frase do Chatterbox é ouvida pelo Whisper e refeita (até 4 vezes) se faltar ou sobrar palavra; o que restar aparece como `ATENÇÃO` no terminal. Cada frase gerada fica em `cache/voz/` (fora do git): rodar de novo só grava o que mudou. Não acelere o Chatterbox (`velocidade` diferente de 1.0 estica o áudio e a voz fica metálica); para ritmo, encurte frases e pausas.
 
-`npm run sons` copia os 16 efeitos sonoros do kit CC0 para `public/sons/` (o instalador já faz).
+**Pronúncia guiada.** Quando a voz erra uma palavra, escreva como se lê e deixe a legenda certa: no texto, `{Cleantes|Cleântes}`; para o vídeo todo, no cabeçalho:
+
+```yaml
+pronuncia:
+  nobre: nóbri      # sem isso o Chatterbox às vezes diz "nobe"
+  eclipse: eclípse
+```
+
+A voz lê a forma da direita; a legenda e o conferente Whisper usam a grafia normal.
+
+**Voicebox (opcional).** O [Voicebox](https://github.com/jamiepine/voicebox) é um estúdio de voz local e gratuito (código MIT) que roda vários motores (Chatterbox, Qwen3-TTS, TADA, Kokoro…). Para narrar por ele: instale o app ([voicebox.sh](https://voicebox.sh)), deixe-o aberto, rode `npm run voicebox-perfil` uma vez (cria o perfil "Doses de Saber" clonando a voz do canal de `vozes/canal/`) e use no roteiro `motor: voicebox` e `voz: Doses de Saber@chatterbox` (o que vem depois do `@` é o motor dentro do Voicebox). O conferente Whisper e o cache funcionam igual. Exemplo: `roteiros/aristarco-lua-short-vb.md`.
+
+`npm run sons` copia os 25 efeitos sonoros do kit CC0 para `public/sons/` (o instalador já faz).
 
 ## Com o Claude Code (os "agentes")
 
@@ -67,7 +79,7 @@ estudio/
 ├── roteiros/              um .md por vídeo (formato em roteiros/MODELO.md)
 ├── ferramentas/
 │   ├── narrar.py          roteiro → voz → narracao.wav + cenas.json
-│   ├── motores_voz.py     Chatterbox (+ conferente Whisper), Kokoro, Qwen3-TTS, ElevenLabs
+│   ├── motores_voz.py     Chatterbox (+ conferente Whisper), Voicebox, Kokoro, Qwen3-TTS, ElevenLabs
 │   ├── trilha.py          compõe a música do vídeo
 │   ├── sons.py            separa os efeitos sonoros do kit CC0
 │   ├── conferir.mjs       folha de contato antes do render
@@ -97,6 +109,7 @@ A legenda acende palavra por palavra com tempo estimado pelo tamanho de cada pal
 - Remotion: grátis para pessoa física e empresas de até 3 funcionários ([termos](https://www.remotion.dev/docs/license)).
 - Chatterbox (Resemble AI): MIT. Cada áudio leva a marca d'água inaudível Perth da Resemble.
 - Whisper / faster-whisper: MIT. Kokoro-82M e Qwen3-TTS: Apache 2.0.
+- Voicebox: código MIT; cada motor dentro dele tem a licença própria (TADA 3B: licença Llama 3.2, que pede o crédito "Built with Llama"; OmniVoice: não comercial, não use no canal).
 - Efeitos sonoros: SFX Kit by Wyzowl, CC0 1.0 (domínio público), via `@fastmotion/sfx`.
 - Trilha: composta pelo `trilha.py`, do canal.
 - Fontes EB Garamond e Inter: SIL Open Font License 1.1 (arquivos em `public/fontes/`).

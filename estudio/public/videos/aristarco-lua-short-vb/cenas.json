@@ -1,0 +1,247 @@
+{
+  "slug": "aristarco-lua-short-vb",
+  "titulo": "Como um grego mediu a Lua usando só uma sombra",
+  "subtitulo": "Aristarco de Samos · século III a.C.",
+  "motor": "voicebox",
+  "voz": "Doses de Saber@chatterbox",
+  "velocidade": 1.0,
+  "duracao": 68.773,
+  "audio": "videos/aristarco-lua-short-vb/narracao.wav",
+  "musica": "videos/aristarco-lua-short-vb/musica.wav",
+  "volume_musica": 0.14,
+  "fontes": [
+    "Aristarco de Samos, Sobre os tamanhos e distâncias do Sol e da Lua, hipótese 5 e proposição 17.",
+    "T. L. Heath, Aristarchus of Samos, the Ancient Copernicus. Oxford: Clarendon Press, 1913, pp. 353 e 409.",
+    "Arquimedes, O Contador de Areia (Psammites), cap. 1: a hipótese heliocêntrica de Aristarco.",
+    "Plutarco, Sobre a face que aparece no orbe da Lua, 6 (Moralia 923A): Cleantes e a acusação de impiedade.",
+    "Diâmetros atuais: Terra 12.742 km, Lua 3.474,8 km (NASA, Moon Fact Sheet)."
+  ],
+  "cenas": [
+    {
+      "id": "gancho",
+      "componente": "Gancho",
+      "inicio": 0.0,
+      "duracao": 8.924,
+      "texto": "Um grego mediu a Lua usando só uma sombra. Sem telescópio, sem calculadora e sem Wi-Fi. E em um minuto você vai entender como.",
+      "notas": [
+        "Frase gigante batendo palavra por palavra; tremor no \"sombra\"; três itens riscados de vermelho; etiqueta \"1 minuto\" com relógio."
+      ],
+      "frases": [
+        {
+          "texto": "Um grego mediu a Lua usando só uma sombra.",
+          "inicio": 0.0,
+          "fim": 3.069
+        },
+        {
+          "texto": "Sem telescópio, sem calculadora e sem Wi-Fi.",
+          "inicio": 3.169,
+          "fim": 6.109
+        },
+        {
+          "texto": "E em um minuto você vai entender como.",
+          "inicio": 6.209,
+          "fim": 8.674
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Telescópio? Só em 1608.",
+          "inicio": 3.169
+        }
+      ]
+    },
+    {
+      "id": "quem",
+      "componente": "Quem",
+      "inicio": 8.924,
+      "duracao": 6.209,
+      "texto": "Esse é Aristarco, de Samos. Profissão: olhar pro céu à noite e chamar isso de trabalho.",
+      "notas": [
+        "Placa com o nome batendo; crachá \"Profissão: olhar pro céu\"; carimbo \"Trabalho?\"."
+      ],
+      "frases": [
+        {
+          "texto": "Esse é Aristarco, de Samos.",
+          "inicio": 8.924,
+          "fim": 11.084
+        },
+        {
+          "texto": "Profissão: olhar pro céu à noite e chamar isso de trabalho.",
+          "inicio": 11.184,
+          "fim": 14.884
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "c. 310 – c. 230 a.C. Ninguém guardou a certidão.",
+          "inicio": 11.184
+        }
+      ]
+    },
+    {
+      "id": "eclipse",
+      "componente": "Eclipse",
+      "inicio": 15.134,
+      "duracao": 8.964,
+      "texto": "Então, meu nobre, repara no eclipse. A sombra da Terra cai em cima da Lua. E Aristarco apostou: essa sombra tem a largura de duas Luas.",
+      "notas": [
+        "Etiqueta \"Repara\"; a Lua entra na sombra; a câmera fecha; caneta circula \"2 Luas\"."
+      ],
+      "frases": [
+        {
+          "texto": "Então, meu nobre, repara no eclipse.",
+          "inicio": 15.134,
+          "fim": 17.668
+        },
+        {
+          "texto": "A sombra da Terra cai em cima da Lua.",
+          "inicio": 17.768,
+          "fim": 20.082
+        },
+        {
+          "texto": "E Aristarco apostou: essa sombra tem a largura de duas Luas.",
+          "inicio": 20.182,
+          "fim": 23.847
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Hipótese 5 do livro dele. Sim, ele numerava as hipóteses.",
+          "inicio": 20.182
+        }
+      ]
+    },
+    {
+      "id": "conta",
+      "componente": "Conta",
+      "inicio": 24.097,
+      "duracao": 10.36,
+      "texto": "Faz a conta comigo: a sombra afina com a distância, então a Terra é ainda maior. Mais um pouco de geometria e pronto: a Terra é umas três vezes mais larga que a Lua.",
+      "notas": [
+        "O cone afina (seta); três Luas caem atravessando a Terra; \"≈ 3×\" bate na tela."
+      ],
+      "frases": [
+        {
+          "texto": "Faz a conta comigo: a sombra afina com a distância, então a Terra é ainda maior.",
+          "inicio": 24.097,
+          "fim": 28.555
+        },
+        {
+          "texto": "Mais um pouco de geometria e pronto: a Terra é umas três vezes mais larga que a Lua.",
+          "inicio": 28.655,
+          "fim": 34.208
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "chute",
+      "componente": "Chute",
+      "inicio": 34.458,
+      "duracao": 9.173,
+      "texto": "Agora chuta aí: quanto dá com as sondas de hoje? 3,7. Errou por pouco, usando uma sombra. Tem gente que erra mais usando GPS.",
+      "notas": [
+        "Contagem regressiva 3-2-1 com relógio; \"3,7×\" com tambor e acerto; etiqueta de GPS \"Recalculando rota…\"."
+      ],
+      "frases": [
+        {
+          "texto": "Agora chuta aí: quanto dá com as sondas de hoje?",
+          "inicio": 34.458,
+          "fim": 37.313
+        },
+        {
+          "texto": "3,7.",
+          "inicio": 37.413,
+          "fim": 38.712
+        },
+        {
+          "texto": "Errou por pouco, usando uma sombra.",
+          "inicio": 38.812,
+          "fim": 41.041
+        },
+        {
+          "texto": "Tem gente que erra mais usando GPS.",
+          "inicio": 41.141,
+          "fim": 43.381
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "heresia",
+      "componente": "Heresia",
+      "inicio": 43.631,
+      "duracao": 16.875,
+      "texto": "E, segundo Arquimedes, ele ainda disse que a Terra gira em torno do Sol, uns dezoito séculos antes de Copérnico. O prêmio? O filósofo Cleantes achava que ele devia ser processado por impiedade. Spoiler: não há registro de que ele tenha sido processado. Mas a intenção conta.",
+      "notas": [
+        "Sol no centro e Terra em órbita; \"≈ 18 séculos antes de Copérnico\"; troféu \"O prêmio?\"; Cleantes entra apontando; carimbo \"Impiedade?\"; etiqueta \"Spoiler\"."
+      ],
+      "frases": [
+        {
+          "texto": "E, segundo Arquimedes, ele ainda disse que a Terra gira em torno do Sol, uns dezoito séculos antes de Copérnico.",
+          "inicio": 43.631,
+          "fim": 50.607
+        },
+        {
+          "texto": "O prêmio?",
+          "inicio": 50.707,
+          "fim": 51.287
+        },
+        {
+          "texto": "O filósofo Cleantes achava que ele devia ser processado por impiedade.",
+          "inicio": 51.387,
+          "fim": 55.407
+        },
+        {
+          "texto": "Spoiler: não há registro de que ele tenha sido processado.",
+          "inicio": 55.507,
+          "fim": 59.015
+        },
+        {
+          "texto": "Mas a intenção conta.",
+          "inicio": 59.115,
+          "fim": 60.255
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Fonte: Plutarco. Sim, a treta é antiga.",
+          "inicio": 51.387
+        }
+      ]
+    },
+    {
+      "id": "chamada",
+      "componente": "Chamada",
+      "inicio": 60.505,
+      "duracao": 8.167,
+      "texto": "Quer a parte dois, com a treta do Sol? Comenta Lua e manda pra quem ainda duvida que a Terra é redonda. Porque há mais de dois mil anos...",
+      "notas": [
+        "Caixa de comentário digitando \"Lua\"; \"Manda pra quem duvida\"; no fim volta para a noite do gancho (loop)."
+      ],
+      "frases": [
+        {
+          "texto": "Quer a parte dois, com a treta do Sol?",
+          "inicio": 60.505,
+          "fim": 62.994
+        },
+        {
+          "texto": "Comenta Lua e manda pra quem ainda duvida que a Terra é redonda.",
+          "inicio": 63.094,
+          "fim": 66.663
+        },
+        {
+          "texto": "Porque há mais de dois mil anos...",
+          "inicio": 66.763,
+          "fim": 68.573
+        }
+      ],
+      "apartes": []
+    }
+  ],
+  "trilha": {
+    "estilo": "curioso",
+    "bpm": 112.0,
+    "semente": 11
+  }
+}

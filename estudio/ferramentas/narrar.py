@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
-"""Gera a narração de um roteiro (Chatterbox, Qwen3-TTS, Kokoro ou ElevenLabs) e a linha do tempo das cenas.
+"""Gera a narração de um roteiro (Chatterbox, Voicebox, Qwen3-TTS, Kokoro ou ElevenLabs) e a linha do tempo das cenas.
 
 Uso:
-    python ferramentas/narrar.py roteiros/<slug>.md [--motor chatterbox|qwen|kokoro|elevenlabs] [--voz padrao] [--velocidade 1.0]
+    python ferramentas/narrar.py roteiros/<slug>.md [--motor chatterbox|voicebox|qwen|kokoro|elevenlabs] [--voz padrao] [--velocidade 1.0]
     python ferramentas/narrar.py roteiros/<slug>.md --sem-voz   # só apartes/notas/fontes, sem refazer a voz
     python ferramentas/narrar.py roteiros/<slug>.md --refazer "O prêmio"   # regrava só essa frase
+
+Pronúncia guiada: {Cleantes|Cleântes} no texto (ou "pronuncia:" no cabeçalho) faz a voz ler
+a segunda forma e a legenda mostrar a primeira.
 
 Cada frase gerada fica em cache/voz/: rodar de novo só grava as frases que mudaram.
 
@@ -87,8 +90,28 @@ def frases_de(texto: str) -> list[str]:
     texto = re.sub(r"\s+", " ", texto).strip()
     if not texto:
         return []
-    partes = re.split(r"(?<=[.!?…])\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9\"“(])", texto)
+    partes = re.split(r"(?<=[.!?…])\s+(?=[A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9\"“({])", texto)
     return [p.strip() for p in partes if p.strip()]
+
+
+# Pronúncia guiada: {escrito|falado}. A legenda mostra "escrito"; a voz lê "falado".
+GUIA = re.compile(r"\{([^{}|]+)\|([^{}]+)\}")
+
+
+def legenda_de(texto: str) -> str:
+    return GUIA.sub(r"\1", texto)
+
+
+def guiar_pronuncia(frase: str, pronuncia: dict | None) -> str:
+    """Troca as grafias de leitura: as do texto ({a|b}) e as do cabeçalho (pronuncia: {a: b}).
+    Ex.: nobre -> nóbri, para a voz não dizer "nobe"; a legenda continua "nobre"."""
+    f = GUIA.sub(r"\2", frase)
+    for escrito, falado in (pronuncia or {}).items():
+        escrito, falado = str(escrito), str(falado)
+        f = re.sub(rf"(?<!\w){re.escape(escrito)}(?!\w)", falado, f)
+        if escrito[:1].islower():  # começo de frase: "Spoiler" também vira "Spóiler"
+            f = re.sub(rf"(?<!\w){re.escape(escrito[:1].upper() + escrito[1:])}(?!\w)", falado[:1].upper() + falado[1:], f)
+    return f
 
 
 def para_fala(frase: str) -> str:
@@ -111,10 +134,11 @@ def para_fala(frase: str) -> str:
     return f
 
 
-def no_ambiente_do_chatterbox() -> None:
+def no_ambiente_do_chatterbox(modulo: str = "chatterbox") -> None:
     """O Chatterbox fixa versões de torch/numpy que brigam com o Kokoro e o Qwen,
-    então mora em .venv-chatterbox. Se este Python não tem o chatterbox, roda de novo lá."""
-    if importlib.util.find_spec("chatterbox") is not None:
+    então mora em .venv-chatterbox (junto com o conferente Whisper). Se este Python não tem
+    o módulo pedido, roda de novo lá."""
+    if importlib.util.find_spec(modulo) is not None:
         return
     for py in (RAIZ / ".venv-chatterbox" / "bin" / "python", RAIZ / ".venv-chatterbox" / "Scripts" / "python.exe"):
         if py.exists():
@@ -169,7 +193,7 @@ def atualizar_sem_voz(roteiro: dict, slug: str) -> None:
     if [c["id"] for c in roteiro["cenas"]] != [c["id"] for c in dados["cenas"]]:
         sys.exit("As cenas mudaram (ids ou ordem): narre de novo, sem --sem-voz.")
     for nova, velha in zip(roteiro["cenas"], dados["cenas"]):
-        if [f["texto"] for f in velha["frases"]] != frases_de(nova["texto"]):
+        if [f["texto"] for f in velha["frases"]] != [legenda_de(f) for f in frases_de(nova["texto"])]:
             sys.exit(f"A fala da cena '{nova['id']}' mudou: narre de novo, sem --sem-voz.")
         velha["notas"] = nova["notas"]
         velha["apartes"] = tempos_dos_apartes(nova["apartes"], velha["frases"], velha["inicio"], velha["inicio"] + velha["duracao"])
@@ -184,8 +208,8 @@ def atualizar_sem_voz(roteiro: dict, slug: str) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("roteiro", type=Path)
-    ap.add_argument("--motor", choices=["chatterbox", "qwen", "kokoro", "elevenlabs"], help="motor de voz (padrão: o do roteiro, ou chatterbox)")
-    ap.add_argument("--voz", help="chatterbox: padrao ou pasta em vozes/; qwen: pasta em vozes/; kokoro: pm_alex, pf_dora; elevenlabs: voice_id")
+    ap.add_argument("--motor", choices=["chatterbox", "voicebox", "qwen", "kokoro", "elevenlabs"], help="motor de voz (padrão: o do roteiro, ou chatterbox)")
+    ap.add_argument("--voz", help="chatterbox: padrao ou pasta em vozes/; voicebox: perfil ou perfil@motor; qwen: pasta em vozes/; kokoro: pm_alex, pf_dora; elevenlabs: voice_id")
     ap.add_argument("--velocidade", type=float)
     ap.add_argument("--pausa", type=float, help="silêncio entre cenas, em segundos")
     ap.add_argument("--rapido", action="store_true", help="qwen: modelo menor (0.6B), mais rápido e um pouco pior")
@@ -201,13 +225,17 @@ def main() -> None:
         atualizar_sem_voz(roteiro, slug)
         return
     motor_nome = args.motor or meta.get("motor", "chatterbox")
-    voz = args.voz or meta.get("voz") or {"chatterbox": "padrao", "qwen": "narrador", "kokoro": "pm_alex"}.get(motor_nome, "")
+    voz = args.voz or meta.get("voz") or {"chatterbox": "padrao", "voicebox": "Doses de Saber", "qwen": "narrador", "kokoro": "pm_alex"}.get(motor_nome, "")
+    if motor_nome == "voicebox" and (voz in ("", "padrao") or voz.startswith(("pm_", "pf_"))):
+        voz = "Doses de Saber"
     if motor_nome == "qwen" and voz.startswith(("pm_", "pf_")):
         voz = "narrador"
     if motor_nome == "chatterbox":
         if voz.startswith(("pm_", "pf_")):
             voz = "padrao"
         no_ambiente_do_chatterbox()
+    if motor_nome == "voicebox":
+        no_ambiente_do_chatterbox("faster_whisper")  # o conferente Whisper mora lá
     velocidade = args.velocidade or float(meta.get("velocidade", 1.0))
     pausa = args.pausa if args.pausa is not None else float(meta.get("pausa", 0.6))
     pausa_frase = float(meta.get("pausa_frase", 0.25))
@@ -225,18 +253,22 @@ def main() -> None:
     cache.mkdir(parents=True, exist_ok=True)
     ajuste = getattr(motor, "ASSINATURA", "")
 
+    pronuncia = meta.get("pronuncia") or {}
+    confere = hasattr(motor, "ouvinte")
+
     def sintetizar(frase: str) -> np.ndarray:
-        falado = para_fala(frase)
+        falado = para_fala(guiar_pronuncia(frase, pronuncia))
+        referencia = para_fala(legenda_de(frase))
         chave = hashlib.sha1(f"{motor_nome}|{voz}|{velocidade}|{ajuste}|{falado}".encode()).hexdigest()[:16]
         arq = cache / f"{chave}.wav"
-        refazer = any(r.lower() in frase.lower() for r in args.refazer)
+        refazer = any(r.lower() in legenda_de(frase).lower() for r in args.refazer)
         if arq.exists() and not refazer:
             audio, _ = sf.read(arq, dtype="float32")
             return audio
         semente_antes = getattr(motor, "semente", None)
         if refazer and semente_antes is not None:
             motor.semente = semente_antes + 100  # outras sementes: refazer não pode dar o mesmo áudio
-        audio = motor.sintetizar(falado)
+        audio = motor.sintetizar(falado, referencia) if confere else motor.sintetizar(falado)
         if semente_antes is not None:
             motor.semente = semente_antes
         # apara silêncio nas pontas: o ritmo fica por conta das pausas do roteiro
@@ -256,11 +288,11 @@ def main() -> None:
         for frase in frases_de(cena["texto"]):
             audio = sintetizar(frase)
             dur = len(audio) / TAXA
-            frases_saida.append({"texto": frase, "inicio": round(t, 3), "fim": round(t + dur, 3)})
+            frases_saida.append({"texto": legenda_de(frase), "inicio": round(t, 3), "fim": round(t + dur, 3)})
             faixa.append(audio)
             faixa.append(np.zeros(int(pausa_frase * TAXA), dtype=np.float32))
             t += dur + pausa_frase
-            print(f"  [{cena['id']}] {dur:5.2f}s  {frase[:70]}")
+            print(f"  [{cena['id']}] {dur:5.2f}s  {legenda_de(frase)[:70]}")
         # Cena sem narração (ex.: cartela de fontes) dura o que o roteiro pedir.
         minimo = float(meta.get("duracao_minima_cena", 2.5))
         if t - inicio < minimo:
@@ -277,7 +309,7 @@ def main() -> None:
                 "componente": cena["componente"],
                 "inicio": round(inicio, 3),
                 "duracao": round(t - inicio, 3),
-                "texto": cena["texto"],
+                "texto": legenda_de(cena["texto"]),
                 "notas": cena["notas"],
                 "frases": frases_saida,
                 "apartes": apartes_saida,
