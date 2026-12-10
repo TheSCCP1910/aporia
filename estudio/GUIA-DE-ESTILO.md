@@ -17,6 +17,12 @@ A base é o **Ampulheta**: documentário do começo ao fim, personagens humanos 
 | The Infographics Show | Volume e regularidade, com formato fixo que permite produzir em lote | Pipeline padronizado: roteiro → `narrar` → `render`; elenco e cenários reaproveitáveis |
 | Sam O'Nella | Traço simples e roteiro absurdo que, mesmo assim, explica | Personagens simples o bastante para animar rápido; comparações absurdas e exatas |
 
+## Marca: Doses de Saber
+
+- **Nome do canal:** Doses de Saber. **Selo:** Platão (retrato de Silânion) num sol de raios amarelos, aro índigo. Nome em EB Garamond ExtraBold com "SABER" na tarja amarela.
+- Peças prontas em `marca/` (avatar, banner do YouTube, vertical do TikTok, logotipo): veja `marca/README.md`. Para mudar, edite `ferramentas/logo.mjs` e rode `npm run logo`.
+- O Platão dos vídeos é `elenco.platao`, com as mesmas cores do selo.
+
 ## Visual
 
 - **Vetor plano, sem contorno.** Volume por sombra lateral (mesma cor, mais escura), nunca por traço preto.
