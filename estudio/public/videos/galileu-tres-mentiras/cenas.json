@@ -1,0 +1,225 @@
+{
+  "slug": "galileu-tres-mentiras",
+  "titulo": "3 mentiras que te contaram sobre Galileu",
+  "subtitulo": "Short derivado do documentário Galileu: mito x fato",
+  "motor": "chatterbox",
+  "voz": "padrao",
+  "velocidade": 1.0,
+  "duracao": 61.942,
+  "audio": "videos/galileu-tres-mentiras/narracao.wav",
+  "musica": "videos/galileu-tres-mentiras/musica.wav",
+  "volume_musica": 0.14,
+  "fontes": [
+    "Atas do interrogatório de 21/6/1633, sentença e abjuração de 22/6/1633: Le Opere di Galileo Galilei, ed. A. Favaro, vol. XIX.",
+    "M. A. Finocchiaro, The Galileo Affair: A Documentary History. Berkeley: University of California Press, 1989.",
+    "M. A. Finocchiaro, 'Prison and Torture as False but Well-Founded Myths', em Science, Method, and Argument in Galileo. Cham: Springer, 2021, 253-263.",
+    "G. Baretti, The Italian Library. Londres, 1757, p. 52 (primeira menção impressa de 'Eppur si muove').",
+    "A. Fantoli, Galileo: For Copernicanism and for the Church. 3ª ed. Vaticano: Vatican Observatory, 2003.",
+    "Giordano Bruno: sentença de 8/2/1600 e execução no Campo de' Fiori, 17/2/1600 (L. Firpo, Il processo di Giordano Bruno, 1993)."
+  ],
+  "cenas": [
+    {
+      "id": "gancho",
+      "componente": "Gancho",
+      "inicio": 0.0,
+      "duracao": 4.657,
+      "texto": "Te contaram três mentiras sobre Galileu. E a verdade é bem mais estranha.",
+      "notas": [
+        "Galileu no centro; três etiquetas MENTIRA caem batendo, uma a uma; contador 1-2-3; \"a verdade\" com ponto de interrogação."
+      ],
+      "frases": [
+        {
+          "texto": "Te contaram três mentiras sobre Galileu.",
+          "inicio": 0.0,
+          "fim": 2.31
+        },
+        {
+          "texto": "E a verdade é bem mais estranha.",
+          "inicio": 2.41,
+          "fim": 4.407
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "fogueira",
+      "componente": "Fogueira",
+      "inicio": 4.657,
+      "duracao": 10.438,
+      "texto": "Mentira um: Galileu morreu na fogueira. Não. Ele morreu de velho, em casa, aos setenta e sete anos. Quem foi queimado foi Giordano Bruno, em 1600. Outro processo, outra história.",
+      "notas": [
+        "Fogueira desenhada; Galileu entra, olha e dá meia-volta; carimbo LENDA; vela e \"77 anos, em casa\"; Bruno aparece em silhueta com \"Roma, 1600\"."
+      ],
+      "frases": [
+        {
+          "texto": "Mentira um: Galileu morreu na fogueira.",
+          "inicio": 4.657,
+          "fim": 6.754
+        },
+        {
+          "texto": "Não.",
+          "inicio": 6.854,
+          "fim": 7.281
+        },
+        {
+          "texto": "Ele morreu de velho, em casa, aos setenta e sete anos.",
+          "inicio": 7.381,
+          "fim": 10.431
+        },
+        {
+          "texto": "Quem foi queimado foi Giordano Bruno, em 1600.",
+          "inicio": 10.531,
+          "fim": 13.276
+        },
+        {
+          "texto": "Outro processo, outra história.",
+          "inicio": 13.376,
+          "fim": 14.845
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Sentença em 8 de fevereiro de 1600. Fogueira nove dias depois, no Campo de' Fiori.",
+          "inicio": 10.531
+        }
+      ]
+    },
+    {
+      "id": "tortura",
+      "componente": "Tortura",
+      "inicio": 15.095,
+      "duracao": 12.376,
+      "texto": "Mentira dois: ele foi torturado. A ata de 21 de junho de 1633 conta outra coisa. Ameaçaram, sim. E ele respondeu: estou nas mãos de vocês, façam o que quiserem. E foi mandado de volta.",
+      "notas": [
+        "Ata de 21/6/1633 batendo na tela; marca-texto em \"façam o que quiserem\"; carimbo LENDA em \"torturado\" e FATO em \"ameaçado\"."
+      ],
+      "frases": [
+        {
+          "texto": "Mentira dois: ele foi torturado.",
+          "inicio": 15.095,
+          "fim": 17.059
+        },
+        {
+          "texto": "A ata de 21 de junho de 1633 conta outra coisa.",
+          "inicio": 17.159,
+          "fim": 21.3
+        },
+        {
+          "texto": "Ameaçaram, sim.",
+          "inicio": 21.4,
+          "fim": 22.602
+        },
+        {
+          "texto": "E ele respondeu: estou nas mãos de vocês, façam o que quiserem.",
+          "inicio": 22.702,
+          "fim": 25.904
+        },
+        {
+          "texto": "E foi mandado de volta.",
+          "inicio": 26.004,
+          "fim": 27.221
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "A sentença fala em \"exame rigoroso\", jargão da época para tortura. Daí o mito.",
+          "inicio": 21.4
+        }
+      ]
+    },
+    {
+      "id": "eppur",
+      "componente": "Eppur",
+      "inicio": 27.471,
+      "duracao": 11.243,
+      "texto": "Mentira três: ele bateu o pé e disse: Eppur si muove. Ninguém registrou isso na época. A frase aparece impressa pela primeira vez em 1757, cento e vinte e quatro anos depois.",
+      "notas": [
+        "Galileu bate o pé; a imagem congela e vira recorte; contador 1633 → 1757; carimbo LENDA; \"124 anos depois\"."
+      ],
+      "frases": [
+        {
+          "texto": "Mentira três: ele bateu o pé e disse: Eppur si muove.",
+          "inicio": 27.471,
+          "fim": 30.651
+        },
+        {
+          "texto": "Ninguém registrou isso na época.",
+          "inicio": 30.751,
+          "fim": 32.323
+        },
+        {
+          "texto": "A frase aparece impressa pela primeira vez em 1757, cento e vinte e quatro anos depois.",
+          "inicio": 32.423,
+          "fim": 38.463
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "verdade",
+      "componente": "Verdade",
+      "inicio": 38.713,
+      "duracao": 14.325,
+      "texto": "Agora, meu nobre, a verdade estranha. Ele foi condenado, sim. Por um papa que era amigo dele, Urbano VIII, que, segundo muitos historiadores, se sentiu ridicularizado no livro. Galileu abjurou de joelhos e passou os últimos oito anos em prisão domiciliar.",
+      "notas": [
+        "Carimbo FATO \"condenado\"; Urbano VIII com coração partido (\"amigo\"); o Diálogo com Simplício; Galileu de joelhos; casa com grade \"prisão domiciliar · 8 anos\"."
+      ],
+      "frases": [
+        {
+          "texto": "Agora, meu nobre, a verdade estranha.",
+          "inicio": 38.713,
+          "fim": 40.534
+        },
+        {
+          "texto": "Ele foi condenado, sim.",
+          "inicio": 40.634,
+          "fim": 42.166
+        },
+        {
+          "texto": "Por um papa que era amigo dele, Urbano VIII, que, segundo muitos historiadores, se sentiu ridicularizado no livro.",
+          "inicio": 42.266,
+          "fim": 48.509
+        },
+        {
+          "texto": "Galileu abjurou de joelhos e passou os últimos oito anos em prisão domiciliar.",
+          "inicio": 48.609,
+          "fim": 52.788
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "chamada",
+      "componente": "Chamada",
+      "inicio": 53.038,
+      "duracao": 8.804,
+      "texto": "O julgamento inteiro, com os documentos, está no vídeo longo do canal. Comenta Galileu e manda pra quem ainda acha que ele foi queimado. Afinal...",
+      "notas": [
+        "Capa do documentário completo; caixa de comentário digitando \"Galileu\"; \"Manda pra quem acha que foi fogueira\"; volta para o gancho (loop)."
+      ],
+      "frases": [
+        {
+          "texto": "O julgamento inteiro, com os documentos, está no vídeo longo do canal.",
+          "inicio": 53.038,
+          "fim": 56.773
+        },
+        {
+          "texto": "Comenta Galileu e manda pra quem ainda acha que ele foi queimado.",
+          "inicio": 56.873,
+          "fim": 60.11
+        },
+        {
+          "texto": "Afinal...",
+          "inicio": 60.21,
+          "fim": 61.742
+        }
+      ],
+      "apartes": []
+    }
+  ],
+  "trilha": {
+    "estilo": "misterio",
+    "bpm": 110.0,
+    "semente": 7
+  }
+}

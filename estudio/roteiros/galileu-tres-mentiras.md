@@ -46,7 +46,7 @@ Mentira dois: ele foi torturado. A ata de 21 de junho de 1633 conta outra coisa.
 
 ## eppur | Eppur
 > Galileu bate o pé; a imagem congela e vira recorte; contador 1633 → 1757; carimbo LENDA; "124 anos depois".
-Mentira três: ele bateu o pé e disse Eppur si muove. Ninguém registrou isso na época. A frase aparece impressa pela primeira vez em 1757, cento e vinte e quatro anos depois.
+Mentira três: ele bateu o pé e disse: Eppur si muove. Ninguém registrou isso na época. A frase aparece impressa pela primeira vez em 1757, cento e vinte e quatro anos depois.
 
 ## verdade | Verdade
 > Carimbo FATO "condenado"; Urbano VIII com coração partido ("amigo"); o Diálogo com Simplício; Galileu de joelhos; casa com grade "prisão domiciliar · 8 anos".

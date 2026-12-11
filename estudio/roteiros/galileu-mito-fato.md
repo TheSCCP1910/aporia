@@ -85,6 +85,7 @@ fontes:
   - "M. Artigas e W. R. Shea, Galileo in Rome. Oxford: Oxford University Press, 2003."
   - "D. Sobel, Galileo's Daughter. Nova York: Walker, 1999 (cartas de Maria Celeste)."
   - "G. Baretti, The Italian Library. Londres, 1757, p. 52; M. Livio, Galileo and the Science Deniers. Nova York: Simon & Schuster, 2020 ('Eppur si muove' e a pintura)."
+  - "L. Firpo, Il processo di Giordano Bruno, org. D. Quaglioni. Roma: Salerno Editrice, 1993."
   - "J. Milton, Areopagitica (1644)."
   - "João Paulo II, Discurso à Pontifícia Academia das Ciências, 31/10/1992 (vatican.va)."
   - "J. Bradley, Philosophical Transactions 35 (1729); F. W. Bessel, paralaxe de 61 Cygni (1838)."
