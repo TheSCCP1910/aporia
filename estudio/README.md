@@ -40,7 +40,7 @@ npm run render -- <slug>                      # 16:9 e 9:16 em out/, volume em -
 npm run render -- <slug> 9x16                 # só o vertical
 ```
 
-Opções da narração (ou no cabeçalho do roteiro): `--motor chatterbox|voicebox|kokoro|qwen|elevenlabs`, `--voz`, `--velocidade 0.95`, `--pausa 0.4`. Cada frase do Chatterbox é ouvida pelo Whisper e refeita (até 4 vezes) se faltar ou sobrar palavra; o que restar aparece como `ATENÇÃO` no terminal. Cada frase gerada fica em `cache/voz/` (fora do git): rodar de novo só grava o que mudou. Não acelere o Chatterbox (`velocidade` diferente de 1.0 estica o áudio e a voz fica metálica); para ritmo, encurte frases e pausas.
+Opções da narração (ou no cabeçalho do roteiro): `--motor chatterbox|voicebox|kokoro|qwen|elevenlabs`, `--voz`, `--velocidade 0.95`, `--pausa 0.4`. Cada frase do Chatterbox é ouvida pelo Whisper e refeita (até 4 vezes) se faltar ou sobrar palavra; o que restar aparece como `ATENÇÃO` no terminal. Cada frase gerada fica em `cache/voz/` (fora do git): rodar de novo só grava o que mudou. Não acelere o Chatterbox (`velocidade` diferente de 1.0 estica o áudio e a voz fica metálica); para ritmo, encurte frases e pausas. Cena sem fala (cartela de fontes) dura `duracao_minima_cena` (2,5 s); para uma cena específica, use no cabeçalho `duracao_cena: {fontes: 9}`.
 
 **Pronúncia guiada.** Quando a voz erra uma palavra, escreva como se lê e deixe a legenda certa: no texto, `{Cleantes|Cleântes}`; para o vídeo todo, no cabeçalho:
 
