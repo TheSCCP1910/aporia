@@ -3,5 +3,6 @@
 import { Capitulo, Chamada, Fontes, Titulo } from "./cenas-comuns";
 import { cenasC1 } from "./cenas-c1";
 import { cenasC2 } from "./cenas-c2";
+import { cenasC4 } from "./cenas-c4";
 
-export const cenas = { Titulo, Capitulo, Chamada, Fontes, ...cenasC1, ...cenasC2 };
+export const cenas = { Titulo, Capitulo, Chamada, Fontes, ...cenasC1, ...cenasC2, ...cenasC4 };
