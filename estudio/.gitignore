@@ -11,3 +11,5 @@ out
 __pycache__/
 public/videos/*/musica.wav
 cache/
+# narração de vídeo longo (55 MB): fica fora do git; cópia nos arquivos do projeto
+public/videos/galileu-mito-fato/narracao.wav
