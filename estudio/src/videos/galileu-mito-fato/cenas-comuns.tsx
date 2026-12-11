@@ -171,7 +171,7 @@ export const Chamada: React.FC<PropsCena> = ({ cena }) => {
       </Item>
       <Som nome="digitar" em={tB} volume={0.4} />
       <Som nome="digitar" em={tS} volume={0.4} />
-      <Rotulo x={1500} y={770} em={t(4, "mais votado")} ate={tComp - 0.1} texto="o mais votado vira vídeo" cor="caneta" tamanho={40} giro={-4} />
+      <Rotulo x={1570} y={790} em={t(4, "mais votado")} ate={tComp - 0.1} texto="o mais votado vira vídeo" cor="caneta" tamanho={40} giro={-4} />
       <Item x={1480} y={775} em={tComp} som="batida" giro={-3}>
         <div style={{ display: "flex", alignItems: "center", gap: 20, background: cores.destaque, padding: "18px 34px", borderRadius: 16, boxShadow: `6px 8px 0 rgba(0,0,0,0.35), 0 0 ${40 * brilho}px rgba(255,210,63,0.8)` }}>
           <IconeCompartilhar tamanho={70} cor="#1a1424" />
