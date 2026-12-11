@@ -99,7 +99,7 @@ const DuasVersoes: React.FC<PropsCena> = ({ cena }) => {
   const tVende = t(4);
   return (
     <Palco169 fundo={<Mesa />}>
-      <Letreiro x={960} y={150} em={t(0, "duas versões")} texto="2 versões" tamanho={110} />
+      <Letreiro x={960} y={150} em={t(0) + 0.25} texto="2 versões" tamanho={110} />
       <Item x={520} y={520} em={t(1)} giro={-4} som="swipe" queda>
         <Recorte largura={720} jornal="O LIVRE-PENSADOR" manchete={"A Igreja contra a ciência"} sub="Gênio queimado pela Inquisição!" tamanho={70} />
       </Item>
@@ -466,6 +466,7 @@ const Venus: React.FC<PropsCena> = ({ cena }) => {
   ];
   return (
     <Palco169 fundo={<Mesa />}>
+      <Letreiro x={960} y={470} em={t(0) + 0.2} ate={t(0, "Vênus tem fases") - 0.1} texto="Fim de 1610" tamanho={120} />
       {fases.map((p, i) => (
         <Item key={i} x={960 + (i - 1.5) * 230} y={160} em={t(0, "Vênus tem fases") + i * 0.18} som="pop" volume={0.2}>
           <svg width={170} height={170}>

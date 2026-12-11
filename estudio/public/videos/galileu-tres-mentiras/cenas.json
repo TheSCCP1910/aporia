@@ -5,7 +5,7 @@
   "motor": "chatterbox",
   "voz": "padrao",
   "velocidade": 1.0,
-  "duracao": 61.942,
+  "duracao": 61.14,
   "audio": "videos/galileu-tres-mentiras/narracao.wav",
   "musica": "videos/galileu-tres-mentiras/musica.wav",
   "volume_musica": 0.14,
@@ -192,7 +192,7 @@
       "id": "chamada",
       "componente": "Chamada",
       "inicio": 53.038,
-      "duracao": 8.804,
+      "duracao": 8.002,
       "texto": "O julgamento inteiro, com os documentos, está no vídeo longo do canal. Comenta Galileu e manda pra quem ainda acha que ele foi queimado. Afinal...",
       "notas": [
         "Capa do documentário completo; caixa de comentário digitando \"Galileu\"; \"Manda pra quem acha que foi fogueira\"; volta para o gancho (loop)."
@@ -211,7 +211,7 @@
         {
           "texto": "Afinal...",
           "inicio": 60.21,
-          "fim": 61.742
+          "fim": 60.94
         }
       ],
       "apartes": []

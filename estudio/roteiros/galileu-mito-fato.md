@@ -392,7 +392,7 @@ No fim, o caso Galileu não é a guerra da ciência contra a fé, nem a históri
 
 ## chamada | Chamada
 > CTA em forma de enquete: "Parte 2: vocês decidem". Dois cartões, 1 · BRUNO (frade dominicano, fogo pequeno, "foi mesmo para a fogueira, 1600") e 2 · SÓCRATES (cálice de cicuta, "condenado por Atenas, 399 a.C."), com "OU" no meio. A caixa de comentário digita "Bruno", apaga, digita "Sócrates" (indecisão de quem lê). Etiqueta "Compartilha!"; Galileu acena.
-Agora, quem escolhe a parte dois são vocês. Opção um: Giordano Bruno, o homem que foi mesmo para a fogueira. Opção dois: Sócrates, o filósofo que Atenas condenou à morte. Comenta Bruno ou Sócrates aqui embaixo. O mais votado vira o próximo vídeo. E compartilha com aquele amigo que ainda acha que Galileu foi queimado. Até a próxima, meu nobre.
+Agora, quem escolhe a parte dois são vocês. Opção um: Giordano Bruno, o homem que foi mesmo para a fogueira. Opção dois: Sócrates, o filósofo que {Atenas|Atênas} condenou à morte. Comenta Bruno ou Sócrates aqui embaixo. O mais votado vira o próximo vídeo. E compartilha com aquele amigo que ainda acha que Galileu foi queimado. Até a próxima, meu nobre.
 
 ## fontes | Fontes
 > Cartela de fontes, sem narração.

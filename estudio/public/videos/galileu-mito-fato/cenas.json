@@ -1,0 +1,2700 @@
+{
+  "slug": "galileu-mito-fato",
+  "titulo": "Galileu x Igreja: o julgamento que te contaram errado",
+  "subtitulo": "Os processos de 1616 e 1633, lidos nos documentos",
+  "motor": "chatterbox",
+  "voz": "padrao",
+  "velocidade": 1.0,
+  "duracao": 1184.531,
+  "audio": "videos/galileu-mito-fato/narracao.wav",
+  "musica": "videos/galileu-mito-fato/musica.wav",
+  "volume_musica": 0.1,
+  "fontes": [
+    "Galileu, Carta a Benedetto Castelli, 21/12/1613, em Le Opere di Galileo Galilei, ed. A. Favaro, Edizione Nazionale (Florença: Barbèra, 1890-1909), vol. V; original autógrafo: Royal Society, EL/G1/1.",
+    "M. Camerota, F. Giudice e S. Ricciardo, 'The reappearance of Galileo's original Letter to Benedetto Castelli', Notes and Records of the Royal Society 73 (2019): 11-28.",
+    "Galileu, Carta à grã-duquesa Cristina de Lorena (1615), Opere V (a frase atribuída ao cardeal Baronio).",
+    "R. Belarmino, Carta a P. A. Foscarini, 12/4/1615, Opere XII, 171-172.",
+    "Parecer dos consultores do Santo Ofício, 24/2/1616; minuta do preceito de 26/2/1616; decreto da Congregação do Índice, 5/3/1616; atestado de Belarmino, 26/5/1616: Opere XIX.",
+    "Galileu, Il Saggiatore (1623), Opere VI; Dialogo sopra i due massimi sistemi del mondo (1632), Opere VII, Quarta Jornada (marés; Kepler e as 'fanciullezze').",
+    "Atas dos interrogatórios de 12/4, 30/4, 10/5 e 21/6/1633; decisão de 16/6/1633; sentença e abjuração de 22/6/1633: Opere XIX.",
+    "S. Pagano (org.), I documenti vaticani del processo di Galileo Galilei (1611-1741). Cidade do Vaticano: Archivio Segreto Vaticano, 2009.",
+    "M. A. Finocchiaro, The Galileo Affair: A Documentary History. Berkeley: University of California Press, 1989.",
+    "M. A. Finocchiaro, Retrying Galileo, 1633-1992. Berkeley: University of California Press, 2005.",
+    "M. A. Finocchiaro, 'Prison and Torture as False but Well-Founded Myths', em Science, Method, and Argument in Galileo. Cham: Springer, 2021, 253-263.",
+    "A. Fantoli, Galileo: For Copernicanism and for the Church. 3ª ed. Vaticano: Vatican Observatory, 2003.",
+    "J. L. Heilbron, Galileo. Oxford: Oxford University Press, 2010; The Sun in the Church. Cambridge (MA): Harvard University Press, 1999.",
+    "M. Artigas e W. R. Shea, Galileo in Rome. Oxford: Oxford University Press, 2003.",
+    "D. Sobel, Galileo's Daughter. Nova York: Walker, 1999 (cartas de Maria Celeste).",
+    "G. Baretti, The Italian Library. Londres, 1757, p. 52; M. Livio, Galileo and the Science Deniers. Nova York: Simon & Schuster, 2020 ('Eppur si muove' e a pintura).",
+    "L. Firpo, Il processo di Giordano Bruno, org. D. Quaglioni. Roma: Salerno Editrice, 1993.",
+    "J. Milton, Areopagitica (1644).",
+    "João Paulo II, Discurso à Pontifícia Academia das Ciências, 31/10/1992 (vatican.va).",
+    "J. Bradley, Philosophical Transactions 35 (1729); F. W. Bessel, paralaxe de 61 Cygni (1838).",
+    "Museo Galileo (Florença): sentença de 1633 e dedo médio de Galileu (Inv. 2432)."
+  ],
+  "cenas": [
+    {
+      "id": "gancho",
+      "componente": "Gancho",
+      "inicio": 0.0,
+      "duracao": 9.31,
+      "texto": "Galileu nunca disse a frase mais famosa da vida dele. Ele não foi queimado, não foi torturado e não morreu numa masmorra. E, mesmo assim, foi condenado pela Inquisição.",
+      "notas": [
+        "Fundo escuro com textura de papel. Texto gigante batendo palavra a palavra: \"GALILEU NUNCA DISSE\". Em seguida, \"Eppur si muove\" em letra de manuscrito leva o carimbo vermelho LENDA (tremor). Na 2ª frase, três recortes surgem e levam X: fogueira, instrumento de tortura (silhueta), grade de masmorra. Na 3ª, o carimbo amarelo FATO cai sobre \"CONDENADO\"."
+      ],
+      "frases": [
+        {
+          "texto": "Galileu nunca disse a frase mais famosa da vida dele.",
+          "inicio": 0.0,
+          "fim": 2.499
+        },
+        {
+          "texto": "Ele não foi queimado, não foi torturado e não morreu numa masmorra.",
+          "inicio": 2.699,
+          "fim": 5.986
+        },
+        {
+          "texto": "E, mesmo assim, foi condenado pela Inquisição.",
+          "inicio": 6.186,
+          "fim": 8.76
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Fato é fato. Lenda é lenda.",
+          "inicio": 6.186
+        }
+      ]
+    },
+    {
+      "id": "duasversoes",
+      "componente": "DuasVersoes",
+      "inicio": 9.31,
+      "duracao": 13.312,
+      "texto": "Essa história costuma chegar em duas versões. Na primeira, a Igreja odiava a ciência e queimou um gênio. Na segunda, Galileu era um arrogante que mereceu o castigo. As duas estão erradas. E as duas vendem muito bem.",
+      "notas": [
+        "Tela dividida em duas manchetes de jornal recortadas: à esquerda \"A IGREJA CONTRA A CIÊNCIA\" (com uma fogueira estilizada); à direita \"GALILEU MERECEU\" (com um dedo em riste). Na última frase, a caneta vermelha risca as duas e escreve \"ERRADO\" nas duas."
+      ],
+      "frases": [
+        {
+          "texto": "Essa história costuma chegar em duas versões.",
+          "inicio": 9.31,
+          "fim": 11.7
+        },
+        {
+          "texto": "Na primeira, a Igreja odiava a ciência e queimou um gênio.",
+          "inicio": 11.9,
+          "fim": 15.135
+        },
+        {
+          "texto": "Na segunda, Galileu era um arrogante que mereceu o castigo.",
+          "inicio": 15.335,
+          "fim": 18.411
+        },
+        {
+          "texto": "As duas estão erradas.",
+          "inicio": 18.611,
+          "fim": 20.08
+        },
+        {
+          "texto": "E as duas vendem muito bem.",
+          "inicio": 20.28,
+          "fim": 22.072
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "arquivo",
+      "componente": "Arquivo",
+      "inicio": 22.622,
+      "duracao": 16.076,
+      "texto": "A boa notícia é que aqui não precisamos de opinião. Os papéis do processo existem, foram publicados, e o próprio Arquivo do Vaticano lançou uma edição deles em 2009. Então o plano é este: abrir a pasta, ler os documentos e carimbar cada história. Fato, lenda ou briga de historiador.",
+      "notas": [
+        "A pasta de processo (case file) \"SANCTUM OFFICIUM · PROCESSO GALILEI\" cai na mesa com batida e se abre. Fichas deslizam para fora: sentença, abjuração, cartas, atas. Capa do livro de Pagano (2009) como recorte. Na última frase, os três carimbos aparecem lado a lado: FATO, LENDA, EM DEBATE."
+      ],
+      "frases": [
+        {
+          "texto": "A boa notícia é que aqui não precisamos de opinião.",
+          "inicio": 22.622,
+          "fim": 25.159
+        },
+        {
+          "texto": "Os papéis do processo existem, foram publicados, e o próprio Arquivo do Vaticano lançou uma edição deles em 2009.",
+          "inicio": 25.359,
+          "fim": 31.629
+        },
+        {
+          "texto": "Então o plano é este: abrir a pasta, ler os documentos e carimbar cada história.",
+          "inicio": 31.829,
+          "fim": 36.112
+        },
+        {
+          "texto": "Fato, lenda ou briga de historiador.",
+          "inicio": 36.312,
+          "fim": 38.148
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Sergio Pagano (org.), Arquivo Secreto Vaticano, 2009.",
+          "inicio": 25.359
+        }
+      ]
+    },
+    {
+      "id": "titulo",
+      "componente": "Titulo",
+      "inicio": 38.698,
+      "duracao": 2.85,
+      "texto": "",
+      "notas": [
+        "Abertura: título e subtítulo do vídeo sobre a pasta fechada. Trilha sobe."
+      ],
+      "frases": [],
+      "apartes": []
+    },
+    {
+      "id": "cap1",
+      "componente": "Capitulo",
+      "inicio": 41.548,
+      "duracao": 2.85,
+      "texto": "",
+      "notas": [
+        "Aba de pasta: \"1 · O homem da luneta\". Sem narração."
+      ],
+      "frases": [],
+      "apartes": []
+    },
+    {
+      "id": "pisa",
+      "componente": "Pisa",
+      "inicio": 44.398,
+      "duracao": 16.518,
+      "texto": "Então, meu nobre, este é Galileu Galilei. Nasceu em Pisa, em 1564. Começou medicina, largou, e virou professor de matemática. Passou dezoito anos em Pádua, na República de Veneza, completando o salário com alunos particulares e uma pequena oficina de instrumentos.",
+      "notas": [
+        "Mapa da Itália em papel recortado. Alfinete vermelho em Pisa (1564), linha tracejada até Pádua (1592-1610). Galileu jovem (cabelo e barba ruivos) acena na apresentação. Na frase dos alunos, Galileu com uma bússola geométrica e um caderno de contas."
+      ],
+      "frases": [
+        {
+          "texto": "Então, meu nobre, este é Galileu Galilei.",
+          "inicio": 44.398,
+          "fim": 46.684
+        },
+        {
+          "texto": "Nasceu em Pisa, em 1564.",
+          "inicio": 46.884,
+          "fim": 49.42
+        },
+        {
+          "texto": "Começou medicina, largou, e virou professor de matemática.",
+          "inicio": 49.62,
+          "fim": 53.146
+        },
+        {
+          "texto": "Passou dezoito anos em Pádua, na República de Veneza, completando o salário com alunos particulares e uma pequena oficina de instrumentos.",
+          "inicio": 53.346,
+          "fim": 60.366
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Como filho mais velho, ainda pagava o dote das irmãs. A astronomia veio depois dos boletos.",
+          "inicio": 53.346
+        }
+      ]
+    },
+    {
+      "id": "torre",
+      "componente": "Torre",
+      "inicio": 60.916,
+      "duracao": 16.18,
+      "texto": "Desse tempo vem a primeira lenda: a de que ele jogou duas bolas do alto da Torre de Pisa para provar que caem juntas. Quem conta é o discípulo Vincenzo Viviani, décadas depois. O próprio Galileu nunca descreveu esse espetáculo. Pode ter acontecido, mas não sobrou outra testemunha.",
+      "notas": [
+        "Torre de Pisa em silhueta, inclinada, duas bolas caindo lado a lado. Recorte do livro de Viviani com marca-texto. Carimbo índigo EM DEBATE sobre a frase \"Jogou bolas da Torre de Pisa\"."
+      ],
+      "frases": [
+        {
+          "texto": "Desse tempo vem a primeira lenda: a de que ele jogou duas bolas do alto da Torre de Pisa para provar que caem juntas.",
+          "inicio": 60.916,
+          "fim": 66.457
+        },
+        {
+          "texto": "Quem conta é o discípulo Vincenzo Viviani, décadas depois.",
+          "inicio": 66.657,
+          "fim": 70.027
+        },
+        {
+          "texto": "O próprio Galileu nunca descreveu esse espetáculo.",
+          "inicio": 70.227,
+          "fim": 73.338
+        },
+        {
+          "texto": "Pode ter acontecido, mas não sobrou outra testemunha.",
+          "inicio": 73.538,
+          "fim": 76.546
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "luneta",
+      "componente": "Luneta",
+      "inicio": 77.096,
+      "duracao": 18.585,
+      "texto": "Segunda lenda: Galileu não inventou o telescópio. Em 1608, um fabricante de óculos holandês, Hans Lipperhey, já tentava patentear um. Galileu ouviu falar, construiu o dele e foi melhorando, até chegar a umas vinte vezes de aumento. O mérito dele foi outro: apontar para o céu, olhar com método e publicar tudo.",
+      "notas": [
+        "Recorte de um pedido de patente holandês (1608) com o nome Lipperhey. Uma luneta simples cresce e vira a de Galileu; contador sobe \"3x\" → \"20x\". Carimbo LENDA sobre \"Galileu inventou o telescópio\"."
+      ],
+      "frases": [
+        {
+          "texto": "Segunda lenda: Galileu não inventou o telescópio.",
+          "inicio": 77.096,
+          "fim": 79.956
+        },
+        {
+          "texto": "Em 1608, um fabricante de óculos holandês, Hans Lipperhey, já tentava patentear um.",
+          "inicio": 80.156,
+          "fim": 86.348
+        },
+        {
+          "texto": "Galileu ouviu falar, construiu o dele e foi melhorando, até chegar a umas vinte vezes de aumento.",
+          "inicio": 86.548,
+          "fim": 90.932
+        },
+        {
+          "texto": "O mérito dele foi outro: apontar para o céu, olhar com método e publicar tudo.",
+          "inicio": 91.132,
+          "fim": 95.132
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Um inglês, Thomas Harriot, desenhou a Lua na luneta meses antes. Não publicou. Moral: publica.",
+          "inicio": 91.132
+        }
+      ]
+    },
+    {
+      "id": "mensageiro",
+      "componente": "Mensageiro",
+      "inicio": 95.682,
+      "duracao": 14.836,
+      "texto": "Em março de 1610, ele publicou um livrinho chamado O Mensageiro das Estrelas. A Lua tinha montanhas. A Via Láctea era um monte de estrelas. E Júpiter tinha quatro luas girando em volta dele. Ou seja: nem tudo no céu girava em torno da Terra.",
+      "notas": [
+        "Capa recortada do \"Sidereus Nuncius\" (Veneza, 1610). Desenhos da Lua com montanhas e sombras; a Via Láctea se desfaz em estrelas; Júpiter com quatro pontinhos que mudam de posição noite após noite (calendário de 4 noites)."
+      ],
+      "frases": [
+        {
+          "texto": "Em março de 1610, ele publicou um livrinho chamado O Mensageiro das Estrelas.",
+          "inicio": 95.682,
+          "fim": 100.316
+        },
+        {
+          "texto": "A Lua tinha montanhas.",
+          "inicio": 100.516,
+          "fim": 102.135
+        },
+        {
+          "texto": "A Via Láctea era um monte de estrelas.",
+          "inicio": 102.335,
+          "fim": 104.345
+        },
+        {
+          "texto": "E Júpiter tinha quatro luas girando em volta dele.",
+          "inicio": 104.545,
+          "fim": 106.818
+        },
+        {
+          "texto": "Ou seja: nem tudo no céu girava em torno da Terra.",
+          "inicio": 107.018,
+          "fim": 109.967
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "medici",
+      "componente": "Medici",
+      "inicio": 110.517,
+      "duracao": 16.368,
+      "texto": "Galileu batizou as luas de Júpiter de Estrelas Mediceias, em homenagem aos Medici, a família que mandava em Florença. Funcionou. Naquele mesmo ano, ele virou filósofo e matemático do grão-duque da Toscana. Foi, talvez, a bajulação mais bem-sucedida da história da astronomia.",
+      "notas": [
+        "Brasão dos Medici (escudo com bolas). Etiqueta amarela \"ESTRELAS MEDICEIAS\" sobre as luas de Júpiter. Um contrato com selo de cera desliza: \"Filósofo e Matemático do Grão-Duque\". Galileu convencido."
+      ],
+      "frases": [
+        {
+          "texto": "Galileu batizou as luas de Júpiter de Estrelas Mediceias, em homenagem aos Medici, a família que mandava em Florença.",
+          "inicio": 110.517,
+          "fim": 116.957
+        },
+        {
+          "texto": "Funcionou.",
+          "inicio": 117.157,
+          "fim": 117.838
+        },
+        {
+          "texto": "Naquele mesmo ano, ele virou filósofo e matemático do grão-duque da Toscana.",
+          "inicio": 118.038,
+          "fim": 122.131
+        },
+        {
+          "texto": "Foi, talvez, a bajulação mais bem-sucedida da história da astronomia.",
+          "inicio": 122.331,
+          "fim": 126.335
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Salário de corte e nenhuma aula obrigatória. O sonho de todo professor.",
+          "inicio": 118.038
+        }
+      ]
+    },
+    {
+      "id": "venus",
+      "componente": "Venus",
+      "inicio": 126.885,
+      "duracao": 22.381,
+      "texto": "No fim daquele ano, veio a descoberta mais séria: Vênus tem fases, como a Lua. Isso derrubava o sistema de Ptolomeu, em que tudo gira em torno da Terra. Mas repara: não provava Copérnico. Havia um terceiro modelo, o do dinamarquês Tycho Brahe. Nele, os planetas giram em torno do Sol, e o Sol gira em torno da Terra. E as fases de Vênus cabiam direitinho ali.",
+      "notas": [
+        "Fases de Vênus (crescente grande, meia, cheia pequena) entram uma a uma. Diagrama de Ptolomeu leva X vermelho. Diagrama de Tycho (Sol gira em torno da Terra, planetas em torno do Sol) entra com etiqueta \"TAMBÉM EXPLICA\". Fora de escala."
+      ],
+      "frases": [
+        {
+          "texto": "No fim daquele ano, veio a descoberta mais séria: Vênus tem fases, como a Lua.",
+          "inicio": 126.885,
+          "fim": 132.295
+        },
+        {
+          "texto": "Isso derrubava o sistema de Ptolomeu, em que tudo gira em torno da Terra.",
+          "inicio": 132.495,
+          "fim": 135.983
+        },
+        {
+          "texto": "Mas repara: não provava Copérnico.",
+          "inicio": 136.183,
+          "fim": 138.197
+        },
+        {
+          "texto": "Havia um terceiro modelo, o do dinamarquês Tycho Brahe.",
+          "inicio": 138.397,
+          "fim": 142.47
+        },
+        {
+          "texto": "Nele, os planetas giram em torno do Sol, e o Sol gira em torno da Terra.",
+          "inicio": 142.67,
+          "fim": 146.227
+        },
+        {
+          "texto": "E as fases de Vênus cabiam direitinho ali.",
+          "inicio": 146.427,
+          "fim": 148.716
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Tycho Brahe: perdeu um pedaço do nariz num duelo e ganhou um modelo do universo.",
+          "inicio": 138.397
+        }
+      ]
+    },
+    {
+      "id": "indicios",
+      "componente": "Indicios",
+      "inicio": 149.266,
+      "duracao": 8.801,
+      "texto": "Galileu achava que tinha nas mãos a vitória de Copérnico. Tinha indícios fortes. Prova, ainda não. Guarda essa diferença, porque ela vai custar caro.",
+      "notas": [
+        "Balança de dois pratos: \"INDÍCIOS\" cheio (luas de Júpiter, fases de Vênus, manchas solares); \"PROVA\" vazio. Galileu pensativo, depois convencido."
+      ],
+      "frases": [
+        {
+          "texto": "Galileu achava que tinha nas mãos a vitória de Copérnico.",
+          "inicio": 149.266,
+          "fim": 151.998
+        },
+        {
+          "texto": "Tinha indícios fortes.",
+          "inicio": 152.198,
+          "fim": 153.575
+        },
+        {
+          "texto": "Prova, ainda não.",
+          "inicio": 153.775,
+          "fim": 155.052
+        },
+        {
+          "texto": "Guarda essa diferença, porque ela vai custar caro.",
+          "inicio": 155.252,
+          "fim": 157.517
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "cap2",
+      "componente": "Capitulo",
+      "inicio": 158.067,
+      "duracao": 2.85,
+      "texto": "",
+      "notas": [
+        "Aba de pasta: \"2 · Roma aplaude\". Sem narração."
+      ],
+      "frases": [],
+      "apartes": []
+    },
+    {
+      "id": "roma1611",
+      "componente": "Roma1611",
+      "inicio": 160.917,
+      "duracao": 18.764,
+      "texto": "Em 1611, Galileu foi a Roma, e Roma o recebeu como celebridade. O cardeal Roberto Belarmino, o teólogo mais respeitado da Igreja, perguntou aos astrônomos jesuítas do Colégio Romano se aquelas descobertas eram verdadeiras. A resposta veio por escrito: eram. E os jesuítas ainda fizeram uma sessão solene em homenagem a ele.",
+      "notas": [
+        "Mapa: Florença → Roma (1611). Fachada do Colégio Romano. Belarmino (cardeal, roupa vermelha) escreve uma pergunta; quatro jesuítas com lunetas respondem com um papel: \"CONFIRMADO\" (carimbo amarelo). Galileu aplaudido."
+      ],
+      "frases": [
+        {
+          "texto": "Em 1611, Galileu foi a Roma, e Roma o recebeu como celebridade.",
+          "inicio": 160.917,
+          "fim": 165.232
+        },
+        {
+          "texto": "O cardeal Roberto Belarmino, o teólogo mais respeitado da Igreja, perguntou aos astrônomos jesuítas do Colégio Romano se aquelas descobertas eram verdadeiras.",
+          "inicio": 165.432,
+          "fim": 173.75
+        },
+        {
+          "texto": "A resposta veio por escrito: eram.",
+          "inicio": 173.95,
+          "fim": 175.9
+        },
+        {
+          "texto": "E os jesuítas ainda fizeram uma sessão solene em homenagem a ele.",
+          "inicio": 176.1,
+          "fim": 179.13
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Resposta de 24 de abril de 1611. Com uma dúvida sobre as montanhas da Lua.",
+          "inicio": 173.95
+        }
+      ]
+    },
+    {
+      "id": "inimiga",
+      "componente": "Inimiga",
+      "inicio": 179.68,
+      "duracao": 25.962,
+      "texto": "Aqui cai a primeira lenda grande: a de que a Igreja, como instituição, era inimiga da ciência. Muitos dos melhores astrônomos de Roma eram padres. O calendário que você usa hoje é uma reforma da Igreja, de 1582. E, nas décadas seguintes, várias catedrais ganharam um furo no teto para medir o Sol. Mas essa mesma Igreja tinha um Índice de livros proibidos e um tribunal para heresias, a Inquisição Romana. E esse tribunal não brincava.",
+      "notas": [
+        "Manchete recortada \"A IGREJA ERA INIMIGA DA CIÊNCIA\" leva carimbo LENDA. Colagem: calendário gregoriano (1582), corte de uma catedral com um furo no teto e a linha meridiana no chão (raio de sol), jesuíta com luneta. Na última frase, a colagem escurece e entram o livro do Índice e o selo da Inquisição."
+      ],
+      "frases": [
+        {
+          "texto": "Aqui cai a primeira lenda grande: a de que a Igreja, como instituição, era inimiga da ciência.",
+          "inicio": 179.68,
+          "fim": 184.657
+        },
+        {
+          "texto": "Muitos dos melhores astrônomos de Roma eram padres.",
+          "inicio": 184.857,
+          "fim": 187.907
+        },
+        {
+          "texto": "O calendário que você usa hoje é uma reforma da Igreja, de 1582.",
+          "inicio": 188.107,
+          "fim": 192.521
+        },
+        {
+          "texto": "E, nas décadas seguintes, várias catedrais ganharam um furo no teto para medir o Sol.",
+          "inicio": 192.721,
+          "fim": 197.172
+        },
+        {
+          "texto": "Mas essa mesma Igreja tinha um Índice de livros proibidos e um tribunal para heresias, a Inquisição Romana.",
+          "inicio": 197.372,
+          "fim": 203.013
+        },
+        {
+          "texto": "E esse tribunal não brincava.",
+          "inicio": 203.213,
+          "fim": 205.093
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "O historiador John Heilbron escreveu um livro inteiro sobre isso: O Sol na Igreja.",
+          "inicio": 192.721
+        }
+      ]
+    },
+    {
+      "id": "bruno",
+      "componente": "Bruno",
+      "inicio": 205.643,
+      "duracao": 22.6,
+      "texto": "Em 1600, esse tribunal mandou para a fogueira, em Roma, o filósofo Giordano Bruno. Daí vem a confusão de que Galileu foi queimado. Não foi. E Bruno não foi condenado só, nem principalmente, por astronomia. As acusações que conhecemos tratam sobretudo de teologia: a Trindade, a divindade de Cristo, a Eucaristia. Galileu nunca chegou perto de uma fogueira.",
+      "notas": [
+        "Tom sóbrio, sem piada. Praça de Roma em silhueta ao entardecer, estátua encapuzada (Campo de' Fiori) sem fogo explícito. Data \"17/2/1600\". Lista de acusações em recorte: Trindade, divindade de Cristo, Eucaristia. Carimbo LENDA sobre \"Galileu foi queimado\"."
+      ],
+      "frases": [
+        {
+          "texto": "Em 1600, esse tribunal mandou para a fogueira, em Roma, o filósofo Giordano Bruno.",
+          "inicio": 205.643,
+          "fim": 211.202
+        },
+        {
+          "texto": "Daí vem a confusão de que Galileu foi queimado.",
+          "inicio": 211.402,
+          "fim": 213.729
+        },
+        {
+          "texto": "Não foi.",
+          "inicio": 213.929,
+          "fim": 214.583
+        },
+        {
+          "texto": "E Bruno não foi condenado só, nem principalmente, por astronomia.",
+          "inicio": 214.783,
+          "fim": 218.596
+        },
+        {
+          "texto": "As acusações que conhecemos tratam sobretudo de teologia: a Trindade, a divindade de Cristo, a Eucaristia.",
+          "inicio": 218.796,
+          "fim": 225.389
+        },
+        {
+          "texto": "Galileu nunca chegou perto de uma fogueira.",
+          "inicio": 225.589,
+          "fim": 227.692
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "cap3",
+      "componente": "Capitulo",
+      "inicio": 228.242,
+      "duracao": 2.85,
+      "texto": "",
+      "notas": [
+        "Aba de pasta: \"3 · A carta\". Sem narração."
+      ],
+      "frases": [],
+      "apartes": []
+    },
+    {
+      "id": "jantar",
+      "componente": "Jantar",
+      "inicio": 231.092,
+      "duracao": 18.601,
+      "texto": "O problema começou num café da manhã. Dezembro de 1613, na corte dos Medici. A grã-duquesa Cristina de Lorena, mãe do grão-duque, puxou conversa com um aluno de Galileu, o monge Benedetto Castelli. E a Bíblia? No livro de Josué, Deus faz o Sol parar. Se o Sol já está parado, parou o quê?",
+      "notas": [
+        "Interior de palácio (Pisa, dezembro de 1613). Mesa de café da manhã. A grã-duquesa Cristina (vestido escuro, gola branca) pergunta; o monge Castelli (hábito preto) responde. Balão com a Bíblia aberta em Josué 10 e um Sol parado no céu."
+      ],
+      "frases": [
+        {
+          "texto": "O problema começou num café da manhã.",
+          "inicio": 231.092,
+          "fim": 233.034
+        },
+        {
+          "texto": "Dezembro de 1613, na corte dos Medici.",
+          "inicio": 233.234,
+          "fim": 236.288
+        },
+        {
+          "texto": "A grã-duquesa Cristina de Lorena, mãe do grão-duque, puxou conversa com um aluno de Galileu, o monge Benedetto Castelli.",
+          "inicio": 236.488,
+          "fim": 242.927
+        },
+        {
+          "texto": "E a Bíblia?",
+          "inicio": 243.127,
+          "fim": 243.782
+        },
+        {
+          "texto": "No livro de Josué, Deus faz o Sol parar.",
+          "inicio": 243.982,
+          "fim": 246.439
+        },
+        {
+          "texto": "Se o Sol já está parado, parou o quê?",
+          "inicio": 246.639,
+          "fim": 249.143
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Josué 10,12-13. Convenhamos: a pergunta é boa.",
+          "inicio": 243.127
+        }
+      ]
+    },
+    {
+      "id": "castelli",
+      "componente": "Castelli",
+      "inicio": 249.693,
+      "duracao": 15.296,
+      "texto": "Castelli contou tudo a Galileu. E Galileu respondeu com uma carta longa, em 21 de dezembro de 1613. A ideia central era simples: a Escritura não erra, mas quem a interpreta pode errar. A Bíblia fala a língua do povo para ensinar a salvação, não astronomia.",
+      "notas": [
+        "Carta manuscrita recortada, data \"21 dicembre 1613\". O marca-texto amarelo varre duas linhas: \"a Escritura não pode errar\" e \"os seus intérpretes podem\". Galileu escrevendo à luz de vela."
+      ],
+      "frases": [
+        {
+          "texto": "Castelli contou tudo a Galileu.",
+          "inicio": 249.693,
+          "fim": 251.28
+        },
+        {
+          "texto": "E Galileu respondeu com uma carta longa, em 21 de dezembro de 1613.",
+          "inicio": 251.48,
+          "fim": 256.283
+        },
+        {
+          "texto": "A ideia central era simples: a Escritura não erra, mas quem a interpreta pode errar.",
+          "inicio": 256.483,
+          "fim": 260.668
+        },
+        {
+          "texto": "A Bíblia fala a língua do povo para ensinar a salvação, não astronomia.",
+          "inicio": 260.868,
+          "fim": 264.438
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "caccini",
+      "componente": "Caccini",
+      "inicio": 264.988,
+      "duracao": 21.11,
+      "texto": "A carta circulou em cópias. Um ano depois, em dezembro de 1614, um frade dominicano, Tommaso Caccini, subiu ao púlpito em Florença e atacou os matemáticos. Escolheu um versículo dos Atos dos Apóstolos: Homens da Galileia, por que estais olhando para o céu? Em latim, Viri Galilaei. O trocadilho saiu de graça.",
+      "notas": [
+        "Púlpito de igreja gótica (Santa Maria Novella). Frade dominicano pregando com o dedo em riste. Faixa em latim \"VIRI GALILAEI, QUID STATIS ASPICIENTES IN CAELUM?\" com o marca-texto só em \"GALILAEI\". Galileu cético no canto."
+      ],
+      "frases": [
+        {
+          "texto": "A carta circulou em cópias.",
+          "inicio": 264.988,
+          "fim": 266.558
+        },
+        {
+          "texto": "Um ano depois, em dezembro de 1614, um frade dominicano, Tommaso Caccini, subiu ao púlpito em Florença e atacou os matemáticos.",
+          "inicio": 266.758,
+          "fim": 274.789
+        },
+        {
+          "texto": "Escolheu um versículo dos Atos dos Apóstolos: Homens da Galileia, por que estais olhando para o céu?",
+          "inicio": 274.989,
+          "fim": 279.952
+        },
+        {
+          "texto": "Em latim, Viri Galilaei.",
+          "inicio": 280.152,
+          "fim": 283.744
+        },
+        {
+          "texto": "O trocadilho saiu de graça.",
+          "inicio": 283.944,
+          "fim": 285.549
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Atos 1,11. O sermão mais passivo-agressivo do século.",
+          "inicio": 274.989
+        }
+      ]
+    },
+    {
+      "id": "lorini",
+      "componente": "Lorini",
+      "inicio": 286.099,
+      "duracao": 17.342,
+      "texto": "Em fevereiro de 1615, outro dominicano, Niccolò Lorini, mandou uma cópia da carta a Roma, ao cardeal Sfondrati, pedindo uma investigação. Galileu reagiu dizendo que a cópia que circulava tinha sido piorada pelos inimigos. E mandou a Roma a versão que, segundo ele, era a verdadeira.",
+      "notas": [
+        "Envelope lacrado \"A Roma, cardeal Sfondrati\". Uma cópia da carta com trechos sublinhados de vermelho. Galileu responde com outra cópia: \"esta é a verdadeira\". Duas folhas lado a lado com um \"?\" entre elas."
+      ],
+      "frases": [
+        {
+          "texto": "Em fevereiro de 1615, outro dominicano, Niccolò Lorini, mandou uma cópia da carta a Roma, ao cardeal Sfondrati, pedindo uma investigação.",
+          "inicio": 286.099,
+          "fim": 294.368
+        },
+        {
+          "texto": "Galileu reagiu dizendo que a cópia que circulava tinha sido piorada pelos inimigos.",
+          "inicio": 294.568,
+          "fim": 299.124
+        },
+        {
+          "texto": "E mandou a Roma a versão que, segundo ele, era a verdadeira.",
+          "inicio": 299.324,
+          "fim": 302.891
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "carta2018",
+      "componente": "Carta2018",
+      "inicio": 303.441,
+      "duracao": 25.182,
+      "texto": "Por quatro séculos, ninguém soube quem tinha razão. Até agosto de 2018, quando o historiador Salvatore Ricciardo achou a carta original na biblioteca da Royal Society, em Londres, catalogada com a data errada. E ela mostra uma coisa constrangedora. A versão dura era a de Galileu. Ele mesmo riscou as palavras perigosas e suavizou o texto. Onde dizia que certas frases da Bíblia, ao pé da letra, eram falsas, passou a escrever que pareciam diferentes da verdade.",
+      "notas": [
+        "Prateleira de arquivo da Royal Society (Londres). Ficha de catálogo com a data errada \"21 Oct 1613\" riscada e corrigida para \"21 Dec 1613\". A carta original surge com rasuras; a palavra \"falsas\" é riscada e no lugar entra \"diferentes da verdade\". Carimbo amarelo FATO: \"Galileu suavizou a própria carta\". Manchete recortada de 2018."
+      ],
+      "frases": [
+        {
+          "texto": "Por quatro séculos, ninguém soube quem tinha razão.",
+          "inicio": 303.441,
+          "fim": 306.318
+        },
+        {
+          "texto": "Até agosto de 2018, quando o historiador Salvatore Ricciardo achou a carta original na biblioteca da Royal Society, em Londres, catalogada com a data errada.",
+          "inicio": 306.518,
+          "fim": 314.448
+        },
+        {
+          "texto": "E ela mostra uma coisa constrangedora.",
+          "inicio": 314.648,
+          "fim": 316.746
+        },
+        {
+          "texto": "A versão dura era a de Galileu.",
+          "inicio": 316.946,
+          "fim": 318.812
+        },
+        {
+          "texto": "Ele mesmo riscou as palavras perigosas e suavizou o texto.",
+          "inicio": 319.012,
+          "fim": 322.078
+        },
+        {
+          "texto": "Onde dizia que certas frases da Bíblia, ao pé da letra, eram falsas, passou a escrever que pareciam diferentes da verdade.",
+          "inicio": 322.278,
+          "fim": 328.073
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Notes and Records, 2019. A revisão de texto mais tensa da história.",
+          "inicio": 319.012
+        }
+      ]
+    },
+    {
+      "id": "cristina",
+      "componente": "Cristina",
+      "inicio": 328.623,
+      "duracao": 14.292,
+      "texto": "Ainda em 1615, Galileu ampliou a ideia numa carta à própria grã-duquesa. Nela está uma frase que ele atribui ao cardeal Cesare Baronio. A intenção do Espírito Santo é nos ensinar como se vai ao céu, e não como vai o céu.",
+      "notas": [
+        "Carta longa (Carta à grã-duquesa Cristina, 1615) em recorte. O marca-texto varre a frase: \"como se vai ao céu, e não como vai o céu\". Ilustração: uma escada subindo ao céu à esquerda; uma órbita à direita."
+      ],
+      "frases": [
+        {
+          "texto": "Ainda em 1615, Galileu ampliou a ideia numa carta à própria grã-duquesa.",
+          "inicio": 328.623,
+          "fim": 333.303
+        },
+        {
+          "texto": "Nela está uma frase que ele atribui ao cardeal Cesare Baronio.",
+          "inicio": 333.503,
+          "fim": 338.152
+        },
+        {
+          "texto": "A intenção do Espírito Santo é nos ensinar como se vai ao céu, e não como vai o céu.",
+          "inicio": 338.352,
+          "fim": 342.365
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "A carta só foi impressa em 1636, em Estrasburgo.",
+          "inicio": 333.503
+        }
+      ]
+    },
+    {
+      "id": "cap4",
+      "componente": "Capitulo",
+      "inicio": 342.915,
+      "duracao": 2.85,
+      "texto": "",
+      "notas": [
+        "Aba de pasta: \"4 · 1616\". Sem narração."
+      ],
+      "frases": [],
+      "apartes": []
+    },
+    {
+      "id": "foscarini",
+      "componente": "Foscarini",
+      "inicio": 345.765,
+      "duracao": 14.591,
+      "texto": "Naquele mesmo ano, um frade carmelita, Paolo Antonio Foscarini, publicou um livro dizendo que Copérnico e a Bíblia combinavam. Belarmino respondeu numa carta, em 12 de abril de 1615. E a carta é bem mais esperta do que a lenda deixa parecer.",
+      "notas": [
+        "Livro de Foscarini (Nápoles, 1615) em recorte. Belarmino à escrivaninha, olhar sério, escrevendo a resposta datada \"12 aprile 1615\"."
+      ],
+      "frases": [
+        {
+          "texto": "Naquele mesmo ano, um frade carmelita, Paolo Antonio Foscarini, publicou um livro dizendo que Copérnico e a Bíblia combinavam.",
+          "inicio": 345.765,
+          "fim": 352.355
+        },
+        {
+          "texto": "Belarmino respondeu numa carta, em 12 de abril de 1615.",
+          "inicio": 352.555,
+          "fim": 356.793
+        },
+        {
+          "texto": "E a carta é bem mais esperta do que a lenda deixa parecer.",
+          "inicio": 356.993,
+          "fim": 359.806
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "belarmino",
+      "componente": "Belarmino",
+      "inicio": 360.356,
+      "duracao": 18.798,
+      "texto": "Ele diz três coisas. Primeiro: falar de Copérnico como hipótese, para as contas funcionarem, tudo bem. Segundo: se houvesse uma demonstração verdadeira de que a Terra gira em torno do Sol, seria preciso reler a Bíblia com cuidado. E admitir que não a entendíamos. Terceiro: eu não vou acreditar que essa demonstração existe até que me mostrem.",
+      "notas": [
+        "A carta de Belarmino em close. Três itens numerados aparecem com batida, cada um com marca-texto: 1 \"Como hipótese, tudo bem\"; 2 \"Com demonstração, reinterpretar a Bíblia\"; 3 \"Não creio que ela exista até que me mostrem\". Belarmino cético no canto."
+      ],
+      "frases": [
+        {
+          "texto": "Ele diz três coisas.",
+          "inicio": 360.356,
+          "fim": 361.61
+        },
+        {
+          "texto": "Primeiro: falar de Copérnico como hipótese, para as contas funcionarem, tudo bem.",
+          "inicio": 361.81,
+          "fim": 366.126
+        },
+        {
+          "texto": "Segundo: se houvesse uma demonstração verdadeira de que a Terra gira em torno do Sol, seria preciso reler a Bíblia com cuidado.",
+          "inicio": 366.326,
+          "fim": 371.886
+        },
+        {
+          "texto": "E admitir que não a entendíamos.",
+          "inicio": 372.086,
+          "fim": 373.92
+        },
+        {
+          "texto": "Terceiro: eu não vou acreditar que essa demonstração existe até que me mostrem.",
+          "inicio": 374.12,
+          "fim": 378.604
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Belarmino a Foscarini, 12/4/1615. Opere XII, 171-172.",
+          "inicio": 366.326
+        }
+      ]
+    },
+    {
+      "id": "prova",
+      "componente": "Prova",
+      "inicio": 379.154,
+      "duracao": 16.105,
+      "texto": "E aqui vem uma verdade incômoda para o time do Galileu: ele não tinha essa demonstração. Ninguém tinha. Se a Terra gira em torno do Sol, as estrelas mais próximas deveriam mudar um pouquinho de posição ao longo do ano. Ninguém via isso. Os adversários de Copérnico não eram só teimosos: tinham um argumento de verdade.",
+      "notas": [
+        "Diagrama: a Terra em dois pontos opostos da órbita; uma estrela próxima deveria mudar de lugar contra o fundo (paralaxe). O ponteiro não se mexe: \"NADA\". Carimbo LENDA sobre \"Galileu tinha a prova\". Fora de escala."
+      ],
+      "frases": [
+        {
+          "texto": "E aqui vem uma verdade incômoda para o time do Galileu: ele não tinha essa demonstração.",
+          "inicio": 379.154,
+          "fim": 383.229
+        },
+        {
+          "texto": "Ninguém tinha.",
+          "inicio": 383.429,
+          "fim": 384.301
+        },
+        {
+          "texto": "Se a Terra gira em torno do Sol, as estrelas mais próximas deveriam mudar um pouquinho de posição ao longo do ano.",
+          "inicio": 384.501,
+          "fim": 389.483
+        },
+        {
+          "texto": "Ninguém via isso.",
+          "inicio": 389.683,
+          "fim": 390.628
+        },
+        {
+          "texto": "Os adversários de Copérnico não eram só teimosos: tinham um argumento de verdade.",
+          "inicio": 390.828,
+          "fim": 394.708
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Essa mudança, a paralaxe, só foi medida em 1838.",
+          "inicio": 389.683
+        }
+      ]
+    },
+    {
+      "id": "censura",
+      "componente": "Censura",
+      "inicio": 395.258,
+      "duracao": 21.958,
+      "texto": "Mesmo assim, Roma decidiu agir. Em 24 de fevereiro de 1616, onze teólogos consultores do Santo Ofício deram o parecer. Dizer que o Sol é o centro imóvel do mundo era tolo e absurdo em filosofia, e formalmente herético. Dizer que a Terra se move era, no mínimo, errôneo na fé. Era o parecer de consultores, não um dogma definido. Mas, na prática, pesou como um.",
+      "notas": [
+        "Folha em latim do parecer de 24/2/1616. Onze silhuetas de teólogos em fila. O marca-texto varre \"stultam et absurdam in philosophia\" e depois \"formaliter haereticam\". Etiqueta escura: \"PARECER, NÃO DOGMA\"."
+      ],
+      "frases": [
+        {
+          "texto": "Mesmo assim, Roma decidiu agir.",
+          "inicio": 395.258,
+          "fim": 397.127
+        },
+        {
+          "texto": "Em 24 de fevereiro de 1616, onze teólogos consultores do Santo Ofício deram o parecer.",
+          "inicio": 397.327,
+          "fim": 403.107
+        },
+        {
+          "texto": "Dizer que o Sol é o centro imóvel do mundo era tolo e absurdo em filosofia, e formalmente herético.",
+          "inicio": 403.307,
+          "fim": 408.323
+        },
+        {
+          "texto": "Dizer que a Terra se move era, no mínimo, errôneo na fé.",
+          "inicio": 408.523,
+          "fim": 411.257
+        },
+        {
+          "texto": "Era o parecer de consultores, não um dogma definido.",
+          "inicio": 411.457,
+          "fim": 414.137
+        },
+        {
+          "texto": "Mas, na prática, pesou como um.",
+          "inicio": 414.337,
+          "fim": 416.667
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "\"Stultam et absurdam in philosophia, et formaliter haereticam.\"",
+          "inicio": 397.327
+        }
+      ]
+    },
+    {
+      "id": "preceito",
+      "componente": "Preceito",
+      "inicio": 417.217,
+      "duracao": 28.964,
+      "texto": "Dois dias depois, Belarmino chamou Galileu e o advertiu a abandonar a opinião. Até aí, todo mundo concorda. O problema é um segundo papel no processo, sem as assinaturas que deveria ter. Segundo ele, logo em seguida, o comissário do Santo Ofício proibiu Galileu de sustentar, ensinar ou defender a ideia. De qualquer modo, falando ou por escrito. Se esse papel é registro fiel, registro irregular ou armação, os historiadores discutem até hoje. E esse de qualquer modo vai voltar em 1633.",
+      "notas": [
+        "Gabinete de Belarmino. Galileu de pé diante dele. Depois, um segundo papel desliza sobre a mesa: sem assinaturas (campos vazios circulados de vermelho). As palavras \"quovis modo\" são circuladas pela caneta. Carimbo índigo EM DEBATE."
+      ],
+      "frases": [
+        {
+          "texto": "Dois dias depois, Belarmino chamou Galileu e o advertiu a abandonar a opinião.",
+          "inicio": 417.217,
+          "fim": 421.39
+        },
+        {
+          "texto": "Até aí, todo mundo concorda.",
+          "inicio": 421.59,
+          "fim": 423.427
+        },
+        {
+          "texto": "O problema é um segundo papel no processo, sem as assinaturas que deveria ter.",
+          "inicio": 423.627,
+          "fim": 428.004
+        },
+        {
+          "texto": "Segundo ele, logo em seguida, o comissário do Santo Ofício proibiu Galileu de sustentar, ensinar ou defender a ideia.",
+          "inicio": 428.204,
+          "fim": 435.327
+        },
+        {
+          "texto": "De qualquer modo, falando ou por escrito.",
+          "inicio": 435.527,
+          "fim": 437.316
+        },
+        {
+          "texto": "Se esse papel é registro fiel, registro irregular ou armação, os historiadores discutem até hoje.",
+          "inicio": 437.516,
+          "fim": 442.365
+        },
+        {
+          "texto": "E esse de qualquer modo vai voltar em 1633.",
+          "inicio": 442.565,
+          "fim": 445.63
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Quovis modo. Duas palavras em latim que valem um processo.",
+          "inicio": 423.627
+        }
+      ]
+    },
+    {
+      "id": "indice",
+      "componente": "Indice",
+      "inicio": 446.18,
+      "duracao": 15.242,
+      "texto": "Em 5 de março, saiu o decreto público da Congregação do Índice. O livro de Copérnico foi suspenso até ser corrigido. O de Foscarini, proibido. A doutrina foi chamada de falsa e contrária à Escritura. E o nome de Galileu? Não aparece.",
+      "notas": [
+        "Decreto impresso da Congregação do Índice, 5/3/1616. Três livros: Copérnico com faixa \"SUSPENSO ATÉ CORREÇÃO\"; Foscarini com X \"PROIBIDO\"; um terceiro (Zúñiga) suspenso. Uma lupa varre o decreto procurando \"Galilei\" e não acha nada."
+      ],
+      "frases": [
+        {
+          "texto": "Em 5 de março, saiu o decreto público da Congregação do Índice.",
+          "inicio": 446.18,
+          "fim": 450.81
+        },
+        {
+          "texto": "O livro de Copérnico foi suspenso até ser corrigido.",
+          "inicio": 451.01,
+          "fim": 454.043
+        },
+        {
+          "texto": "O de Foscarini, proibido.",
+          "inicio": 454.243,
+          "fim": 455.891
+        },
+        {
+          "texto": "A doutrina foi chamada de falsa e contrária à Escritura.",
+          "inicio": 456.091,
+          "fim": 458.647
+        },
+        {
+          "texto": "E o nome de Galileu?",
+          "inicio": 458.847,
+          "fim": 459.976
+        },
+        {
+          "texto": "Não aparece.",
+          "inicio": 460.176,
+          "fim": 460.873
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "As correções de Copérnico saíram em 1620. Eram poucas passagens.",
+          "inicio": 451.01
+        }
+      ]
+    },
+    {
+      "id": "atestado",
+      "componente": "Atestado",
+      "inicio": 461.423,
+      "duracao": 21.004,
+      "texto": "Logo correram boatos de que Galileu tinha abjurado e levado castigo. Ele pediu um atestado, e Belarmino escreveu, em 26 de maio de 1616. Galileu não abjurou e não recebeu penitência. Só foi informado de que a doutrina não podia ser defendida nem sustentada. Galileu guardou esse papel. E repara: ali não aparece de qualquer modo, nem ensinar.",
+      "notas": [
+        "Boatos em balões (\"abjurou!\", \"foi punido!\"). Atestado de Belarmino com selo de cera, data 26/5/1616. O marca-texto varre \"não abjurou\" e \"nem defender nem sustentar\". Galileu dobra o papel e guarda no bolso; etiqueta amarela \"GUARDA ESTE PAPEL\"."
+      ],
+      "frases": [
+        {
+          "texto": "Logo correram boatos de que Galileu tinha abjurado e levado castigo.",
+          "inicio": 461.423,
+          "fim": 465.092
+        },
+        {
+          "texto": "Ele pediu um atestado, e Belarmino escreveu, em 26 de maio de 1616.",
+          "inicio": 465.292,
+          "fim": 469.936
+        },
+        {
+          "texto": "Galileu não abjurou e não recebeu penitência.",
+          "inicio": 470.136,
+          "fim": 473.007
+        },
+        {
+          "texto": "Só foi informado de que a doutrina não podia ser defendida nem sustentada.",
+          "inicio": 473.207,
+          "fim": 476.806
+        },
+        {
+          "texto": "Galileu guardou esse papel.",
+          "inicio": 477.006,
+          "fim": 478.756
+        },
+        {
+          "texto": "E repara: ali não aparece de qualquer modo, nem ensinar.",
+          "inicio": 478.956,
+          "fim": 481.876
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Guarda este papel. Ele volta no capítulo 6.",
+          "inicio": 473.207
+        }
+      ]
+    },
+    {
+      "id": "cap5",
+      "componente": "Capitulo",
+      "inicio": 482.426,
+      "duracao": 2.85,
+      "texto": "",
+      "notas": [
+        "Aba de pasta: \"5 · O amigo no trono\". Sem narração."
+      ],
+      "frases": [],
+      "apartes": []
+    },
+    {
+      "id": "barberini",
+      "componente": "Barberini",
+      "inicio": 485.276,
+      "duracao": 19.152,
+      "texto": "Agora entra o personagem que vira tudo. O cardeal Maffeo Barberini era fã de Galileu. Em 1620, chegou a escrever um poema em latim que o elogiava. Em 1623, Barberini foi eleito papa, com o nome de Urbano VIII. Para Galileu, era como se o seu maior fã tivesse virado dono da empresa.",
+      "notas": [
+        "Maffeo Barberini (cardeal, depois papa de branco e vermelho, barba pontuda). Abelhas do brasão Barberini voando. Poema em latim recortado, 1620. Contador de votos e a tiara: \"URBANO VIII, 1623\". Galileu feliz."
+      ],
+      "frases": [
+        {
+          "texto": "Agora entra o personagem que vira tudo.",
+          "inicio": 485.276,
+          "fim": 487.298
+        },
+        {
+          "texto": "O cardeal Maffeo Barberini era fã de Galileu.",
+          "inicio": 487.498,
+          "fim": 491.048
+        },
+        {
+          "texto": "Em 1620, chegou a escrever um poema em latim que o elogiava.",
+          "inicio": 491.248,
+          "fim": 495.196
+        },
+        {
+          "texto": "Em 1623, Barberini foi eleito papa, com o nome de Urbano VIII.",
+          "inicio": 495.396,
+          "fim": 499.918
+        },
+        {
+          "texto": "Para Galileu, era como se o seu maior fã tivesse virado dono da empresa.",
+          "inicio": 500.118,
+          "fim": 503.878
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "O poema se chamava \"A adulação perniciosa\". A ironia se escreve sozinha.",
+          "inicio": 487.498
+        }
+      ]
+    },
+    {
+      "id": "ensaiador",
+      "componente": "Ensaiador",
+      "inicio": 504.428,
+      "duracao": 27.779,
+      "texto": "No mesmo ano, Galileu publicou O Ensaiador, dedicado ao novo papa. É nele a frase famosa: o livro da natureza está escrito em língua matemática. E é também uma obra-prima de sarcasmo contra um astrônomo jesuíta, Orazio Grassi, sobre os cometas. Detalhe: Grassi estava mais perto da verdade. Dizia que os cometas eram corpos reais, mais longe que a Lua. Galileu sugeria que podiam ser um efeito de luz. Ganhou no estilo, perdeu na astronomia e fez mais um inimigo entre os jesuítas.",
+      "notas": [
+        "Capa de \"Il Saggiatore\" (1623) com a dedicatória ao papa. Cometa de 1618 cruza o céu. O jesuíta Orazio Grassi e Galileu frente a frente. Placar: \"ESTILO: Galileu\" / \"COMETAS: Grassi\". No fim, marca-texto na frase do livro da natureza."
+      ],
+      "frases": [
+        {
+          "texto": "No mesmo ano, Galileu publicou O Ensaiador, dedicado ao novo papa.",
+          "inicio": 504.428,
+          "fim": 508.028
+        },
+        {
+          "texto": "É nele a frase famosa: o livro da natureza está escrito em língua matemática.",
+          "inicio": 508.228,
+          "fim": 512.187
+        },
+        {
+          "texto": "E é também uma obra-prima de sarcasmo contra um astrônomo jesuíta, Orazio Grassi, sobre os cometas.",
+          "inicio": 512.387,
+          "fim": 517.044
+        },
+        {
+          "texto": "Detalhe: Grassi estava mais perto da verdade.",
+          "inicio": 517.244,
+          "fim": 521.369
+        },
+        {
+          "texto": "Dizia que os cometas eram corpos reais, mais longe que a Lua.",
+          "inicio": 521.569,
+          "fim": 524.322
+        },
+        {
+          "texto": "Galileu sugeria que podiam ser um efeito de luz.",
+          "inicio": 524.522,
+          "fim": 527.231
+        },
+        {
+          "texto": "Ganhou no estilo, perdeu na astronomia e fez mais um inimigo entre os jesuítas.",
+          "inicio": 527.431,
+          "fim": 531.657
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "audiencias",
+      "componente": "Audiencias",
+      "inicio": 532.207,
+      "duracao": 19.795,
+      "texto": "Em 1624, Galileu foi a Roma e teve seis audiências com o papa. Saiu de lá convencido de que podia escrever sobre Copérnico, desde que tratasse a ideia como hipótese. Urbano tinha um argumento favorito: Deus é onipotente e pode produzir o mesmo efeito de muitas maneiras. Logo, nenhum cientista pode jurar que achou a única explicação.",
+      "notas": [
+        "Mapa: Florença → Roma (1624). Contador 1 a 6 \"AUDIÊNCIAS\". Urbano VIII e Galileu conversando. Etiqueta \"COMO HIPÓTESE, PODE\". No fim, o argumento do papa num balão: \"Deus pode produzir o mesmo efeito de mil maneiras\"."
+      ],
+      "frases": [
+        {
+          "texto": "Em 1624, Galileu foi a Roma e teve seis audiências com o papa.",
+          "inicio": 532.207,
+          "fim": 536.751
+        },
+        {
+          "texto": "Saiu de lá convencido de que podia escrever sobre Copérnico, desde que tratasse a ideia como hipótese.",
+          "inicio": 536.951,
+          "fim": 541.73
+        },
+        {
+          "texto": "Urbano tinha um argumento favorito: Deus é onipotente e pode produzir o mesmo efeito de muitas maneiras.",
+          "inicio": 541.93,
+          "fim": 547.814
+        },
+        {
+          "texto": "Logo, nenhum cientista pode jurar que achou a única explicação.",
+          "inicio": 548.014,
+          "fim": 551.452
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "O argumento da onipotência. Guarda este também.",
+          "inicio": 548.014
+        }
+      ]
+    },
+    {
+      "id": "dialogo",
+      "componente": "Dialogo",
+      "inicio": 552.002,
+      "duracao": 19.134,
+      "texto": "Galileu passou anos escrevendo. Em fevereiro de 1632, saiu em Florença o Diálogo sobre os Dois Máximos Sistemas do Mundo, com licença da Igreja. Três personagens conversam durante quatro dias. Salviati defende Copérnico. Sagredo é o leigo esperto. E o defensor de Aristóteles se chama Simplício.",
+      "notas": [
+        "Frontispício do Diálogo (Florença, 1632) com três figuras. Etiquetas: SALVIATI (\"Copérnico\"), SAGREDO (\"leigo esperto\"), SIMPLÍCIO (\"Aristóteles\"). Carimbo de licença \"IMPRIMATUR\" batendo."
+      ],
+      "frases": [
+        {
+          "texto": "Galileu passou anos escrevendo.",
+          "inicio": 552.002,
+          "fim": 553.667
+        },
+        {
+          "texto": "Em fevereiro de 1632, saiu em Florença o Diálogo sobre os Dois Máximos Sistemas do Mundo, com licença da Igreja.",
+          "inicio": 553.867,
+          "fim": 560.798
+        },
+        {
+          "texto": "Três personagens conversam durante quatro dias.",
+          "inicio": 560.998,
+          "fim": 563.555
+        },
+        {
+          "texto": "Salviati defende Copérnico.",
+          "inicio": 563.755,
+          "fim": 565.66
+        },
+        {
+          "texto": "Sagredo é o leigo esperto.",
+          "inicio": 565.86,
+          "fim": 567.519
+        },
+        {
+          "texto": "E o defensor de Aristóteles se chama Simplício.",
+          "inicio": 567.719,
+          "fim": 570.586
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Nome de um comentador antigo de Aristóteles. Em italiano, também lembra \"simplório\".",
+          "inicio": 563.755
+        }
+      ]
+    },
+    {
+      "id": "mares",
+      "componente": "Mares",
+      "inicio": 571.136,
+      "duracao": 21.619,
+      "texto": "O grande trunfo do livro vinha no quarto dia: as marés. Para Galileu, o mar balança porque a Terra gira e anda ao mesmo tempo, como água numa bacia sacudida. Seria a prova física de que a Terra se move. Só que a teoria estava errada. No básico, ela dava uma maré alta por dia, e o mar costuma ter duas. E quem dizia que a Lua mexia nas marés era Kepler. Galileu chamou essa ideia de criancice.",
+      "notas": [
+        "Diagrama: a Terra gira e anda; uma bacia de água balança (onda indo e vindo). Contador \"MARÉS ALTAS POR DIA: previstas 1 / reais 2\". A Lua de Kepler puxando a água leva o rabisco de Galileu \"fanciullezze\". Na última frase, a Lua faz cara de convencida."
+      ],
+      "frases": [
+        {
+          "texto": "O grande trunfo do livro vinha no quarto dia: as marés.",
+          "inicio": 571.136,
+          "fim": 574.567
+        },
+        {
+          "texto": "Para Galileu, o mar balança porque a Terra gira e anda ao mesmo tempo, como água numa bacia sacudida.",
+          "inicio": 574.767,
+          "fim": 579.376
+        },
+        {
+          "texto": "Seria a prova física de que a Terra se move.",
+          "inicio": 579.576,
+          "fim": 581.754
+        },
+        {
+          "texto": "Só que a teoria estava errada.",
+          "inicio": 581.954,
+          "fim": 583.296
+        },
+        {
+          "texto": "No básico, ela dava uma maré alta por dia, e o mar costuma ter duas.",
+          "inicio": 583.496,
+          "fim": 586.981
+        },
+        {
+          "texto": "E quem dizia que a Lua mexia nas marés era Kepler.",
+          "inicio": 587.181,
+          "fim": 589.892
+        },
+        {
+          "texto": "Galileu chamou essa ideia de criancice.",
+          "inicio": 590.092,
+          "fim": 592.205
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "\"Fanciullezze\". Diálogo, quarto dia. A Lua discorda.",
+          "inicio": 587.181
+        }
+      ]
+    },
+    {
+      "id": "simplicio",
+      "componente": "Simplicio",
+      "inicio": 592.755,
+      "duracao": 19.536,
+      "texto": "E o pior veio no fim do livro. O argumento favorito do papa, o da onipotência de Deus, aparece na última conversa, na boca de quem? De Simplício. Salviati até chama o argumento de admirável e angélico. Não adiantou. Se Galileu quis zombar do papa, os historiadores discutem. Mas Urbano entendeu do pior jeito possível.",
+      "notas": [
+        "A última página do Diálogo: balão de Simplício com o argumento da onipotência; Salviati ao lado com a etiqueta \"admirável e angélica\". Urbano VIII lê e fecha a cara. Carimbo índigo EM DEBATE: \"Zombou do papa?\"."
+      ],
+      "frases": [
+        {
+          "texto": "E o pior veio no fim do livro.",
+          "inicio": 592.755,
+          "fim": 594.576
+        },
+        {
+          "texto": "O argumento favorito do papa, o da onipotência de Deus, aparece na última conversa, na boca de quem?",
+          "inicio": 594.776,
+          "fim": 599.942
+        },
+        {
+          "texto": "De Simplício.",
+          "inicio": 600.142,
+          "fim": 601.068
+        },
+        {
+          "texto": "Salviati até chama o argumento de admirável e angélico.",
+          "inicio": 601.268,
+          "fim": 604.419
+        },
+        {
+          "texto": "Não adiantou.",
+          "inicio": 604.619,
+          "fim": 605.399
+        },
+        {
+          "texto": "Se Galileu quis zombar do papa, os historiadores discutem.",
+          "inicio": 605.599,
+          "fim": 609.346
+        },
+        {
+          "texto": "Mas Urbano entendeu do pior jeito possível.",
+          "inicio": 609.546,
+          "fim": 611.741
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "guerra",
+      "componente": "Guerra",
+      "inicio": 612.291,
+      "duracao": 18.344,
+      "texto": "E havia o contexto. A Europa estava no meio da Guerra dos Trinta Anos. Em março de 1632, o cardeal espanhol Gaspar Borgia acusou o papa, em pleno consistório, de defender mal a causa católica. Muitos historiadores acham que Urbano precisava mostrar pulso firme. E Galileu entregou o caso de bandeja.",
+      "notas": [
+        "Mapa da Europa em 1632 com fumaça e espadas (Guerra dos Trinta Anos). O cardeal Gaspar Borgia de pé, discursando no consistório (8/3/1632). Urbano VIII pressionado (gotas de suor). Galileu entrega um livro numa bandeja."
+      ],
+      "frases": [
+        {
+          "texto": "E havia o contexto.",
+          "inicio": 612.291,
+          "fim": 613.239
+        },
+        {
+          "texto": "A Europa estava no meio da Guerra dos Trinta Anos.",
+          "inicio": 613.439,
+          "fim": 616.164
+        },
+        {
+          "texto": "Em março de 1632, o cardeal espanhol Gaspar Borgia acusou o papa, em pleno consistório, de defender mal a causa católica.",
+          "inicio": 616.364,
+          "fim": 624.194
+        },
+        {
+          "texto": "Muitos historiadores acham que Urbano precisava mostrar pulso firme.",
+          "inicio": 624.394,
+          "fim": 627.852
+        },
+        {
+          "texto": "E Galileu entregou o caso de bandeja.",
+          "inicio": 628.052,
+          "fim": 630.085
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "cap6",
+      "componente": "Capitulo",
+      "inicio": 630.635,
+      "duracao": 2.85,
+      "texto": "",
+      "notas": [
+        "Aba de pasta: \"6 · O processo\". Sem narração."
+      ],
+      "frases": [],
+      "apartes": []
+    },
+    {
+      "id": "intimacao",
+      "componente": "Intimacao",
+      "inicio": 633.485,
+      "duracao": 20.259,
+      "texto": "No verão de 1632, a venda do livro foi suspensa e uma comissão examinou o caso. No outono, Galileu foi intimado a ir a Roma. Tinha sessenta e oito anos, estava doente e mandou atestados médicos. A resposta chegou no fim de dezembro: se não viesse por bem, viria preso e acorrentado. Ele foi. E ainda pegou quarentena de peste no caminho.",
+      "notas": [
+        "Carta de intimação com selo. Galileu idoso (barba branca) em casa, atestado médico na mão. Balão de resposta de Roma: \"ACORRENTADO\". Mapa: Florença → Roma, com a placa \"QUARENTENA\" (peste) no caminho."
+      ],
+      "frases": [
+        {
+          "texto": "No verão de 1632, a venda do livro foi suspensa e uma comissão examinou o caso.",
+          "inicio": 633.485,
+          "fim": 638.896
+        },
+        {
+          "texto": "No outono, Galileu foi intimado a ir a Roma.",
+          "inicio": 639.096,
+          "fim": 641.248
+        },
+        {
+          "texto": "Tinha sessenta e oito anos, estava doente e mandou atestados médicos.",
+          "inicio": 641.448,
+          "fim": 645.331
+        },
+        {
+          "texto": "A resposta chegou no fim de dezembro: se não viesse por bem, viria preso e acorrentado.",
+          "inicio": 645.531,
+          "fim": 650.133
+        },
+        {
+          "texto": "Ele foi.",
+          "inicio": 650.333,
+          "fim": 651.066
+        },
+        {
+          "texto": "E ainda pegou quarentena de peste no caminho.",
+          "inicio": 651.266,
+          "fim": 653.194
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "O atestado era detalhado. Roma não se comoveu.",
+          "inicio": 641.448
+        }
+      ]
+    },
+    {
+      "id": "chegada",
+      "componente": "Chegada",
+      "inicio": 653.744,
+      "duracao": 18.529,
+      "texto": "Galileu chegou a Roma em 13 de fevereiro de 1633. E não foi para uma cela. Ficou na residência do embaixador da Toscana, a Villa Medici. Durante os interrogatórios, teve de dormir no prédio do Santo Ofício. Mas nos aposentos de um funcionário do tribunal, com criado e comida mandada pela embaixada.",
+      "notas": [
+        "Villa Medici (Roma) em silhueta, jardins. Galileu chega com um criado e malas. Mais tarde, quartos no prédio do Santo Ofício: cama, mesa, bandeja de comida com o brasão Medici. Carimbo LENDA sobre \"MASMORRA\"."
+      ],
+      "frases": [
+        {
+          "texto": "Galileu chegou a Roma em 13 de fevereiro de 1633.",
+          "inicio": 653.744,
+          "fim": 656.977
+        },
+        {
+          "texto": "E não foi para uma cela.",
+          "inicio": 657.177,
+          "fim": 658.446
+        },
+        {
+          "texto": "Ficou na residência do embaixador da Toscana, a Villa Medici.",
+          "inicio": 658.646,
+          "fim": 661.917
+        },
+        {
+          "texto": "Durante os interrogatórios, teve de dormir no prédio do Santo Ofício.",
+          "inicio": 662.117,
+          "fim": 665.517
+        },
+        {
+          "texto": "Mas nos aposentos de um funcionário do tribunal, com criado e comida mandada pela embaixada.",
+          "inicio": 665.717,
+          "fim": 671.723
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Masmorra com almoço da embaixada. Não é bem uma masmorra.",
+          "inicio": 662.117
+        }
+      ]
+    },
+    {
+      "id": "interrogatorio",
+      "componente": "Interrogatorio",
+      "inicio": 672.273,
+      "duracao": 23.1,
+      "texto": "Primeiro interrogatório: 12 de abril. O comissário, o dominicano Vincenzo Maculano, mostra o tal papel de 1616, o do de qualquer modo. Galileu diz que não se lembra dessa parte e puxa do bolso o atestado de Belarmino, aquele que ele guardou. E vai além: diz que, no Diálogo, não defendeu Copérnico. Pelo contrário, teria mostrado que os argumentos dele eram fracos.",
+      "notas": [
+        "Sala do tribunal: mesa longa, crucifixo, notário escrevendo. O comissário Vincenzo Maculano (hábito dominicano, branco e preto) mostra o papel de 1616 com \"quovis modo\" circulado. Galileu tira do bolso o atestado de Belarmino (callback do capítulo 4, mesma etiqueta \"GUARDA ESTE PAPEL\" agora riscada para \"AGORA!\"). Data 12/4/1633."
+      ],
+      "frases": [
+        {
+          "texto": "Primeiro interrogatório: 12 de abril.",
+          "inicio": 672.273,
+          "fim": 674.277
+        },
+        {
+          "texto": "O comissário, o dominicano Vincenzo Maculano, mostra o tal papel de 1616, o do de qualquer modo.",
+          "inicio": 674.477,
+          "fim": 681.274
+        },
+        {
+          "texto": "Galileu diz que não se lembra dessa parte e puxa do bolso o atestado de Belarmino, aquele que ele guardou.",
+          "inicio": 681.474,
+          "fim": 687.076
+        },
+        {
+          "texto": "E vai além: diz que, no Diálogo, não defendeu Copérnico.",
+          "inicio": 687.276,
+          "fim": 690.406
+        },
+        {
+          "texto": "Pelo contrário, teria mostrado que os argumentos dele eram fracos.",
+          "inicio": 690.606,
+          "fim": 694.824
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Quem leu o livro sabe. Os três teólogos que o leram também.",
+          "inicio": 687.276
+        }
+      ]
+    },
+    {
+      "id": "acordo",
+      "componente": "Acordo",
+      "inicio": 695.374,
+      "duracao": 21.058,
+      "texto": "Ninguém acreditou. Os três teólogos que leram o livro concluíram que ele defendia Copérnico, sim. Então o comissário buscou uma saída negociada. Em 30 de abril, Galileu admitiu que, relendo o livro, tinha deixado os argumentos de Copérnico fortes demais, por vaidade de parecer esperto. E se ofereceu para acrescentar mais um ou dois dias ao Diálogo, refutando tudo.",
+      "notas": [
+        "Maculano e Galileu conversando a portas fechadas (porta com fresta de luz). Recorte da carta de Maculano ao cardeal Francesco Barberini. Data 30/4/1633: Galileu assina uma confissão; marca-texto em \"vã ambição\"."
+      ],
+      "frases": [
+        {
+          "texto": "Ninguém acreditou.",
+          "inicio": 695.374,
+          "fim": 696.653
+        },
+        {
+          "texto": "Os três teólogos que leram o livro concluíram que ele defendia Copérnico, sim.",
+          "inicio": 696.853,
+          "fim": 700.844
+        },
+        {
+          "texto": "Então o comissário buscou uma saída negociada.",
+          "inicio": 701.044,
+          "fim": 703.627
+        },
+        {
+          "texto": "Em 30 de abril, Galileu admitiu que, relendo o livro, tinha deixado os argumentos de Copérnico fortes demais, por vaidade de parecer esperto.",
+          "inicio": 703.827,
+          "fim": 711.209
+        },
+        {
+          "texto": "E se ofereceu para acrescentar mais um ou dois dias ao Diálogo, refutando tudo.",
+          "inicio": 711.409,
+          "fim": 715.881
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Uma espécie de acordo extrajudicial em 1633. O Santo Ofício estava à frente do seu tempo.",
+          "inicio": 701.044
+        }
+      ]
+    },
+    {
+      "id": "decisao",
+      "componente": "Decisao",
+      "inicio": 716.431,
+      "duracao": 16.087,
+      "texto": "Só que o acordo não fechou. Em 16 de junho, numa reunião presidida pelo próprio papa, veio a decisão. Galileu seria interrogado sobre a sua intenção, inclusive sob ameaça de tortura. Depois, abjuraria, ficaria preso a critério do tribunal e o Diálogo seria proibido.",
+      "notas": [
+        "Folha da decisão de 16/6/1633. Urbano VIII à cabeceira de uma mesa de cardeais. O marca-texto vermelho varre \"etiam comminata ei tortura\". Lista que se completa: interrogar sobre a intenção; abjurar; prisão; Diálogo proibido."
+      ],
+      "frases": [
+        {
+          "texto": "Só que o acordo não fechou.",
+          "inicio": 716.431,
+          "fim": 717.93
+        },
+        {
+          "texto": "Em 16 de junho, numa reunião presidida pelo próprio papa, veio a decisão.",
+          "inicio": 718.13,
+          "fim": 722.616
+        },
+        {
+          "texto": "Galileu seria interrogado sobre a sua intenção, inclusive sob ameaça de tortura.",
+          "inicio": 722.816,
+          "fim": 726.897
+        },
+        {
+          "texto": "Depois, abjuraria, ficaria preso a critério do tribunal e o Diálogo seria proibido.",
+          "inicio": 727.097,
+          "fim": 731.968
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "\"Etiam comminata ei tortura\": mesmo com ameaça de tortura.",
+          "inicio": 718.13
+        }
+      ]
+    },
+    {
+      "id": "tortura",
+      "componente": "Tortura",
+      "inicio": 732.518,
+      "duracao": 23.107,
+      "texto": "Em 21 de junho, Galileu foi interrogado pela última vez. Perguntaram se ele sustentava a ideia de Copérnico e lembraram a tortura. A resposta está na ata. Eu não sustento nem sustentei essa opinião de Copérnico desde que me mandaram abandoná-la. De resto, estou aqui nas mãos de vocês. Façam o que quiserem. O escrivão anotou que, como nada mais se pôde obter, ele foi mandado de volta. Não houve tortura. Houve ameaça.",
+      "notas": [
+        "Ata de 21/6/1633 em recorte, letra de notário. A fala de Galileu aparece em amarelo, linha por linha. Na anotação do escrivão, marca-texto em \"nada mais se pôde obter\". No fim, dois carimbos: LENDA sobre \"TORTURADO\"; FATO sobre \"AMEAÇADO\"."
+      ],
+      "frases": [
+        {
+          "texto": "Em 21 de junho, Galileu foi interrogado pela última vez.",
+          "inicio": 732.518,
+          "fim": 735.572
+        },
+        {
+          "texto": "Perguntaram se ele sustentava a ideia de Copérnico e lembraram a tortura.",
+          "inicio": 735.772,
+          "fim": 739.12
+        },
+        {
+          "texto": "A resposta está na ata.",
+          "inicio": 739.32,
+          "fim": 740.704
+        },
+        {
+          "texto": "Eu não sustento nem sustentei essa opinião de Copérnico desde que me mandaram abandoná-la.",
+          "inicio": 740.904,
+          "fim": 745.426
+        },
+        {
+          "texto": "De resto, estou aqui nas mãos de vocês.",
+          "inicio": 745.626,
+          "fim": 747.644
+        },
+        {
+          "texto": "Façam o que quiserem.",
+          "inicio": 747.844,
+          "fim": 748.802
+        },
+        {
+          "texto": "O escrivão anotou que, como nada mais se pôde obter, ele foi mandado de volta.",
+          "inicio": 749.002,
+          "fim": 752.788
+        },
+        {
+          "texto": "Não houve tortura.",
+          "inicio": 752.988,
+          "fim": 754.018
+        },
+        {
+          "texto": "Houve ameaça.",
+          "inicio": 754.218,
+          "fim": 755.075
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Ata de 21/6/1633. Opere XIX, 361-362. Tradução nossa.",
+          "inicio": 739.32
+        }
+      ]
+    },
+    {
+      "id": "mitotortura",
+      "componente": "MitoTortura",
+      "inicio": 755.625,
+      "duracao": 24.57,
+      "texto": "Então de onde vem o mito da tortura? A própria sentença, que todo mundo podia ler, diz que Galileu passou por um exame rigoroso. E, no jargão da Inquisição, exame rigoroso era o nome da tortura. Os autos completos ficaram fechados por muito tempo. O historiador Maurice Finocchiaro chama isso de mito falso, mas bem fundado. Por uns duzentos e cinquenta anos, quem lia os documentos disponíveis tinha motivo para acreditar nele.",
+      "notas": [
+        "Manchete antiga recortada \"GALILEU TORTURADO\" (estilo jornal do século XIX). A sentença aberta com marca-texto em \"rigoroso esame\". Etiqueta escura: \"MITO FALSO, MAS BEM FUNDADO (Finocchiaro)\". Linha do tempo de ~250 anos com os autos trancados."
+      ],
+      "frases": [
+        {
+          "texto": "Então de onde vem o mito da tortura?",
+          "inicio": 755.625,
+          "fim": 757.917
+        },
+        {
+          "texto": "A própria sentença, que todo mundo podia ler, diz que Galileu passou por um exame rigoroso.",
+          "inicio": 758.117,
+          "fim": 763.463
+        },
+        {
+          "texto": "E, no jargão da Inquisição, exame rigoroso era o nome da tortura.",
+          "inicio": 763.663,
+          "fim": 767.018
+        },
+        {
+          "texto": "Os autos completos ficaram fechados por muito tempo.",
+          "inicio": 767.218,
+          "fim": 769.604
+        },
+        {
+          "texto": "O historiador Maurice Finocchiaro chama isso de mito falso, mas bem fundado.",
+          "inicio": 769.804,
+          "fim": 773.645
+        },
+        {
+          "texto": "Por uns duzentos e cinquenta anos, quem lia os documentos disponíveis tinha motivo para acreditar nele.",
+          "inicio": 773.845,
+          "fim": 779.644
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "cap7",
+      "componente": "Capitulo",
+      "inicio": 780.194,
+      "duracao": 2.85,
+      "texto": "",
+      "notas": [
+        "Aba de pasta: \"7 · A sentença\". Sem narração."
+      ],
+      "frases": [],
+      "apartes": []
+    },
+    {
+      "id": "minerva",
+      "componente": "Minerva",
+      "inicio": 783.044,
+      "duracao": 21.314,
+      "texto": "No dia seguinte, 22 de junho de 1633, no convento dominicano de Santa Maria sopra Minerva, leram a sentença. Galileu foi declarado veementemente suspeito de heresia. Repara na palavra: suspeito. Suspeito de ter sustentado uma doutrina falsa e contrária à Escritura. E de achar que podia defendê-la como provável, depois de a Igreja dizer que não podia.",
+      "notas": [
+        "Fachada de Santa Maria sopra Minerva (Roma). Salão com cardeais em vermelho. A sentença desce como um pergaminho; marca-texto em \"veementemente suspeito de heresia\"; caneta vermelha circula \"suspeito\"."
+      ],
+      "frases": [
+        {
+          "texto": "No dia seguinte, 22 de junho de 1633, no convento dominicano de Santa Maria sopra Minerva, leram a sentença.",
+          "inicio": 783.044,
+          "fim": 790.593
+        },
+        {
+          "texto": "Galileu foi declarado veementemente suspeito de heresia.",
+          "inicio": 790.793,
+          "fim": 793.661
+        },
+        {
+          "texto": "Repara na palavra: suspeito.",
+          "inicio": 793.861,
+          "fim": 795.693
+        },
+        {
+          "texto": "Suspeito de ter sustentado uma doutrina falsa e contrária à Escritura.",
+          "inicio": 795.893,
+          "fim": 799.882
+        },
+        {
+          "texto": "E de achar que podia defendê-la como provável, depois de a Igreja dizer que não podia.",
+          "inicio": 800.082,
+          "fim": 803.809
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "No texto, a sentença diz que o Sol é o centro \"da Terra\". Erro de cópia. Num processo sobre astronomia.",
+          "inicio": 793.861
+        }
+      ]
+    },
+    {
+      "id": "assinaturas",
+      "componente": "Assinaturas",
+      "inicio": 804.359,
+      "duracao": 17.297,
+      "texto": "A sentença lista dez cardeais. Chuta aí: quantos assinaram? Sete. Faltam três: Borgia, Zacchia e Francesco Barberini, o sobrinho do papa. Por que eles não assinaram, ninguém sabe ao certo. E o papa não assinou nada. Era uma sentença de tribunal, não uma definição de fé.",
+      "notas": [
+        "Dez nomes de cardeais em lista. Pergunta ao público com contagem regressiva 3-2-1. As assinaturas aparecem uma a uma: sete. Três linhas ficam vazias e são circuladas: Borgia, Zacchia, Francesco Barberini (etiqueta \"sobrinho do papa\"). No fim, uma etiqueta: \"NÃO É ATO INFALÍVEL\"."
+      ],
+      "frases": [
+        {
+          "texto": "A sentença lista dez cardeais.",
+          "inicio": 804.359,
+          "fim": 806.573
+        },
+        {
+          "texto": "Chuta aí: quantos assinaram?",
+          "inicio": 806.773,
+          "fim": 808.443
+        },
+        {
+          "texto": "Sete.",
+          "inicio": 808.643,
+          "fim": 809.23
+        },
+        {
+          "texto": "Faltam três: Borgia, Zacchia e Francesco Barberini, o sobrinho do papa.",
+          "inicio": 809.43,
+          "fim": 814.083
+        },
+        {
+          "texto": "Por que eles não assinaram, ninguém sabe ao certo.",
+          "inicio": 814.283,
+          "fim": 816.474
+        },
+        {
+          "texto": "E o papa não assinou nada.",
+          "inicio": 816.674,
+          "fim": 818.093
+        },
+        {
+          "texto": "Era uma sentença de tribunal, não uma definição de fé.",
+          "inicio": 818.293,
+          "fim": 821.106
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "penas",
+      "componente": "Penas",
+      "inicio": 821.656,
+      "duracao": 11.639,
+      "texto": "As penas: o Diálogo foi proibido. Galileu foi condenado à prisão formal, a critério do tribunal. E, como penitência, devia rezar os sete salmos penitenciais uma vez por semana, durante três anos.",
+      "notas": [
+        "As penas em formato de recibo comprido saindo de uma impressora antiga: \"Diálogo: proibido\"; \"Prisão formal: a critério do tribunal\"; \"Sete salmos penitenciais: 1x por semana, 3 anos\". Carimbo final."
+      ],
+      "frases": [
+        {
+          "texto": "As penas: o Diálogo foi proibido.",
+          "inicio": 821.656,
+          "fim": 823.63
+        },
+        {
+          "texto": "Galileu foi condenado à prisão formal, a critério do tribunal.",
+          "inicio": 823.83,
+          "fim": 827.006
+        },
+        {
+          "texto": "E, como penitência, devia rezar os sete salmos penitenciais uma vez por semana, durante três anos.",
+          "inicio": 827.206,
+          "fim": 832.745
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "abjuracao",
+      "componente": "Abjuracao",
+      "inicio": 833.295,
+      "duracao": 15.856,
+      "texto": "Então Galileu, ajoelhado, leu a abjuração. Com coração sincero e fé não fingida, abjuro, maldigo e detesto os ditos erros e heresias. Tinha sessenta e nove anos. E acabava de jurar que não acreditava no que, tudo indica, continuava acreditando.",
+      "notas": [
+        "Tom sóbrio, sem piada. Galileu ajoelhado, de costas para nós, lendo um papel. A câmera fecha devagar. O texto da abjuração aparece em letra de manuscrito, com marca-texto em \"abjuro, maldigo e detesto\"."
+      ],
+      "frases": [
+        {
+          "texto": "Então Galileu, ajoelhado, leu a abjuração.",
+          "inicio": 833.295,
+          "fim": 836.563
+        },
+        {
+          "texto": "Com coração sincero e fé não fingida, abjuro, maldigo e detesto os ditos erros e heresias.",
+          "inicio": 836.763,
+          "fim": 842.282
+        },
+        {
+          "texto": "Tinha sessenta e nove anos.",
+          "inicio": 842.482,
+          "fim": 843.987
+        },
+        {
+          "texto": "E acabava de jurar que não acreditava no que, tudo indica, continuava acreditando.",
+          "inicio": 844.187,
+          "fim": 848.601
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "eppur",
+      "componente": "Eppur",
+      "inicio": 849.151,
+      "duracao": 32.768,
+      "texto": "E aqui, segundo a lenda, ele se levanta, bate o pé e murmura: Eppur si muove. E, no entanto, ela se move. Bonito. Só que ninguém registrou isso na época. Nem os autos, nem Viviani, que escreveu a primeira biografia dele. A frase aparece impressa pela primeira vez em 1757, em Londres, num livro do italiano Giuseppe Baretti. No mesmo trecho, ele diz que Galileu passou seis anos na Inquisição e foi torturado. Três lendas pelo preço de uma. E convenhamos: murmurar isso logo depois de jurar o contrário era o caminho mais curto para um segundo processo.",
+      "notas": [
+        "Galileu se levanta e bate o pé (a cena clássica)... e a imagem congela, vira recorte. Livro de Baretti, \"The Italian Library\", Londres, 1757, em recorte, com marca-texto em \"Eppur si muove\". Carimbo LENDA. No aparte, uma moldura de pintura com \"?\" e a etiqueta \"datação nunca comprovada\"."
+      ],
+      "frases": [
+        {
+          "texto": "E aqui, segundo a lenda, ele se levanta, bate o pé e murmura: Eppur si muove.",
+          "inicio": 849.151,
+          "fim": 853.916
+        },
+        {
+          "texto": "E, no entanto, ela se move.",
+          "inicio": 854.116,
+          "fim": 855.623
+        },
+        {
+          "texto": "Bonito.",
+          "inicio": 855.823,
+          "fim": 856.466
+        },
+        {
+          "texto": "Só que ninguém registrou isso na época.",
+          "inicio": 856.666,
+          "fim": 858.485
+        },
+        {
+          "texto": "Nem os autos, nem Viviani, que escreveu a primeira biografia dele.",
+          "inicio": 858.685,
+          "fim": 861.779
+        },
+        {
+          "texto": "A frase aparece impressa pela primeira vez em 1757, em Londres, num livro do italiano Giuseppe Baretti.",
+          "inicio": 861.979,
+          "fim": 868.725
+        },
+        {
+          "texto": "No mesmo trecho, ele diz que Galileu passou seis anos na Inquisição e foi torturado.",
+          "inicio": 868.925,
+          "fim": 873.551
+        },
+        {
+          "texto": "Três lendas pelo preço de uma.",
+          "inicio": 873.751,
+          "fim": 875.774
+        },
+        {
+          "texto": "E convenhamos: murmurar isso logo depois de jurar o contrário era o caminho mais curto para um segundo processo.",
+          "inicio": 875.974,
+          "fim": 881.369
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Há uma pintura com a frase que já foi datada de 1643. Nunca foi periciada. Num leilão de 2007, foi dada como do século XIX.",
+          "inicio": 861.979
+        }
+      ]
+    },
+    {
+      "id": "cap8",
+      "componente": "Capitulo",
+      "inicio": 881.919,
+      "duracao": 2.85,
+      "texto": "",
+      "notas": [
+        "Aba de pasta: \"8 · Prisão sem grades\". Sem narração."
+      ],
+      "frases": [],
+      "apartes": []
+    },
+    {
+      "id": "prisao",
+      "componente": "Prisao",
+      "inicio": 884.769,
+      "duracao": 24.48,
+      "texto": "E a prisão? A pena de cárcere foi trocada já nos dias seguintes. Primeiro, ele voltou para a Villa Medici. Depois, passou uns cinco meses em Siena, hospedado pelo arcebispo Ascanio Piccolomini, um admirador que o tratou como convidado de honra. Em dezembro de 1633, foi autorizado a ir para a sua casa em Arcetri, nas colinas de Florença. De lá, nunca mais saiu sem permissão. Era prisão domiciliar até a morte.",
+      "notas": [
+        "Mapa da Itália: Roma (Villa Medici) → Siena (palácio do arcebispo) → Arcetri (vila \"Il Gioiello\"), com datas. Carimbo LENDA sobre \"apodreceu na prisão\"; carimbo FATO sobre \"prisão domiciliar até a morte\"."
+      ],
+      "frases": [
+        {
+          "texto": "E a prisão?",
+          "inicio": 884.769,
+          "fim": 885.687
+        },
+        {
+          "texto": "A pena de cárcere foi trocada já nos dias seguintes.",
+          "inicio": 885.887,
+          "fim": 888.623
+        },
+        {
+          "texto": "Primeiro, ele voltou para a Villa Medici.",
+          "inicio": 888.823,
+          "fim": 891.137
+        },
+        {
+          "texto": "Depois, passou uns cinco meses em Siena, hospedado pelo arcebispo Ascanio Piccolomini, um admirador que o tratou como convidado de honra.",
+          "inicio": 891.337,
+          "fim": 898.507
+        },
+        {
+          "texto": "Em dezembro de 1633, foi autorizado a ir para a sua casa em Arcetri, nas colinas de Florença.",
+          "inicio": 898.707,
+          "fim": 904.445
+        },
+        {
+          "texto": "De lá, nunca mais saiu sem permissão.",
+          "inicio": 904.645,
+          "fim": 906.71
+        },
+        {
+          "texto": "Era prisão domiciliar até a morte.",
+          "inicio": 906.91,
+          "fim": 908.699
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "mariaceleste",
+      "componente": "MariaCeleste",
+      "inicio": 909.249,
+      "duracao": 19.713,
+      "texto": "Arcetri tinha uma vantagem: ficava ao lado do convento onde viviam as duas filhas dele, freiras. A mais velha, irmã Maria Celeste, escrevia ao pai sem parar. Quando soube da penitência, assumiu ela mesma a tarefa de rezar os salmos no lugar dele. Ela morreu poucos meses depois de ele voltar, em abril de 1634. Tinha trinta e três anos.",
+      "notas": [
+        "Tom sóbrio. O convento de San Matteo ao lado da vila. Uma freira (hábito marrom, véu preto) escreve cartas; as cartas voam até a janela de Galileu. Livro de salmos aberto. Uma vela se apaga devagar na última frase."
+      ],
+      "frases": [
+        {
+          "texto": "Arcetri tinha uma vantagem: ficava ao lado do convento onde viviam as duas filhas dele, freiras.",
+          "inicio": 909.249,
+          "fim": 914.319
+        },
+        {
+          "texto": "A mais velha, irmã Maria Celeste, escrevia ao pai sem parar.",
+          "inicio": 914.519,
+          "fim": 917.399
+        },
+        {
+          "texto": "Quando soube da penitência, assumiu ela mesma a tarefa de rezar os salmos no lugar dele.",
+          "inicio": 917.599,
+          "fim": 922.439
+        },
+        {
+          "texto": "Ela morreu poucos meses depois de ele voltar, em abril de 1634.",
+          "inicio": 922.639,
+          "fim": 926.516
+        },
+        {
+          "texto": "Tinha trinta e três anos.",
+          "inicio": 926.716,
+          "fim": 928.412
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "Sobreviveram 124 cartas dela. As dele, não.",
+          "inicio": 914.519
+        }
+      ]
+    },
+    {
+      "id": "duasciencias",
+      "componente": "DuasCiencias",
+      "inicio": 928.962,
+      "duracao": 28.668,
+      "texto": "Galileu foi perdendo a visão e, por volta de 1638, estava cego. Mesmo assim, preso em casa, terminou o livro que muitos consideram o seu mais importante. Duas Novas Ciências, sobre o movimento e a resistência dos materiais. Proibido de publicar na Itália, ele o viu sair na Holanda protestante, em 1638. Entre as visitas, recebeu um jovem poeta inglês, John Milton. Anos depois, Milton escreveu: encontrei o famoso Galileu, envelhecido, prisioneiro da Inquisição.",
+      "notas": [
+        "Galileu idoso, olhos fechados, ditando a dois discípulos. Uma prensa holandesa imprime \"Discorsi... Leida, 1638\". Bolas rolando num plano inclinado (desenho de parábola). Um jovem inglês entra com chapéu: etiqueta \"JOHN MILTON\". Citação em marca-texto."
+      ],
+      "frases": [
+        {
+          "texto": "Galileu foi perdendo a visão e, por volta de 1638, estava cego.",
+          "inicio": 928.962,
+          "fim": 933.622
+        },
+        {
+          "texto": "Mesmo assim, preso em casa, terminou o livro que muitos consideram o seu mais importante.",
+          "inicio": 933.822,
+          "fim": 938.287
+        },
+        {
+          "texto": "Duas Novas Ciências, sobre o movimento e a resistência dos materiais.",
+          "inicio": 938.487,
+          "fim": 942.13
+        },
+        {
+          "texto": "Proibido de publicar na Itália, ele o viu sair na Holanda protestante, em 1638.",
+          "inicio": 942.33,
+          "fim": 947.905
+        },
+        {
+          "texto": "Entre as visitas, recebeu um jovem poeta inglês, John Milton.",
+          "inicio": 948.105,
+          "fim": 951.646
+        },
+        {
+          "texto": "Anos depois, Milton escreveu: encontrei o famoso Galileu, envelhecido, prisioneiro da Inquisição.",
+          "inicio": 951.846,
+          "fim": 957.08
+        }
+      ],
+      "apartes": [
+        {
+          "texto": "As leis da queda dos corpos, escritas em prisão domiciliar.",
+          "inicio": 938.487
+        }
+      ]
+    },
+    {
+      "id": "morte",
+      "componente": "Morte",
+      "inicio": 957.63,
+      "duracao": 25.514,
+      "texto": "Galileu morreu em Arcetri, em 8 de janeiro de 1642, aos setenta e sete anos. O grão-duque queria um grande túmulo, mas Roma não gostou da ideia de homenagear um condenado. Ele foi enterrado numa salinha lateral da igreja de Santa Croce. Só em 1737 ganhou o túmulo monumental. Na mudança, tiraram alguns dedos do corpo. O dedo do meio da mão direita está até hoje num museu de Florença. Apontado para cima.",
+      "notas": [
+        "Noite em Arcetri, vela, data 8/1/1642. Depois, interior de Santa Croce: uma salinha lateral; em 1737, o túmulo monumental. Por fim, o dedo médio num relicário de vidro, apontando para cima, com etiqueta \"Museo Galileo, Florença\"."
+      ],
+      "frases": [
+        {
+          "texto": "Galileu morreu em Arcetri, em 8 de janeiro de 1642, aos setenta e sete anos.",
+          "inicio": 957.63,
+          "fim": 963.221
+        },
+        {
+          "texto": "O grão-duque queria um grande túmulo, mas Roma não gostou da ideia de homenagear um condenado.",
+          "inicio": 963.421,
+          "fim": 968.116
+        },
+        {
+          "texto": "Ele foi enterrado numa salinha lateral da igreja de Santa Croce.",
+          "inicio": 968.316,
+          "fim": 971.386
+        },
+        {
+          "texto": "Só em 1737 ganhou o túmulo monumental.",
+          "inicio": 971.586,
+          "fim": 974.59
+        },
+        {
+          "texto": "Na mudança, tiraram alguns dedos do corpo.",
+          "inicio": 974.79,
+          "fim": 977.457
+        },
+        {
+          "texto": "O dedo do meio da mão direita está até hoje num museu de Florença.",
+          "inicio": 977.657,
+          "fim": 981.137
+        },
+        {
+          "texto": "Apontado para cima.",
+          "inicio": 981.337,
+          "fim": 982.594
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "cap9",
+      "componente": "Capitulo",
+      "inicio": 983.144,
+      "duracao": 2.85,
+      "texto": "",
+      "notas": [
+        "Aba de pasta: \"9 · Quem estava certo?\". Sem narração."
+      ],
+      "frases": [],
+      "apartes": []
+    },
+    {
+      "id": "placar",
+      "componente": "Placar",
+      "inicio": 985.994,
+      "duracao": 12.597,
+      "texto": "Então, meu nobre, vamos ao placar. Galileu acertou no principal: a Terra se move. Mas errou nas marés, errou nos cometas e nunca aceitou as órbitas elípticas de Kepler, justamente a peça que faltava. E não tinha a prova que dizia ter.",
+      "notas": [
+        "Placar de tribunal com duas colunas: GALILEU / SEUS JUÍZES. Na coluna de Galileu acende \"A Terra se move ✓\", e depois três X: \"marés\", \"cometas\", \"elipses de Kepler\"; por fim \"tinha a prova?\" com X."
+      ],
+      "frases": [
+        {
+          "texto": "Então, meu nobre, vamos ao placar.",
+          "inicio": 985.994,
+          "fim": 987.702
+        },
+        {
+          "texto": "Galileu acertou no principal: a Terra se move.",
+          "inicio": 987.902,
+          "fim": 990.583
+        },
+        {
+          "texto": "Mas errou nas marés, errou nos cometas e nunca aceitou as órbitas elípticas de Kepler, justamente a peça que faltava.",
+          "inicio": 990.783,
+          "fim": 995.982
+        },
+        {
+          "texto": "E não tinha a prova que dizia ter.",
+          "inicio": 996.182,
+          "fim": 998.041
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "evidencias",
+      "componente": "Evidencias",
+      "inicio": 998.591,
+      "duracao": 16.975,
+      "texto": "A primeira evidência direta de que a Terra anda em volta do Sol veio em 1729, com o inglês James Bradley. A paralaxe das estrelas, em 1838. E a rotação, ao vivo, no pêndulo de Foucault, em 1851. Galileu morreu sem ver nenhuma delas.",
+      "notas": [
+        "Linha do tempo que corre para a direita: 1642 (morte de Galileu) → 1729 Bradley, aberração da luz → 1838 Bessel, paralaxe → 1851 pêndulo de Foucault (pêndulo balançando). Contador de anos desde a morte."
+      ],
+      "frases": [
+        {
+          "texto": "A primeira evidência direta de que a Terra anda em volta do Sol veio em 1729, com o inglês James Bradley.",
+          "inicio": 998.591,
+          "fim": 1004.648
+        },
+        {
+          "texto": "A paralaxe das estrelas, em 1838.",
+          "inicio": 1004.848,
+          "fim": 1008.007
+        },
+        {
+          "texto": "E a rotação, ao vivo, no pêndulo de Foucault, em 1851.",
+          "inicio": 1008.207,
+          "fim": 1012.199
+        },
+        {
+          "texto": "Galileu morreu sem ver nenhuma delas.",
+          "inicio": 1012.399,
+          "fim": 1015.016
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "juizes",
+      "componente": "Juizes",
+      "inicio": 1015.566,
+      "duracao": 20.237,
+      "texto": "Os juízes dele, por outro lado, tinham razão num ponto: não havia prova. Mas cometeram o erro que importa. Transformaram uma pergunta de astronomia numa questão de fé. Puniram um homem de quase setenta anos por um livro aprovado pela própria censura. Fizeram-no jurar, de joelhos, contra o que pensava. E deixaram o livro dele no Índice por mais de duzentos anos.",
+      "notas": [
+        "Coluna SEUS JUÍZES: acende \"não havia prova ✓\"; depois X vermelhos: \"astronomia virou questão de fé\"; \"livro aprovado pela própria censura\"; \"juramento forçado\"; \"Índice por 200 anos\". Balança da justiça pende."
+      ],
+      "frases": [
+        {
+          "texto": "Os juízes dele, por outro lado, tinham razão num ponto: não havia prova.",
+          "inicio": 1015.566,
+          "fim": 1019.724
+        },
+        {
+          "texto": "Mas cometeram o erro que importa.",
+          "inicio": 1019.924,
+          "fim": 1021.633
+        },
+        {
+          "texto": "Transformaram uma pergunta de astronomia numa questão de fé.",
+          "inicio": 1021.833,
+          "fim": 1024.972
+        },
+        {
+          "texto": "Puniram um homem de quase setenta anos por um livro aprovado pela própria censura.",
+          "inicio": 1025.172,
+          "fim": 1029.332
+        },
+        {
+          "texto": "Fizeram-no jurar, de joelhos, contra o que pensava.",
+          "inicio": 1029.532,
+          "fim": 1032.043
+        },
+        {
+          "texto": "E deixaram o livro dele no Índice por mais de duzentos anos.",
+          "inicio": 1032.243,
+          "fim": 1035.253
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "recuo",
+      "componente": "Recuo",
+      "inicio": 1035.803,
+      "duracao": 23.076,
+      "texto": "A Igreja recuou devagar. Em 1744, o Diálogo foi reimpresso em Pádua com permissão, com a sentença e a abjuração impressas junto. Em 1758, o Índice deixou de proibir em geral os livros com a Terra em movimento. Em 1822, o Santo Ofício liberou ensinar isso como a opinião dos astrônomos. E em 1835, o Diálogo e o livro de Copérnico saíram do Índice.",
+      "notas": [
+        "Linha do tempo: 1744 Diálogo reimpresso em Pádua (com a sentença junto); 1758 Índice sem a proibição geral; 1822 Santo Ofício libera livros com a Terra em movimento; 1835 o Diálogo e Copérnico saem do Índice. Cada data entra com batida."
+      ],
+      "frases": [
+        {
+          "texto": "A Igreja recuou devagar.",
+          "inicio": 1035.803,
+          "fim": 1037.247
+        },
+        {
+          "texto": "Em 1744, o Diálogo foi reimpresso em Pádua com permissão, com a sentença e a abjuração impressas junto.",
+          "inicio": 1037.447,
+          "fim": 1042.94
+        },
+        {
+          "texto": "Em 1758, o Índice deixou de proibir em geral os livros com a Terra em movimento.",
+          "inicio": 1043.14,
+          "fim": 1047.784
+        },
+        {
+          "texto": "Em 1822, o Santo Ofício liberou ensinar isso como a opinião dos astrônomos.",
+          "inicio": 1047.984,
+          "fim": 1053.271
+        },
+        {
+          "texto": "E em 1835, o Diálogo e o livro de Copérnico saíram do Índice.",
+          "inicio": 1053.471,
+          "fim": 1058.329
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "joaopaulo",
+      "componente": "JoaoPaulo",
+      "inicio": 1058.879,
+      "duracao": 27.842,
+      "texto": "Em 1979, o papa João Paulo II pediu que o caso fosse reexaminado. Em 1981, criou uma comissão, que trabalhou por onze anos. Em 31 de outubro de 1992, ele encerrou o assunto num discurso. Falou numa trágica incompreensão mútua. E reconheceu o erro dos teólogos da época, que acharam que o sentido literal da Bíblia decidia como o mundo físico é. E disse que Galileu, um crente sincero, tinha sido mais perspicaz nisso do que os teólogos que o combateram.",
+      "notas": [
+        "Recorte de jornal de 1º/11/1992. João Paulo II (batina branca) discursando. Linha 1979 → 1981 (comissão) → 1992 (discurso). Marca-texto em \"trágica incompreensão mútua\" e em \"mais perspicaz\"."
+      ],
+      "frases": [
+        {
+          "texto": "Em 1979, o papa João Paulo II pediu que o caso fosse reexaminado.",
+          "inicio": 1058.879,
+          "fim": 1063.765
+        },
+        {
+          "texto": "Em 1981, criou uma comissão, que trabalhou por onze anos.",
+          "inicio": 1063.965,
+          "fim": 1067.943
+        },
+        {
+          "texto": "Em 31 de outubro de 1992, ele encerrou o assunto num discurso.",
+          "inicio": 1068.143,
+          "fim": 1072.545
+        },
+        {
+          "texto": "Falou numa trágica incompreensão mútua.",
+          "inicio": 1072.745,
+          "fim": 1075.219
+        },
+        {
+          "texto": "E reconheceu o erro dos teólogos da época, que acharam que o sentido literal da Bíblia decidia como o mundo físico é.",
+          "inicio": 1075.419,
+          "fim": 1080.691
+        },
+        {
+          "texto": "E disse que Galileu, um crente sincero, tinha sido mais perspicaz nisso do que os teólogos que o combateram.",
+          "inicio": 1080.891,
+          "fim": 1086.171
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "perdao",
+      "componente": "Perdao",
+      "inicio": 1086.721,
+      "duracao": 19.336,
+      "texto": "As manchetes disseram: a Igreja reabilita Galileu. Mas a sentença nunca foi formalmente anulada. E vários historiadores acharam o discurso vago, porque deixava a culpa com os teólogos, e não com o tribunal e o papa que decidiram. Para outros, foi o máximo que uma instituição de dois mil anos costuma fazer. De novo, briga de historiador.",
+      "notas": [
+        "Manchetes recortadas do mundo todo: \"IGREJA REABILITA GALILEU\". Carimbo índigo EM DEBATE. De um lado, livro de Finocchiaro (\"Retrying Galileo\"); do outro, etiqueta \"o máximo que uma instituição antiga costuma fazer\"."
+      ],
+      "frases": [
+        {
+          "texto": "As manchetes disseram: a Igreja reabilita Galileu.",
+          "inicio": 1086.721,
+          "fim": 1089.817
+        },
+        {
+          "texto": "Mas a sentença nunca foi formalmente anulada.",
+          "inicio": 1090.017,
+          "fim": 1092.213
+        },
+        {
+          "texto": "E vários historiadores acharam o discurso vago, porque deixava a culpa com os teólogos, e não com o tribunal e o papa que decidiram.",
+          "inicio": 1092.413,
+          "fim": 1098.364
+        },
+        {
+          "texto": "Para outros, foi o máximo que uma instituição de dois mil anos costuma fazer.",
+          "inicio": 1098.564,
+          "fim": 1102.795
+        },
+        {
+          "texto": "De novo, briga de historiador.",
+          "inicio": 1102.995,
+          "fim": 1105.507
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "sapienza",
+      "componente": "Sapienza",
+      "inicio": 1106.057,
+      "duracao": 27.861,
+      "texto": "E o caso ainda queima. Em 2008, o papa Bento XVI cancelou uma visita à universidade La Sapienza, em Roma, depois de protestos de professores. O motivo vinha de 1990. Num discurso, o então cardeal Ratzinger tinha citado o filósofo Paul Feyerabend, para quem a sentença contra Galileu foi racional e justa. No mesmo discurso, disse que seria tolice construir uma defesa apressada em cima disso. Não adiantou. Quase quatrocentos anos depois, Galileu ainda serve de arma para os dois lados.",
+      "notas": [
+        "Fachada da universidade La Sapienza (Roma), 2008. Bento XVI e uma carta de protesto de professores. Recorte de discurso de 1990 com marca-texto em Feyerabend: \"racional e justa\". Seta ligando 1633 a 2008."
+      ],
+      "frases": [
+        {
+          "texto": "E o caso ainda queima.",
+          "inicio": 1106.057,
+          "fim": 1107.362
+        },
+        {
+          "texto": "Em 2008, o papa Bento XVI cancelou uma visita à universidade La Sapienza, em Roma, depois de protestos de professores.",
+          "inicio": 1107.562,
+          "fim": 1114.968
+        },
+        {
+          "texto": "O motivo vinha de 1990.",
+          "inicio": 1115.168,
+          "fim": 1117.185
+        },
+        {
+          "texto": "Num discurso, o então cardeal Ratzinger tinha citado o filósofo Paul Feyerabend, para quem a sentença contra Galileu foi racional e justa.",
+          "inicio": 1117.385,
+          "fim": 1124.641
+        },
+        {
+          "texto": "No mesmo discurso, disse que seria tolice construir uma defesa apressada em cima disso.",
+          "inicio": 1124.841,
+          "fim": 1128.708
+        },
+        {
+          "texto": "Não adiantou.",
+          "inicio": 1128.908,
+          "fim": 1129.687
+        },
+        {
+          "texto": "Quase quatrocentos anos depois, Galileu ainda serve de arma para os dois lados.",
+          "inicio": 1129.887,
+          "fim": 1133.368
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "conclusao",
+      "componente": "Conclusao",
+      "inicio": 1133.918,
+      "duracao": 19.763,
+      "texto": "No fim, o caso Galileu não é a guerra da ciência contra a fé, nem a história de um gênio arrogante que mereceu castigo. É a história de um tribunal que leu a Bíblia como manual de astronomia. De um cientista genial que prometeu uma prova que não tinha. E de um papa que se sentiu traído por um amigo. A lenda é mais simples. Os documentos são mais interessantes.",
+      "notas": [
+        "A pasta do processo volta e se fecha. Na capa, um mosaico de todos os carimbos do vídeo: contagem de LENDAS, FATOS e EM DEBATE. Galileu idoso ao lado, sereno."
+      ],
+      "frases": [
+        {
+          "texto": "No fim, o caso Galileu não é a guerra da ciência contra a fé, nem a história de um gênio arrogante que mereceu castigo.",
+          "inicio": 1133.918,
+          "fim": 1139.446
+        },
+        {
+          "texto": "É a história de um tribunal que leu a Bíblia como manual de astronomia.",
+          "inicio": 1139.646,
+          "fim": 1143.424
+        },
+        {
+          "texto": "De um cientista genial que prometeu uma prova que não tinha.",
+          "inicio": 1143.624,
+          "fim": 1146.595
+        },
+        {
+          "texto": "E de um papa que se sentiu traído por um amigo.",
+          "inicio": 1146.795,
+          "fim": 1149.57
+        },
+        {
+          "texto": "A lenda é mais simples.",
+          "inicio": 1149.77,
+          "fim": 1150.941
+        },
+        {
+          "texto": "Os documentos são mais interessantes.",
+          "inicio": 1151.141,
+          "fim": 1153.131
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "chamada",
+      "componente": "Chamada",
+      "inicio": 1153.681,
+      "duracao": 20.849,
+      "texto": "Agora, quem escolhe a parte dois são vocês. Opção um: Giordano Bruno, o homem que foi mesmo para a fogueira. Opção dois: Sócrates, o filósofo que Atenas condenou à morte. Comenta Bruno ou Sócrates aqui embaixo. O mais votado vira o próximo vídeo. E compartilha com aquele amigo que ainda acha que Galileu foi queimado. Até a próxima, meu nobre.",
+      "notas": [
+        "CTA em forma de enquete: \"Parte 2: vocês decidem\". Dois cartões, 1 · BRUNO (frade dominicano, fogo pequeno, \"foi mesmo para a fogueira, 1600\") e 2 · SÓCRATES (cálice de cicuta, \"condenado por Atenas, 399 a.C.\"), com \"OU\" no meio. A caixa de comentário digita \"Bruno\", apaga, digita \"Sócrates\" (indecisão de quem lê). Etiqueta \"Compartilha!\"; Galileu acena."
+      ],
+      "frases": [
+        {
+          "texto": "Agora, quem escolhe a parte dois são vocês.",
+          "inicio": 1153.681,
+          "fim": 1156.716
+        },
+        {
+          "texto": "Opção um: Giordano Bruno, o homem que foi mesmo para a fogueira.",
+          "inicio": 1156.916,
+          "fim": 1160.896
+        },
+        {
+          "texto": "Opção dois: Sócrates, o filósofo que Atenas condenou à morte.",
+          "inicio": 1161.096,
+          "fim": 1164.873
+        },
+        {
+          "texto": "Comenta Bruno ou Sócrates aqui embaixo.",
+          "inicio": 1165.073,
+          "fim": 1167.181
+        },
+        {
+          "texto": "O mais votado vira o próximo vídeo.",
+          "inicio": 1167.381,
+          "fim": 1169.256
+        },
+        {
+          "texto": "E compartilha com aquele amigo que ainda acha que Galileu foi queimado.",
+          "inicio": 1169.456,
+          "fim": 1172.44
+        },
+        {
+          "texto": "Até a próxima, meu nobre.",
+          "inicio": 1172.64,
+          "fim": 1173.981
+        }
+      ],
+      "apartes": []
+    },
+    {
+      "id": "fontes",
+      "componente": "Fontes",
+      "inicio": 1174.531,
+      "duracao": 9.0,
+      "texto": "",
+      "notas": [
+        "Cartela de fontes, sem narração."
+      ],
+      "frases": [],
+      "apartes": []
+    }
+  ],
+  "trilha": {
+    "estilo": "curioso",
+    "bpm": 100.0,
+    "semente": 7,
+    "partes": [
+      {
+        "cena": "gancho",
+        "estilo": "misterio",
+        "semente": 7
+      },
+      {
+        "cena": "cap1",
+        "estilo": "curioso",
+        "semente": 7
+      },
+      {
+        "cena": "cap2",
+        "estilo": "curioso",
+        "semente": 3
+      },
+      {
+        "cena": "bruno",
+        "estilo": "solene",
+        "semente": 3
+      },
+      {
+        "cena": "cap3",
+        "estilo": "misterio",
+        "semente": 11
+      },
+      {
+        "cena": "cap4",
+        "estilo": "misterio",
+        "semente": 5
+      },
+      {
+        "cena": "cap5",
+        "estilo": "curioso",
+        "semente": 9
+      },
+      {
+        "cena": "cap6",
+        "estilo": "misterio",
+        "semente": 13
+      },
+      {
+        "cena": "cap7",
+        "estilo": "solene",
+        "semente": 4
+      },
+      {
+        "cena": "eppur",
+        "estilo": "misterio",
+        "semente": 7
+      },
+      {
+        "cena": "cap8",
+        "estilo": "solene",
+        "semente": 2
+      },
+      {
+        "cena": "cap9",
+        "estilo": "curioso",
+        "semente": 7
+      },
+      {
+        "cena": "joaopaulo",
+        "estilo": "misterio",
+        "semente": 5
+      },
+      {
+        "cena": "chamada",
+        "estilo": "curioso",
+        "semente": 7
+      }
+    ]
+  }
+}
